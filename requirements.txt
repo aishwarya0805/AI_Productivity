@@ -1,0 +1,8 @@
+apache-airflow==2.8.3               # Airflow core
+apache-airflow-providers-snowflake  # Snowflake hook
+pandas==2.1.0                       # For CSV processing
+snowflake-connector-python==3.0.0   # Snowflake connection
+dbt-core==1.5.0                     # Core dbt framework
+dbt-snowflake==1.5.0                # dbt Snowflake adapter
+kaggle==1.5.13                      # Kaggle API for downloading datasets
+pyyaml==6.0                         # For generating dbt profiles.yml
