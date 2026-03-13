@@ -1,0 +1,14 @@
+[2026-02-19T14:52:30.761-0800] {processor.py:186} INFO - Started process (PID=6147) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-19T14:52:30.762-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-19T14:52:30.764-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:52:30.764-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-19T14:52:30.860-0800] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-19T14:52:31.044-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:52:31.044-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:52:31.065-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:52:31.065-0800] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-02-19 22:50:00+00:00, run_after=2026-02-19 22:52:00+00:00
+[2026-02-19T14:52:31.083-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.325 seconds
+[2026-02-19T14:55:54.550-0800] {processor.py:186} INFO - Started process (PID=6320) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-19T14:55:54.552-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-19T14:55:54.553-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:55:54.553-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-19T14:55:54.648-0800] {processor.py:925} INFO - DAG(s) 'example_sla_dag' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-19T14:55:54.744-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:55:54.743-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:55:54.765-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:55:54.765-0800] {dag.py:4180} INFO - Setting next_dagrun for example_sla_dag to 2026-02-19 22:52:00+00:00, run_after=2026-02-19 22:54:00+00:00
+[2026-02-19T14:55:54.783-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.237 seconds

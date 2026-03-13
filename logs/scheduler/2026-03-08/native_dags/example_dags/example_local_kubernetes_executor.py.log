@@ -1,0 +1,418 @@
+[2026-03-07T16:09:39.740-0800] {processor.py:186} INFO - Started process (PID=5889) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:09:39.741-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T16:09:39.742-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:09:39.742-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:09:39.838-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:09:39.838-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T16:09:39.839-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:09:39.839-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T16:09:39.839-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:09:39.929-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.193 seconds
+[2026-03-07T16:26:41.141-0800] {processor.py:186} INFO - Started process (PID=6198) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:26:41.144-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T16:26:41.146-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:26:41.146-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:26:41.282-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:26:41.282-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T16:26:41.283-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:26:41.283-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T16:26:41.284-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:26:41.390-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.253 seconds
+[2026-03-07T16:30:41.186-0800] {processor.py:186} INFO - Started process (PID=6402) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:30:41.189-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T16:30:41.191-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:30:41.191-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:30:41.295-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:30:41.294-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T16:30:41.295-0800] {logging_mixin.py:190} INFO - [2026-03-07T16:30:41.295-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T16:30:41.296-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T16:30:41.409-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.226 seconds
+[2026-03-07T17:03:36.140-0800] {processor.py:186} INFO - Started process (PID=7282) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:03:36.144-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:03:36.146-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:03:36.146-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:03:36.286-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:03:36.285-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:03:36.286-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:03:36.286-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:03:36.287-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:03:36.440-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.303 seconds
+[2026-03-07T17:08:04.340-0800] {processor.py:186} INFO - Started process (PID=7487) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:08:04.344-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:08:04.346-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:08:04.345-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:08:04.587-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:08:04.586-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:08:04.587-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:08:04.587-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:08:04.588-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:08:04.752-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.416 seconds
+[2026-03-07T17:11:33.342-0800] {processor.py:186} INFO - Started process (PID=7657) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:11:33.345-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:11:33.346-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:11:33.346-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:11:33.447-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:11:33.446-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:11:33.448-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:11:33.447-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:11:33.448-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:11:33.553-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.215 seconds
+[2026-03-07T17:14:59.050-0800] {processor.py:186} INFO - Started process (PID=7805) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:14:59.052-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:14:59.054-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:14:59.054-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:14:59.147-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:14:59.146-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:14:59.148-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:14:59.147-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:14:59.148-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:14:59.241-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.193 seconds
+[2026-03-07T17:18:51.066-0800] {processor.py:186} INFO - Started process (PID=7962) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:18:51.069-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:18:51.071-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:18:51.070-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:18:51.180-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:18:51.180-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:18:51.181-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:18:51.181-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:18:51.181-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:18:51.290-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.226 seconds
+[2026-03-07T17:22:07.506-0800] {processor.py:186} INFO - Started process (PID=8124) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:22:07.508-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:22:07.509-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:22:07.509-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:22:07.600-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:22:07.599-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:22:07.601-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:22:07.600-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:22:07.601-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:22:07.688-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.185 seconds
+[2026-03-07T17:45:13.684-0800] {processor.py:186} INFO - Started process (PID=8307) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:45:13.686-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T17:45:13.687-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:45:13.687-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:45:13.775-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:45:13.774-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T17:45:13.775-0800] {logging_mixin.py:190} INFO - [2026-03-07T17:45:13.775-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T17:45:13.776-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T17:45:13.859-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.177 seconds
+[2026-03-07T23:48:09.841-0800] {processor.py:186} INFO - Started process (PID=8604) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T23:48:09.842-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T23:48:09.844-0800] {logging_mixin.py:190} INFO - [2026-03-07T23:48:09.843-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T23:48:09.962-0800] {logging_mixin.py:190} INFO - [2026-03-07T23:48:09.961-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T23:48:09.963-0800] {logging_mixin.py:190} INFO - [2026-03-07T23:48:09.962-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T23:48:09.963-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T23:48:10.077-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.239 seconds
+[2026-03-07T23:52:31.853-0800] {processor.py:186} INFO - Started process (PID=8790) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T23:52:31.855-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-07T23:52:31.856-0800] {logging_mixin.py:190} INFO - [2026-03-07T23:52:31.856-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T23:52:31.981-0800] {logging_mixin.py:190} INFO - [2026-03-07T23:52:31.980-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-07T23:52:31.982-0800] {logging_mixin.py:190} INFO - [2026-03-07T23:52:31.981-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-07T23:52:31.982-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-07T23:52:32.090-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.241 seconds
+[2026-03-08T01:03:52.406-0800] {processor.py:186} INFO - Started process (PID=9058) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T01:03:52.408-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T01:03:52.409-0800] {logging_mixin.py:190} INFO - [2026-03-08T01:03:52.409-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T01:03:52.498-0800] {logging_mixin.py:190} INFO - [2026-03-08T01:03:52.498-0800] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T01:03:52.499-0800] {logging_mixin.py:190} INFO - [2026-03-08T01:03:52.498-0800] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T01:03:52.499-0800] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T01:03:52.582-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.179 seconds
+[2026-03-08T08:18:50.548-0700] {processor.py:186} INFO - Started process (PID=9427) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:18:50.550-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:18:50.551-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:18:50.551-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:18:50.645-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:18:50.644-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:18:50.645-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:18:50.645-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:18:50.645-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:18:50.739-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.195 seconds
+[2026-03-08T08:22:36.924-0700] {processor.py:186} INFO - Started process (PID=9608) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:22:36.931-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:22:36.932-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:22:36.932-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:22:37.082-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:22:37.081-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:22:37.082-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:22:37.082-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:22:37.082-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:22:37.222-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.302 seconds
+[2026-03-08T08:26:07.845-0700] {processor.py:186} INFO - Started process (PID=9766) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:26:07.847-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:26:07.848-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:26:07.848-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:26:07.953-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:26:07.952-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:26:07.953-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:26:07.953-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:26:07.954-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:26:08.067-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.226 seconds
+[2026-03-08T08:29:32.080-0700] {processor.py:186} INFO - Started process (PID=9918) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:29:32.081-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:29:32.082-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:29:32.082-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:29:32.190-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:29:32.189-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:29:32.190-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:29:32.190-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:29:32.190-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:29:32.279-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.202 seconds
+[2026-03-08T08:33:00.953-0700] {processor.py:186} INFO - Started process (PID=10076) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:33:00.956-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:33:00.957-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:33:00.957-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:33:01.049-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:33:01.048-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:33:01.049-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:33:01.049-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:33:01.049-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:33:01.140-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.190 seconds
+[2026-03-08T08:36:08.072-0700] {processor.py:186} INFO - Started process (PID=10220) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:36:08.073-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:36:08.074-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:36:08.074-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:36:08.181-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:36:08.180-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:36:08.181-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:36:08.181-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:36:08.181-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:36:08.267-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.200 seconds
+[2026-03-08T08:39:43.573-0700] {processor.py:186} INFO - Started process (PID=10384) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:39:43.575-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:39:43.577-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:39:43.576-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:39:43.701-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:39:43.700-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:39:43.701-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:39:43.701-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:39:43.702-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:39:43.824-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.254 seconds
+[2026-03-08T08:43:16.554-0700] {processor.py:186} INFO - Started process (PID=10521) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:43:16.556-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:43:16.557-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:43:16.557-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:43:16.649-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:43:16.647-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:43:16.649-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:43:16.649-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:43:16.649-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:43:16.736-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.185 seconds
+[2026-03-08T08:46:32.731-0700] {processor.py:186} INFO - Started process (PID=10667) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:46:32.733-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:46:32.735-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:46:32.734-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:46:32.829-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:46:32.828-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:46:32.829-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:46:32.829-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:46:32.830-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:46:32.922-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.194 seconds
+[2026-03-08T08:49:34.489-0700] {processor.py:186} INFO - Started process (PID=10841) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:49:34.490-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:49:34.491-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:49:34.491-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:49:34.584-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:49:34.583-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:49:34.584-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:49:34.584-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:49:34.585-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:49:34.672-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.186 seconds
+[2026-03-08T08:52:34.980-0700] {processor.py:186} INFO - Started process (PID=11070) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:52:34.982-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:52:34.983-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:52:34.983-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:52:35.074-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:52:35.074-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:52:35.075-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:52:35.075-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:52:35.075-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:52:35.179-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.202 seconds
+[2026-03-08T08:55:31.819-0700] {processor.py:186} INFO - Started process (PID=11227) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:55:31.820-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:55:31.821-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:55:31.821-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:55:31.913-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:55:31.912-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:55:31.913-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:55:31.913-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:55:31.913-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:55:32.003-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.187 seconds
+[2026-03-08T08:58:33.008-0700] {processor.py:186} INFO - Started process (PID=11372) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:58:33.010-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T08:58:33.012-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:58:33.012-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:58:33.136-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:58:33.135-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T08:58:33.136-0700] {logging_mixin.py:190} INFO - [2026-03-08T08:58:33.136-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T08:58:33.136-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T08:58:33.281-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.278 seconds
+[2026-03-08T09:01:37.908-0700] {processor.py:186} INFO - Started process (PID=11531) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:01:37.910-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T09:01:37.912-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:01:37.911-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:01:38.015-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:01:38.014-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T09:01:38.015-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:01:38.015-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T09:01:38.016-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:01:38.132-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.228 seconds
+[2026-03-08T09:12:37.259-0700] {processor.py:186} INFO - Started process (PID=11709) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:12:37.261-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T09:12:37.263-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:12:37.262-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:12:37.360-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:12:37.359-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T09:12:37.360-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:12:37.360-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T09:12:37.360-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:12:37.453-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.197 seconds
+[2026-03-08T09:15:42.377-0700] {processor.py:186} INFO - Started process (PID=11853) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:15:42.379-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T09:15:42.381-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:15:42.381-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:15:42.499-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:15:42.498-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T09:15:42.499-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:15:42.499-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T09:15:42.500-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:15:42.630-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.257 seconds
+[2026-03-08T09:18:48.580-0700] {processor.py:186} INFO - Started process (PID=12022) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:18:48.581-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T09:18:48.582-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:18:48.582-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:18:48.676-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:18:48.674-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T09:18:48.676-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:18:48.676-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T09:18:48.676-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:18:48.765-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.189 seconds
+[2026-03-08T09:22:02.706-0700] {processor.py:186} INFO - Started process (PID=12170) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:22:02.708-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T09:22:02.710-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:22:02.710-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:22:02.807-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:22:02.806-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T09:22:02.807-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:22:02.807-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T09:22:02.808-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:22:02.900-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.197 seconds
+[2026-03-08T09:51:18.378-0700] {processor.py:186} INFO - Started process (PID=12343) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:51:18.379-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T09:51:18.380-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:51:18.380-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:51:18.470-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:51:18.469-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T09:51:18.470-0700] {logging_mixin.py:190} INFO - [2026-03-08T09:51:18.470-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T09:51:18.470-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T09:51:18.553-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.178 seconds
+[2026-03-08T10:46:42.730-0700] {processor.py:186} INFO - Started process (PID=12507) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:46:42.731-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T10:46:42.732-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:46:42.732-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:46:42.824-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:46:42.823-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T10:46:42.824-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:46:42.824-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T10:46:42.825-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:46:42.910-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.183 seconds
+[2026-03-08T10:50:35.786-0700] {processor.py:186} INFO - Started process (PID=12703) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:50:35.792-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T10:50:35.795-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:50:35.794-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:50:35.942-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:50:35.941-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T10:50:35.942-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:50:35.942-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T10:50:35.943-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:50:36.256-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.478 seconds
+[2026-03-08T10:54:33.006-0700] {processor.py:186} INFO - Started process (PID=12888) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:54:33.008-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T10:54:33.009-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:54:33.009-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:54:33.118-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:54:33.118-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T10:54:33.119-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:54:33.119-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T10:54:33.119-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:54:33.270-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.268 seconds
+[2026-03-08T10:58:18.852-0700] {processor.py:186} INFO - Started process (PID=13063) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:58:18.854-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T10:58:18.855-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:58:18.855-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:58:18.943-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:58:18.943-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T10:58:18.944-0700] {logging_mixin.py:190} INFO - [2026-03-08T10:58:18.944-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T10:58:18.944-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T10:58:19.031-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.182 seconds
+[2026-03-08T11:01:42.514-0700] {processor.py:186} INFO - Started process (PID=13218) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T11:01:42.516-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T11:01:42.517-0700] {logging_mixin.py:190} INFO - [2026-03-08T11:01:42.517-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T11:01:42.625-0700] {logging_mixin.py:190} INFO - [2026-03-08T11:01:42.625-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T11:01:42.626-0700] {logging_mixin.py:190} INFO - [2026-03-08T11:01:42.625-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T11:01:42.626-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T11:01:42.729-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.221 seconds
+[2026-03-08T11:07:20.413-0700] {processor.py:186} INFO - Started process (PID=13379) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T11:07:20.414-0700] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2026-03-08T11:07:20.415-0700] {logging_mixin.py:190} INFO - [2026-03-08T11:07:20.415-0700] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T11:07:20.502-0700] {logging_mixin.py:190} INFO - [2026-03-08T11:07:20.502-0700] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2026-03-08T11:07:20.503-0700] {logging_mixin.py:190} INFO - [2026-03-08T11:07:20.502-0700] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2026-03-08T11:07:20.503-0700] {processor.py:927} WARNING - No viable dags retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2026-03-08T11:07:20.588-0700] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.178 seconds

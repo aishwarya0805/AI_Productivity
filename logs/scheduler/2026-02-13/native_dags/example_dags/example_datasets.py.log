@@ -1,0 +1,150 @@
+[2026-02-12T18:17:41.269-0800] {processor.py:157} INFO - Started process (PID=20705) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-12T18:17:41.273-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-12T18:17:41.274-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:41.274-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-12T18:17:41.307-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_1_never_scheduled', 'dataset_consumes_unknown_never_scheduled', 'dataset_consumes_1_and_2', 'dataset_produces_1', 'dataset_produces_2', 'dataset_consumes_1']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-12T18:17:42.115-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.115-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.125-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.125-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.131-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.131-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.131-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.131-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dataset_consumes_1_never_scheduled' as access control is unset.
+[2026-02-12T18:17:42.144-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.143-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.149-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.149-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.159-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.159-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.159-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.159-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dataset_consumes_unknown_never_scheduled' as access control is unset.
+[2026-02-12T18:17:42.171-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.171-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.178-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.177-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.185-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.185-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.185-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.185-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dataset_consumes_1_and_2' as access control is unset.
+[2026-02-12T18:17:42.199-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.199-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.206-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.206-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.214-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.214-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.214-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.214-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dataset_produces_1' as access control is unset.
+[2026-02-12T18:17:42.230-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.230-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.236-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.236-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.242-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.242-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.242-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.242-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dataset_produces_2' as access control is unset.
+[2026-02-12T18:17:42.254-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.254-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.261-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.261-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.267-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.266-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:42.267-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.267-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dataset_consumes_1' as access control is unset.
+[2026-02-12T18:17:42.267-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.267-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-12T18:17:42.277-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.277-0800] {dag.py:2937} INFO - Creating ORM DAG for dataset_consumes_unknown_never_scheduled
+[2026-02-12T18:17:42.278-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.277-0800] {dag.py:2937} INFO - Creating ORM DAG for dataset_consumes_1_never_scheduled
+[2026-02-12T18:17:42.278-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.278-0800] {dag.py:2937} INFO - Creating ORM DAG for dataset_produces_2
+[2026-02-12T18:17:42.279-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.279-0800] {dag.py:2937} INFO - Creating ORM DAG for dataset_consumes_1
+[2026-02-12T18:17:42.279-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.279-0800] {dag.py:2937} INFO - Creating ORM DAG for dataset_consumes_1_and_2
+[2026-02-12T18:17:42.280-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.280-0800] {dag.py:2937} INFO - Creating ORM DAG for dataset_produces_1
+[2026-02-12T18:17:42.291-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.291-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-12T18:17:42.292-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.292-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-12T18:17:42.293-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.292-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-12T18:17:42.293-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.293-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-12T18:17:42.297-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.296-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-12T18:17:42.297-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:42.297-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-12T18:17:42.328-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 1.059 seconds
+[2026-02-12T18:20:05.633-0800] {processor.py:157} INFO - Started process (PID=20789) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-12T18:20:05.637-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-12T18:20:05.638-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.638-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-12T18:20:05.669-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_produces_1', 'dataset_consumes_1_never_scheduled', 'dataset_produces_2', 'dataset_consumes_1_and_2', 'dataset_consumes_unknown_never_scheduled', 'dataset_consumes_1']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-12T18:20:05.862-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.862-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-12T18:20:05.879-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.878-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-12T18:20:05.882-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.882-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-12T18:20:05.883-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.883-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-12T18:20:05.884-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.884-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-12T18:20:05.886-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.886-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-12T18:20:05.887-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:20:05.887-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-12T18:20:05.916-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.285 seconds
+[2026-02-13T14:53:43.821-0800] {processor.py:157} INFO - Started process (PID=2574) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T14:53:43.825-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T14:53:43.826-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:43.826-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T14:53:43.857-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_1', 'dataset_consumes_unknown_never_scheduled', 'dataset_produces_1', 'dataset_produces_2', 'dataset_consumes_1_never_scheduled', 'dataset_consumes_1_and_2']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T14:53:44.042-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.041-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T14:53:44.057-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.057-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T14:53:44.060-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.060-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T14:53:44.061-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.060-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T14:53:44.061-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.061-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T14:53:44.063-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.063-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T14:53:44.064-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:44.064-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T14:53:44.093-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.273 seconds
+[2026-02-13T14:57:17.907-0800] {processor.py:157} INFO - Started process (PID=2706) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T14:57:17.911-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T14:57:17.912-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:17.912-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T14:57:17.945-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_1_and_2', 'dataset_consumes_1', 'dataset_consumes_unknown_never_scheduled', 'dataset_produces_2', 'dataset_produces_1', 'dataset_consumes_1_never_scheduled']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T14:57:18.160-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.159-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T14:57:18.180-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.180-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T14:57:18.183-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.183-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T14:57:18.185-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.184-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T14:57:18.186-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.186-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T14:57:18.191-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.191-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T14:57:18.192-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:57:18.192-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T14:57:18.230-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.324 seconds
+[2026-02-13T15:01:08.357-0800] {processor.py:157} INFO - Started process (PID=2867) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:01:08.362-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T15:01:08.363-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.363-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:01:08.392-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_produces_1', 'dataset_produces_2', 'dataset_consumes_unknown_never_scheduled', 'dataset_consumes_1_and_2', 'dataset_consumes_1', 'dataset_consumes_1_never_scheduled']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:01:08.589-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.589-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T15:01:08.609-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.609-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T15:01:08.612-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.612-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T15:01:08.613-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.613-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T15:01:08.614-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.614-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T15:01:08.616-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.616-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:01:08.617-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:01:08.617-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T15:01:08.652-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.296 seconds
+[2026-02-13T15:03:26.116-0800] {processor.py:157} INFO - Started process (PID=2943) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:03:26.120-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T15:03:26.120-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.120-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:03:26.152-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_unknown_never_scheduled', 'dataset_produces_2', 'dataset_consumes_1_never_scheduled', 'dataset_consumes_1', 'dataset_consumes_1_and_2', 'dataset_produces_1']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:03:26.333-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.332-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T15:03:26.349-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.349-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T15:03:26.353-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.353-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T15:03:26.359-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.358-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T15:03:26.360-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.360-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T15:03:26.362-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.362-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:03:26.365-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:26.365-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T15:03:26.415-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.300 seconds
+[2026-02-13T15:06:51.919-0800] {processor.py:157} INFO - Started process (PID=3108) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:06:51.924-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T15:06:51.924-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:51.924-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:06:51.955-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_1_and_2', 'dataset_consumes_1_never_scheduled', 'dataset_consumes_1', 'dataset_consumes_unknown_never_scheduled', 'dataset_produces_2', 'dataset_produces_1']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:06:52.130-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.130-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T15:06:52.149-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.149-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T15:06:52.151-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.151-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T15:06:52.152-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.152-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T15:06:52.153-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.153-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T15:06:52.155-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.155-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:06:52.156-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:52.156-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T15:06:52.184-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.266 seconds
+[2026-02-13T15:10:03.594-0800] {processor.py:157} INFO - Started process (PID=3227) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:10:03.599-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T15:10:03.600-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.599-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:10:03.630-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_1', 'dataset_consumes_unknown_never_scheduled', 'dataset_consumes_1_and_2', 'dataset_produces_2', 'dataset_produces_1', 'dataset_consumes_1_never_scheduled']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:10:03.799-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.799-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T15:10:03.815-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.815-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T15:10:03.818-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.818-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T15:10:03.819-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.818-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T15:10:03.819-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.819-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T15:10:03.822-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.821-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:10:03.822-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:10:03.822-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T15:10:03.851-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.258 seconds
+[2026-02-13T15:13:16.291-0800] {processor.py:157} INFO - Started process (PID=3335) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:13:16.297-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T15:13:16.300-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:16.298-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:13:16.352-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_unknown_never_scheduled', 'dataset_produces_2', 'dataset_consumes_1_and_2', 'dataset_produces_1', 'dataset_consumes_1_never_scheduled', 'dataset_consumes_1']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:13:17.149-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.147-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T15:13:17.185-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.185-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T15:13:17.189-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.189-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T15:13:17.191-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.191-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T15:13:17.194-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.194-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T15:13:17.199-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.198-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:13:17.202-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:13:17.202-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T15:13:17.272-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.992 seconds
+[2026-02-13T15:57:45.829-0800] {processor.py:157} INFO - Started process (PID=1109) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:57:45.834-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2026-02-13T15:57:45.839-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:45.838-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:57:45.880-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dataset_consumes_1', 'dataset_consumes_unknown_never_scheduled', 'dataset_consumes_1_never_scheduled', 'dataset_produces_1', 'dataset_consumes_1_and_2', 'dataset_produces_2']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py
+[2026-02-13T15:57:46.183-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.183-0800] {dag.py:2915} INFO - Sync 6 DAGs
+[2026-02-13T15:57:46.215-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.215-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2026-02-13T15:57:46.219-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.218-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2026-02-13T15:57:46.220-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.220-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2026-02-13T15:57:46.224-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.223-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2026-02-13T15:57:46.231-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.230-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_1 to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:57:46.232-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:46.231-0800] {dag.py:3696} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2026-02-13T15:57:46.282-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_datasets.py took 0.454 seconds

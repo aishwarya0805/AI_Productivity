@@ -1,0 +1,33 @@
+[2026-03-04T15:46:49.241-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-04T15:46:49.268-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_kaggle_download.download_dataset manual__2026-03-04T23:44:30.466905+00:00 [queued]>
+[2026-03-04T15:46:49.279-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_kaggle_download.download_dataset manual__2026-03-04T23:44:30.466905+00:00 [queued]>
+[2026-03-04T15:46:49.281-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 2
+[2026-03-04T15:46:49.305-0800] {taskinstance.py:2907} INFO - Executing <Task(BashOperator): download_dataset> on 2026-03-04 23:44:30.466905+00:00
+[2026-03-04T15:46:49.309-0800] {standard_task_runner.py:72} INFO - Started process 13455 to run task
+[2026-03-04T15:46:49.324-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_kaggle_download', 'download_dataset', 'manual__2026-03-04T23:44:30.466905+00:00', '--job-id', '208', '--raw', '--subdir', 'DAGS_FOLDER/data_download_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpilrum65m']
+[2026-03-04T15:46:49.334-0800] {standard_task_runner.py:105} INFO - Job 208: Subtask download_dataset
+[2026-03-04T15:46:49.449-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_kaggle_download.download_dataset manual__2026-03-04T23:44:30.466905+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-04T15:46:49.617-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='dag_kaggle_download' AIRFLOW_CTX_TASK_ID='download_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-03-04T23:44:30.466905+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-04T23:44:30.466905+00:00'
+[2026-03-04T15:46:49.620-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-04T15:46:49.622-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-04T15:46:49.623-0800] {logging_mixin.py:190} INFO - Current task name:download_dataset state:running start_date:2026-03-04 23:46:49.268499+00:00
+[2026-03-04T15:46:49.624-0800] {logging_mixin.py:190} INFO - Dag name:dag_kaggle_download and current dag run status:running
+[2026-03-04T15:46:49.625-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-04T15:46:49.639-0800] {subprocess.py:78} INFO - Tmp dir root location: /var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T
+[2026-03-04T15:46:49.640-0800] {subprocess.py:88} INFO - Running command: ['/bin/bash', '-c', '\n        kaggle datasets download vishardmehta/ai-tool-usage-and-workplace-productivity-dataset         -p /Users/sameer/airflow/data         --unzip\n        ']
+[2026-03-04T15:46:49.667-0800] {subprocess.py:99} INFO - Output:
+[2026-03-04T15:46:52.584-0800] {subprocess.py:106} INFO - Dataset URL: https://www.kaggle.com/datasets/vishardmehta/ai-tool-usage-and-workplace-productivity-dataset
+[2026-03-04T15:46:52.585-0800] {subprocess.py:106} INFO - License(s): CC0-1.0
+[2026-03-04T15:46:52.586-0800] {subprocess.py:106} INFO - Downloading ai-tool-usage-and-workplace-productivity-dataset.zip to /Users/sameer/airflow/data
+[2026-03-04T15:46:52.735-0800] {subprocess.py:106} INFO -   0%|          | 0.00/305k [00:00<?, ?B/s]100%|██████████| 305k/305k [00:00<00:00, 2.11MB/s]100%|██████████| 305k/305k [00:00<00:00, 2.09MB/s]
+[2026-03-04T15:46:52.750-0800] {subprocess.py:106} INFO - 
+[2026-03-04T15:46:52.842-0800] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-03-04T15:46:52.866-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-04T15:46:52.867-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=dag_kaggle_download, task_id=download_dataset, run_id=manual__2026-03-04T23:44:30.466905+00:00, execution_date=20260304T234430, start_date=20260304T234649, end_date=20260304T234652
+[2026-03-04T15:46:52.883-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-03-04T15:46:52.884-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-03-04T15:46:52.884-0800] {logging_mixin.py:190} INFO - Dag name:dag_kaggle_download queued_at:2026-03-04 23:44:30.597570+00:00
+[2026-03-04T15:46:52.885-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:BashOperator
+[2026-03-04T15:46:52.903-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-03-04T15:46:52.929-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-04T15:46:52.932-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

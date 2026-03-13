@@ -1,0 +1,201 @@
+[2026-02-11T17:42:56.810-0800] {processor.py:157} INFO - Started process (PID=7232) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:42:56.814-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T17:42:56.814-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:56.814-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:42:56.865-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:42:57.658-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.658-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-11T17:42:57.667-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.666-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-11T17:42:57.672-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.672-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-11T17:42:57.673-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.672-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_branch_operator' as access control is unset.
+[2026-02-11T17:42:57.673-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.673-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:42:57.683-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.683-0800] {dag.py:2937} INFO - Creating ORM DAG for example_branch_operator
+[2026-02-11T17:42:57.691-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:42:57.691-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T17:42:57.709-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.900 seconds
+[2026-02-11T17:46:20.852-0800] {processor.py:157} INFO - Started process (PID=7373) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:46:20.857-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T17:46:20.857-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:46:20.857-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:46:20.899-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:46:21.065-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:46:21.065-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:46:21.082-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:46:21.082-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T17:46:21.099-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.248 seconds
+[2026-02-11T17:49:28.594-0800] {processor.py:157} INFO - Started process (PID=7575) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:49:28.599-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T17:49:28.599-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:49:28.599-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:49:28.639-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:49:28.808-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:49:28.808-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:49:28.827-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:49:28.827-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T17:49:28.849-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.256 seconds
+[2026-02-11T17:52:39.062-0800] {processor.py:157} INFO - Started process (PID=7738) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:52:39.066-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T17:52:39.067-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:39.067-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:52:39.113-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:52:39.293-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:39.293-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:52:39.313-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:39.313-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T17:52:39.337-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.276 seconds
+[2026-02-11T17:56:08.636-0800] {processor.py:157} INFO - Started process (PID=7908) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:56:08.640-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T17:56:08.641-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:08.640-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:56:08.690-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:56:08.910-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:08.910-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:56:08.938-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:08.937-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T17:56:08.971-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.336 seconds
+[2026-02-11T17:59:50.854-0800] {processor.py:157} INFO - Started process (PID=8036) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:59:50.858-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T17:59:50.859-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:59:50.859-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:59:50.899-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T17:59:51.065-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:59:51.064-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:59:51.083-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:59:51.083-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T17:59:51.104-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.251 seconds
+[2026-02-11T19:02:23.304-0800] {processor.py:157} INFO - Started process (PID=8147) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T19:02:23.308-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T19:02:23.309-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:02:23.309-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T19:02:23.347-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T19:02:23.510-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:02:23.510-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T19:02:23.527-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:02:23.527-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T19:02:23.546-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.243 seconds
+[2026-02-11T22:22:23.523-0800] {processor.py:157} INFO - Started process (PID=8346) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:22:23.529-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T22:22:23.530-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:22:23.530-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:22:23.592-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:22:23.787-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:22:23.787-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:22:23.807-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:22:23.807-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T22:22:23.829-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.308 seconds
+[2026-02-11T22:26:21.357-0800] {processor.py:157} INFO - Started process (PID=8488) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:26:21.361-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T22:26:21.362-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:26:21.361-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:26:21.402-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:26:21.585-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:26:21.585-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:26:21.607-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:26:21.607-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T22:26:21.632-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.276 seconds
+[2026-02-11T22:29:25.412-0800] {processor.py:157} INFO - Started process (PID=8607) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:29:25.420-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-11T22:29:25.425-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:29:25.425-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:29:25.470-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-11T22:29:25.652-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:29:25.652-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:29:25.672-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:29:25.672-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-11T22:29:25.712-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.301 seconds
+[2026-02-12T12:03:07.304-0800] {processor.py:157} INFO - Started process (PID=8972) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:03:07.308-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T12:03:07.309-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:03:07.309-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:03:07.348-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:03:07.511-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:03:07.511-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:03:07.529-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:03:07.529-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T12:03:07.548-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.245 seconds
+[2026-02-12T12:06:24.505-0800] {processor.py:157} INFO - Started process (PID=9165) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:06:24.509-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T12:06:24.510-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:06:24.509-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:06:24.550-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:06:24.712-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:06:24.712-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:06:24.729-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:06:24.729-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T12:06:24.748-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.244 seconds
+[2026-02-12T12:09:03.396-0800] {processor.py:157} INFO - Started process (PID=9283) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:09:03.401-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T12:09:03.401-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:09:03.401-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:09:03.442-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:09:03.606-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:09:03.606-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:09:03.624-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:09:03.624-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T12:09:03.643-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.248 seconds
+[2026-02-12T12:12:02.828-0800] {processor.py:157} INFO - Started process (PID=9404) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:12:02.835-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T12:12:02.836-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:12:02.835-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:12:02.910-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:12:03.184-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:12:03.184-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:12:03.201-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:12:03.201-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T12:12:03.218-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.392 seconds
+[2026-02-12T12:51:46.781-0800] {processor.py:157} INFO - Started process (PID=9577) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:51:46.788-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T12:51:46.789-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:51:46.788-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:51:46.851-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:51:47.051-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:51:47.051-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:51:47.085-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:51:47.085-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T12:51:47.117-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.338 seconds
+[2026-02-12T12:55:56.800-0800] {processor.py:157} INFO - Started process (PID=9720) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:55:56.805-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T12:55:56.806-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:55:56.805-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:55:56.851-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T12:55:57.028-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:55:57.027-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:55:57.047-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:55:57.046-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T12:55:57.067-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.268 seconds
+[2026-02-12T13:15:22.884-0800] {processor.py:157} INFO - Started process (PID=9891) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:15:22.888-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:15:22.889-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:15:22.889-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:15:22.936-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:15:23.103-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:15:23.103-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:15:23.126-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:15:23.126-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:15:23.150-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.267 seconds
+[2026-02-12T13:17:53.952-0800] {processor.py:157} INFO - Started process (PID=9974) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:17:53.956-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:17:53.957-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:17:53.957-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:17:53.996-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:17:54.159-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:17:54.159-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:17:54.177-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:17:54.177-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:17:54.196-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.245 seconds
+[2026-02-12T13:20:32.698-0800] {processor.py:157} INFO - Started process (PID=10080) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:20:32.703-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:20:32.703-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:20:32.703-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:20:32.743-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:20:32.905-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:20:32.905-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:20:32.922-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:20:32.922-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:20:32.940-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.244 seconds
+[2026-02-12T13:24:03.961-0800] {processor.py:157} INFO - Started process (PID=10203) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:24:03.966-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:24:03.967-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:24:03.967-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:24:04.034-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:24:04.272-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:24:04.271-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:24:04.303-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:24:04.303-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:24:04.344-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.384 seconds
+[2026-02-12T13:27:15.245-0800] {processor.py:157} INFO - Started process (PID=10365) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:27:15.250-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:27:15.251-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:27:15.251-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:27:15.294-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:27:15.467-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:27:15.466-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:27:15.485-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:27:15.485-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:27:15.506-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.263 seconds
+[2026-02-12T13:30:37.557-0800] {processor.py:157} INFO - Started process (PID=10495) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:30:37.563-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:30:37.564-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:30:37.564-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:30:37.618-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:30:37.823-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:30:37.823-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:30:37.843-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:30:37.843-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:30:37.865-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.310 seconds
+[2026-02-12T13:33:49.875-0800] {processor.py:157} INFO - Started process (PID=10659) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:33:49.879-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:33:49.880-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:49.880-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:33:49.919-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:33:50.084-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:50.084-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:33:50.101-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:50.101-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:33:50.120-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.247 seconds
+[2026-02-12T13:36:34.219-0800] {processor.py:157} INFO - Started process (PID=10772) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:36:34.223-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:36:34.224-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:36:34.224-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:36:34.265-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:36:34.439-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:36:34.439-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:36:34.456-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:36:34.456-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:36:34.475-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.257 seconds
+[2026-02-12T13:40:07.788-0800] {processor.py:157} INFO - Started process (PID=10919) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:40:07.793-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:40:07.794-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:40:07.794-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:40:07.835-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:40:08.015-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:40:08.015-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:40:08.034-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:40:08.034-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:40:08.056-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.269 seconds
+[2026-02-12T13:43:42.941-0800] {processor.py:157} INFO - Started process (PID=11041) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:43:42.946-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:43:42.946-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:43:42.946-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:43:42.986-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:43:43.147-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:43:43.147-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:43:43.164-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:43:43.164-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:43:43.183-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.243 seconds
+[2026-02-12T13:46:59.687-0800] {processor.py:157} INFO - Started process (PID=11173) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:46:59.691-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:46:59.692-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:46:59.692-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:46:59.731-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:46:59.890-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:46:59.890-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:46:59.908-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:46:59.908-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:46:59.927-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.241 seconds
+[2026-02-12T13:50:18.222-0800] {processor.py:157} INFO - Started process (PID=11291) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:50:18.227-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py for tasks to queue
+[2026-02-12T13:50:18.227-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:50:18.227-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:50:18.268-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_branch_operator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py
+[2026-02-12T13:50:18.434-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:50:18.434-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:50:18.451-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:50:18.451-0800] {dag.py:3696} INFO - Setting next_dagrun for example_branch_operator to 2026-02-11T00:00:00+00:00, run_after=2026-02-12T00:00:00+00:00
+[2026-02-12T13:50:18.471-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_operator.py took 0.250 seconds

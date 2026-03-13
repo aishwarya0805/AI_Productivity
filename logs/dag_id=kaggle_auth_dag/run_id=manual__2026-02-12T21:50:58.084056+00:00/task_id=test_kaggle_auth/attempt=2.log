@@ -1,0 +1,17 @@
+[2026-02-12T13:54:43.839-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [queued]>
+[2026-02-12T13:54:43.848-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [queued]>
+[2026-02-12T13:54:43.848-0800] {taskinstance.py:1359} INFO - Starting attempt 2 of 1
+[2026-02-12T13:54:43.866-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): test_kaggle_auth> on 2026-02-12 21:50:58.084056+00:00
+[2026-02-12T13:54:43.869-0800] {standard_task_runner.py:57} INFO - Started process 11553 to run task
+[2026-02-12T13:54:43.882-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:50:58.084056+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmp2avl7d_h']
+[2026-02-12T13:54:43.885-0800] {standard_task_runner.py:85} INFO - Job 8: Subtask test_kaggle_auth
+[2026-02-12T13:54:43.948-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-12T13:54:44.030-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='test_kaggle_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-12T21:50:58.084056+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-12T21:50:58.084056+00:00'
+[2026-02-12T13:54:44.033-0800] {logging_mixin.py:151} INFO - Hello Kaggle
+[2026-02-12T13:57:10.036-0800] {local_task_job_runner.py:294} WARNING - State of this instance has been externally set to success. Terminating instance.
+[2026-02-12T13:57:10.050-0800] {process_utils.py:131} INFO - Sending 15 to group 11553. PIDs of all processes in the group: [11553]
+[2026-02-12T13:57:10.050-0800] {process_utils.py:86} INFO - Sending the signal 15 to group 11553
+[2026-02-12T13:58:10.090-0800] {process_utils.py:149} WARNING - process psutil.Process(pid=11553, name='Python', status='running', started='13:54:43') did not respond to SIGTERM. Trying SIGKILL
+[2026-02-12T13:58:10.093-0800] {process_utils.py:86} INFO - Sending the signal 9 to group 11553
+[2026-02-12T13:58:10.112-0800] {process_utils.py:79} INFO - Process psutil.Process(pid=11553, name='Python', status='terminated', exitcode=<Negsignal.SIGKILL: -9>, started='13:54:43') (11553) terminated with exit code -9
+[2026-02-12T13:58:10.120-0800] {standard_task_runner.py:172} ERROR - Job 8 was killed before it finished (likely due to running out of memory)

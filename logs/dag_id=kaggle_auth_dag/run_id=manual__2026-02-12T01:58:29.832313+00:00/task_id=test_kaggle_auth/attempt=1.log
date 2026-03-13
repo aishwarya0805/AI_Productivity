@@ -1,0 +1,25 @@
+[2026-02-11T17:58:41.912-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T01:58:29.832313+00:00 [queued]>
+[2026-02-11T17:58:41.924-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T01:58:29.832313+00:00 [queued]>
+[2026-02-11T17:58:41.924-0800] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2026-02-11T17:58:41.966-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): test_kaggle_auth> on 2026-02-12 01:58:29.832313+00:00
+[2026-02-11T17:58:41.979-0800] {standard_task_runner.py:57} INFO - Started process 7998 to run task
+[2026-02-11T17:58:42.007-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T01:58:29.832313+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpe5d58i8v']
+[2026-02-11T17:58:42.010-0800] {standard_task_runner.py:85} INFO - Job 2: Subtask test_kaggle_auth
+[2026-02-11T17:58:42.101-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T01:58:29.832313+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-11T17:58:42.191-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='test_kaggle_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-12T01:58:29.832313+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-12T01:58:29.832313+00:00'
+[2026-02-11T17:58:42.194-0800] {taskinstance.py:1935} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 192, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 209, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 14, in test_kaggle_auth
+    datasets = api.datasets_list(page=1, search='titanic')
+               ^^^^^^^^^^^^^^^^^
+AttributeError: 'KaggleApi' object has no attribute 'datasets_list'
+[2026-02-11T17:58:42.204-0800] {taskinstance.py:1398} INFO - Marking task as FAILED. dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, execution_date=20260212T015829, start_date=20260212T015841, end_date=20260212T015842
+[2026-02-11T17:58:42.215-0800] {standard_task_runner.py:104} ERROR - Failed to execute job 2 for task test_kaggle_auth ('KaggleApi' object has no attribute 'datasets_list'; 7998)
+[2026-02-11T17:58:42.241-0800] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2026-02-11T17:58:42.260-0800] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check

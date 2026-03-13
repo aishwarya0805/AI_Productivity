@@ -1,0 +1,30 @@
+[2026-02-17T13:31:53.944-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-17T13:31:53.974-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_auth_connections.snowflake_auth manual__2026-02-17T21:31:11.697590+00:00 [queued]>
+[2026-02-17T13:31:53.990-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_auth_connections.snowflake_auth manual__2026-02-17T21:31:11.697590+00:00 [queued]>
+[2026-02-17T13:31:53.991-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 1
+[2026-02-17T13:31:54.012-0800] {taskinstance.py:2907} INFO - Executing <Task(PythonOperator): snowflake_auth> on 2026-02-17 21:31:11.697590+00:00
+[2026-02-17T13:31:54.019-0800] {standard_task_runner.py:72} INFO - Started process 78206 to run task
+[2026-02-17T13:31:54.029-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_auth_connections', 'snowflake_auth', 'manual__2026-02-17T21:31:11.697590+00:00', '--job-id', '65', '--raw', '--subdir', 'DAGS_FOLDER/auth_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpe2s95drd']
+[2026-02-17T13:31:54.035-0800] {standard_task_runner.py:105} INFO - Job 65: Subtask snowflake_auth
+[2026-02-17T13:31:54.122-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_auth_connections.snowflake_auth manual__2026-02-17T21:31:11.697590+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-17T13:31:54.258-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='dag_auth_connections' AIRFLOW_CTX_TASK_ID='snowflake_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-17T21:31:11.697590+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-17T21:31:11.697590+00:00'
+[2026-02-17T13:31:54.262-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-02-17T13:31:54.264-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-02-17T13:31:54.264-0800] {logging_mixin.py:190} INFO - Current task name:snowflake_auth state:running start_date:2026-02-17 21:31:53.975096+00:00
+[2026-02-17T13:31:54.265-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections and current dag run status:running
+[2026-02-17T13:31:54.269-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-02-17T13:31:54.279-0800] {base.py:84} INFO - Retrieving connection 'snowflake_conn3'
+[2026-02-17T13:31:54.291-0800] {connection.py:613} INFO - Snowflake Connector for Python Version: 4.3.0, Python Version: 3.11.9, Platform: macOS-12.7.6-x86_64-i386-64bit
+[2026-02-17T13:31:54.296-0800] {connection.py:1709} INFO - Connecting to GLOBAL Snowflake domain
+[2026-02-17T13:31:55.245-0800] {credentials.py:1392} INFO - Found credentials in shared credentials file: ~/.aws/credentials
+[2026-02-17T13:31:58.355-0800] {logging_mixin.py:190} INFO - Snowflake connected ✅
+[2026-02-17T13:31:58.356-0800] {python.py:240} INFO - Done. Returned value was: None
+[2026-02-17T13:31:58.362-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-02-17T13:31:58.363-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=dag_auth_connections, task_id=snowflake_auth, run_id=manual__2026-02-17T21:31:11.697590+00:00, execution_date=20260217T213111, start_date=20260217T213153, end_date=20260217T213158
+[2026-02-17T13:31:58.378-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-02-17T13:31:58.379-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-02-17T13:31:58.379-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections queued_at:2026-02-17 21:31:11.718268+00:00
+[2026-02-17T13:31:58.380-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:PythonOperator
+[2026-02-17T13:31:58.411-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-02-17T13:31:58.438-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-17T13:31:58.441-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

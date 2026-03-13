@@ -1,0 +1,75 @@
+[[34m2026-02-12T15:45:09.139-0800[0m] {[34mscheduler_job_runner.py:[0m798} INFO[0m - Starting the scheduler[0m
+[[34m2026-02-12T15:45:09.143-0800[0m] {[34mscheduler_job_runner.py:[0m805} INFO[0m - Processing each file at most -1 times[0m
+[[34m2026-02-12T15:45:09.161-0800[0m] {[34mmanager.py:[0m166} INFO[0m - Launched DagFileProcessorManager with pid: 17611[0m
+[[34m2026-02-12T15:45:09.166-0800[0m] {[34mscheduler_job_runner.py:[0m1586} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2026-02-12T15:45:09.265-0800[0m] {[34mscheduler_job_runner.py:[0m1650} INFO[0m - Reset the following 1 orphaned TaskInstances:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]>[0m
+[[34m2026-02-12T15:45:11.653-0800[0m] {[34msettings.py:[0m60} INFO[0m - Configured default timezone Timezone('UTC')[0m
+[2026-02-12T15:45:11.698-0800] {manager.py:410} WARNING - Because we cannot use more than 1 thread (parsing_processes = 2) when using sqlite. So we set parallelism to 1.
+[[34m2026-02-12T15:45:17.453-0800[0m] {[34mdagrun.py:[0m653} INFO[0m - Marking run <DagRun kaggle_auth_dag @ 2026-02-12 22:48:34+00:00: manual__2026-02-12T22:48:34+00:00, state:running, queued_at: 2026-02-12 22:48:34.803183+00:00. externally triggered: True> successful[0m
+[[34m2026-02-12T15:45:17.455-0800[0m] {[34mdagrun.py:[0m704} INFO[0m - DagRun Finished: dag_id=kaggle_auth_dag, execution_date=2026-02-12 22:48:34+00:00, run_id=manual__2026-02-12T22:48:34+00:00, run_start_date=2026-02-12 22:48:41.016205+00:00, run_end_date=2026-02-12 23:45:17.455453+00:00, run_duration=3396.439248, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-02-12 22:48:34+00:00, data_interval_end=2026-02-12 22:48:34+00:00, dag_hash=1805ab95f6b8cd8350588ab916d322d5[0m
+[[34m2026-02-12T15:45:17.484-0800[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 3 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:31:39.869905+00:00 [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:39:59.671251+00:00 [scheduled]>[0m
+[[34m2026-02-12T15:45:17.486-0800[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG kaggle_auth_dag has 0/16 running and queued tasks[0m
+[[34m2026-02-12T15:45:17.487-0800[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG kaggle_auth_dag has 1/16 running and queued tasks[0m
+[[34m2026-02-12T15:45:17.488-0800[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG kaggle_auth_dag has 2/16 running and queued tasks[0m
+[[34m2026-02-12T15:45:17.490-0800[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:31:39.869905+00:00 [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:39:59.671251+00:00 [scheduled]>[0m
+[[34m2026-02-12T15:45:17.494-0800[0m] {[34mtaskinstance.py:[0m1439} WARNING[0m - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved[0m
+[[34m2026-02-12T15:45:17.496-0800[0m] {[34mtaskinstance.py:[0m1439} WARNING[0m - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved[0m
+[[34m2026-02-12T15:45:17.497-0800[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', try_number=3, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2026-02-12T15:45:17.499-0800[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py'][0m
+[[34m2026-02-12T15:45:17.502-0800[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T23:31:39.869905+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2026-02-12T15:45:17.503-0800[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T23:31:39.869905+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py'][0m
+[[34m2026-02-12T15:45:17.504-0800[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T23:39:59.671251+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2026-02-12T15:45:17.506-0800[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T23:39:59.671251+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py'][0m
+[[34m2026-02-12T15:45:17.509-0800[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py'][0m
+[[34m2026-02-12T15:45:20.968-0800[0m] {[34mdagbag.py:[0m539} INFO[0m - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py[0m
+[[34m2026-02-12T15:45:21.535-0800[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2026-02-12T15:45:21.535-0800[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2026-02-12T15:45:21.595-0800[0m] {[34mexample_python_operator.py:[0m89} WARNING[0m - The virtalenv_python example task requires virtualenv, please install it.[0m
+[[34m2026-02-12T15:45:21.597-0800[0m] {[34mtutorial_taskflow_api_virtualenv.py:[0m29} WARNING[0m - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.[0m
+[[34m2026-02-12T15:45:22.085-0800[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2026-02-12T15:45:22.807-0800[0m] {[34mworkday.py:[0m36} WARNING[0m - Could not import pandas. Holidays will not be considered.[0m
+[[34m2026-02-12T15:45:27.914-0800[0m] {[34mtask_command.py:[0m415} INFO[0m - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [queued]> on host Sameers-MacBook-Pro.local[0m
+[[34m2026-02-12T16:00:56.897-0800[0m] {[34mscheduler_job_runner.py:[0m248} INFO[0m - Exiting gracefully upon receiving signal 15[0m
+[[34m2026-02-12T16:00:57.725-0800[0m] {[34mprocess_utils.py:[0m131} INFO[0m - Sending 15 to group 17611. PIDs of all processes in the group: [][0m
+[[34m2026-02-12T16:00:57.727-0800[0m] {[34mprocess_utils.py:[0m86} INFO[0m - Sending the signal 15 to group 17611[0m
+[[34m2026-02-12T16:00:57.728-0800[0m] {[34mprocess_utils.py:[0m100} INFO[0m - Sending the signal 15 to process 17611 as process group is missing.[0m
+[[34m2026-02-12T16:00:57.739-0800[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py'][0m
+[[34m2026-02-12T16:01:00.317-0800[0m] {[34mdagbag.py:[0m539} INFO[0m - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py[0m
+[[34m2026-02-12T16:01:00.857-0800[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2026-02-12T16:01:00.858-0800[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2026-02-12T16:01:00.925-0800[0m] {[34mexample_python_operator.py:[0m89} WARNING[0m - The virtalenv_python example task requires virtualenv, please install it.[0m
+[[34m2026-02-12T16:01:00.929-0800[0m] {[34mtutorial_taskflow_api_virtualenv.py:[0m29} WARNING[0m - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.[0m
+[[34m2026-02-12T16:01:01.503-0800[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2026-02-12T16:01:02.035-0800[0m] {[34mworkday.py:[0m36} WARNING[0m - Could not import pandas. Holidays will not be considered.[0m
+[[34m2026-02-12T16:01:07.121-0800[0m] {[34mtask_command.py:[0m415} INFO[0m - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]> on host Sameers-MacBook-Pro.local[0m
+[[34m2026-02-12T16:01:07.775-0800[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T23:31:39.869905+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py'][0m
+[[34m2026-02-12T16:01:10.192-0800[0m] {[34mdagbag.py:[0m539} INFO[0m - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py[0m
+[[34m2026-02-12T16:01:10.634-0800[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2026-02-12T16:01:10.634-0800[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2026-02-12T16:01:10.718-0800[0m] {[34mexample_python_operator.py:[0m89} WARNING[0m - The virtalenv_python example task requires virtualenv, please install it.[0m
+[[34m2026-02-12T16:01:10.720-0800[0m] {[34mtutorial_taskflow_api_virtualenv.py:[0m29} WARNING[0m - The tutorial_taskflow_api_virtualenv example DAG requires virtualenv, please install it.[0m
+[[34m2026-02-12T16:01:11.213-0800[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2026-02-12T16:01:11.703-0800[0m] {[34mworkday.py:[0m36} WARNING[0m - Could not import pandas. Holidays will not be considered.[0m
+[[34m2026-02-12T16:01:15.399-0800[0m] {[34mscheduler_job_runner.py:[0m248} INFO[0m - Exiting gracefully upon receiving signal 15[0m
+[[34m2026-02-12T16:01:15.438-0800[0m] {[34mprocess_utils.py:[0m131} INFO[0m - Sending 15 to group 17611. PIDs of all processes in the group: [][0m
+[[34m2026-02-12T16:01:15.440-0800[0m] {[34mprocess_utils.py:[0m86} INFO[0m - Sending the signal 15 to group 17611[0m
+[[34m2026-02-12T16:01:15.442-0800[0m] {[34mprocess_utils.py:[0m100} INFO[0m - Sending the signal 15 to process 17611 as process group is missing.[0m

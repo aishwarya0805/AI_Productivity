@@ -1,0 +1,14 @@
+[2026-02-19T14:53:46.745-0800] {processor.py:186} INFO - Started process (PID=6211) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2026-02-19T14:53:46.746-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py for tasks to queue
+[2026-02-19T14:53:46.747-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:46.747-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2026-02-19T14:53:46.842-0800] {processor.py:925} INFO - DAG(s) 'example_display_name' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2026-02-19T14:53:47.027-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:47.027-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:53:47.038-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:47.037-0800] {dag.py:4180} INFO - Setting next_dagrun for example_display_name to None, run_after=None
+[2026-02-19T14:53:47.057-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py took 0.315 seconds
+[2026-02-19T14:57:06.865-0800] {processor.py:186} INFO - Started process (PID=6380) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2026-02-19T14:57:06.867-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py for tasks to queue
+[2026-02-19T14:57:06.868-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:06.868-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2026-02-19T14:57:06.961-0800] {processor.py:925} INFO - DAG(s) 'example_display_name' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2026-02-19T14:57:07.057-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:07.056-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:57:07.067-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:07.067-0800] {dag.py:4180} INFO - Setting next_dagrun for example_display_name to None, run_after=None
+[2026-02-19T14:57:07.086-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py took 0.224 seconds

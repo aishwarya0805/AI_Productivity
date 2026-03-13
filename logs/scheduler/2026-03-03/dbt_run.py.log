@@ -1,0 +1,22 @@
+[2026-03-03T14:28:35.471-0800] {processor.py:186} INFO - Started process (PID=20668) to work on /Users/sameer/airflow/dags/dbt_run.py
+[2026-03-03T14:28:35.477-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/dbt_run.py for tasks to queue
+[2026-03-03T14:28:35.479-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:35.479-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/dbt_run.py
+[2026-03-03T14:28:35.531-0800] {processor.py:925} INFO - DAG(s) 'dbt_snowflake_pipeline' retrieved from /Users/sameer/airflow/dags/dbt_run.py
+[2026-03-03T14:28:37.864-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:37.863-0800] {override.py:1930} INFO - Created Permission View: can read on DAG:dbt_snowflake_pipeline
+[2026-03-03T14:28:37.901-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:37.898-0800] {override.py:1930} INFO - Created Permission View: can edit on DAG:dbt_snowflake_pipeline
+[2026-03-03T14:28:37.931-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:37.930-0800] {override.py:1930} INFO - Created Permission View: can delete on DAG:dbt_snowflake_pipeline
+[2026-03-03T14:28:37.959-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:37.958-0800] {override.py:1930} INFO - Created Permission View: can read on DAG Run:dbt_snowflake_pipeline
+[2026-03-03T14:28:37.984-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:37.983-0800] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:dbt_snowflake_pipeline
+[2026-03-03T14:28:38.013-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:38.013-0800] {override.py:1930} INFO - Created Permission View: can create on DAG Run:dbt_snowflake_pipeline
+[2026-03-03T14:28:38.049-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:38.049-0800] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:dbt_snowflake_pipeline
+[2026-03-03T14:28:38.050-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:38.050-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-03T14:28:38.152-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:38.152-0800] {dag.py:3262} INFO - Creating ORM DAG for dbt_snowflake_pipeline
+[2026-03-03T14:28:38.152-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:28:38.152-0800] {dag.py:4180} INFO - Setting next_dagrun for dbt_snowflake_pipeline to None, run_after=None
+[2026-03-03T14:28:38.216-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/dbt_run.py took 2.750 seconds
+[2026-03-03T14:29:28.853-0800] {processor.py:186} INFO - Started process (PID=20730) to work on /Users/sameer/airflow/dags/dbt_run.py
+[2026-03-03T14:29:28.857-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/dbt_run.py for tasks to queue
+[2026-03-03T14:29:28.859-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:29:28.859-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/dbt_run.py
+[2026-03-03T14:29:28.883-0800] {processor.py:925} INFO - DAG(s) 'dbt_snowflake_pipeline' retrieved from /Users/sameer/airflow/dags/dbt_run.py
+[2026-03-03T14:29:29.474-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:29:29.473-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-03T14:29:29.491-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:29:29.491-0800] {dag.py:4180} INFO - Setting next_dagrun for dbt_snowflake_pipeline to None, run_after=None
+[2026-03-03T14:29:29.516-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/dbt_run.py took 0.669 seconds

@@ -1,0 +1,14 @@
+[2026-03-03T13:35:08.559-0800] {processor.py:186} INFO - Started process (PID=19809) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-03-03T13:35:08.560-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-03-03T13:35:08.561-0800] {logging_mixin.py:190} INFO - [2026-03-03T13:35:08.561-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-03-03T13:35:09.859-0800] {processor.py:925} INFO - DAG(s) 'dag_load_snowflake' retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-03-03T13:35:09.958-0800] {logging_mixin.py:190} INFO - [2026-03-03T13:35:09.958-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-03T13:35:09.968-0800] {logging_mixin.py:190} INFO - [2026-03-03T13:35:09.968-0800] {dag.py:4180} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-03-03T13:35:09.985-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 1.429 seconds
+[2026-03-03T14:30:18.434-0800] {processor.py:186} INFO - Started process (PID=20756) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-03-03T14:30:18.438-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-03-03T14:30:18.440-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:30:18.439-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-03-03T14:30:19.968-0800] {processor.py:925} INFO - DAG(s) 'dag_load_snowflake' retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-03-03T14:30:20.113-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:30:20.112-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-03T14:30:20.180-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:30:20.177-0800] {dag.py:4180} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-03-03T14:30:20.228-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 1.797 seconds

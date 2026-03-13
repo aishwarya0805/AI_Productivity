@@ -1,0 +1,7 @@
+[2026-02-19T14:54:19.051-0800] {processor.py:186} INFO - Started process (PID=6237) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-02-19T14:54:19.052-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py for tasks to queue
+[2026-02-19T14:54:19.053-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:19.053-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-02-19T14:54:19.068-0800] {processor.py:925} INFO - DAG(s) 'example_weekday_branch_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py
+[2026-02-19T14:54:19.343-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:19.343-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:54:19.364-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:19.363-0800] {dag.py:4180} INFO - Setting next_dagrun for example_weekday_branch_operator to 2026-02-18 00:00:00+00:00, run_after=2026-02-19 00:00:00+00:00
+[2026-02-19T14:54:19.392-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_branch_day_of_week_operator.py took 0.346 seconds

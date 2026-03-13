@@ -1,0 +1,115 @@
+[2026-03-03T17:30:52.724-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-03T17:30:52.763-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_kaggle_download.trigger_snowflake_load manual__2026-03-03T22:30:46.292833+00:00 [queued]>
+[2026-03-03T17:30:52.771-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_kaggle_download.trigger_snowflake_load manual__2026-03-03T22:30:46.292833+00:00 [queued]>
+[2026-03-03T17:30:52.771-0800] {taskinstance.py:2884} INFO - Starting attempt 2 of 2
+[2026-03-03T17:30:52.790-0800] {taskinstance.py:2907} INFO - Executing <Task(TriggerDagRunOperator): trigger_snowflake_load> on 2026-03-03 22:30:46.292833+00:00
+[2026-03-03T17:30:52.797-0800] {standard_task_runner.py:72} INFO - Started process 22145 to run task
+[2026-03-03T17:30:52.804-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_kaggle_download', 'trigger_snowflake_load', 'manual__2026-03-03T22:30:46.292833+00:00', '--job-id', '175', '--raw', '--subdir', 'DAGS_FOLDER/data_download_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpi9rsmo_v']
+[2026-03-03T17:30:52.809-0800] {standard_task_runner.py:105} INFO - Job 175: Subtask trigger_snowflake_load
+[2026-03-03T17:30:52.883-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_kaggle_download.trigger_snowflake_load manual__2026-03-03T22:30:46.292833+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-03T17:30:52.999-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='dag_kaggle_download' AIRFLOW_CTX_TASK_ID='trigger_snowflake_load' AIRFLOW_CTX_EXECUTION_DATE='2026-03-03T22:30:46.292833+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-03T22:30:46.292833+00:00'
+[2026-03-03T17:30:53.000-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-03T17:30:53.001-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-03T17:30:53.002-0800] {logging_mixin.py:190} INFO - Current task name:trigger_snowflake_load state:running start_date:2026-03-04 01:30:52.764170+00:00
+[2026-03-03T17:30:53.002-0800] {logging_mixin.py:190} INFO - Dag name:dag_kaggle_download and current dag run status:running
+[2026-03-03T17:30:53.003-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-03T17:30:53.070-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:31:53.080-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:32:53.101-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:33:53.129-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:34:53.141-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:35:53.149-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:38:02.033-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:38:03.464-0800] {job.py:229} INFO - Heartbeat recovered after 72.87 seconds
+[2026-03-03T17:39:01.673-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:40:01.772-0800] {trigger_dagrun.py:257} INFO - Waiting for dag_load_snowflake on 2026-03-04 01:30:53.004638+00:00 to become allowed state ['success'] ...
+[2026-03-03T17:40:53.184-0800] {local_task_job_runner.py:245} INFO - ::endgroup::
+[2026-03-03T17:40:53.202-0800] {process_utils.py:132} INFO - Sending 15 to group 22145. PIDs of all processes in the group: [22145]
+[2026-03-03T17:40:53.203-0800] {process_utils.py:87} INFO - Sending the signal 15 to group 22145
+[2026-03-03T17:40:53.205-0800] {taskinstance.py:3117} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-03-03T17:40:53.220-0800] {taskinstance.py:3118} ERROR - Stacktrace: 
+  File "/Users/sameer/airflow-env/bin/airflow", line 8, in <module>
+    sys.exit(main())
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/__main__.py", line 62, in main
+    args.func(args)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 254, in _run_task_by_selected_method
+    return _run_task_by_local_task_job(args, ti)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 322, in _run_task_by_local_task_job
+    ret = run_job(job=job_runner.job, execute_callable=job_runner._execute)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/jobs/job.py", line 421, in run_job
+    return execute_job(job, execute_callable=execute_callable)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/jobs/job.py", line 450, in execute_job
+    ret = execute_callable()
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/jobs/local_task_job_runner.py", line 171, in _execute
+    self.task_runner.start()
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/task/task_runner/standard_task_runner.py", line 55, in start
+    self.process = self._start_by_fork()
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3029, in _run_raw_task
+    return _run_raw_task(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 282, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3184, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3208, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/trigger_dagrun.py", line 263, in execute
+    time.sleep(self.poke_interval)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3118, in signal_handler
+    self.log.error("Stacktrace: \n%s", "".join(traceback.format_stack()))
+
+[2026-03-03T17:40:53.252-0800] {taskinstance.py:3336} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/trigger_dagrun.py", line 263, in execute
+    time.sleep(self.poke_interval)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3120, in signal_handler
+    raise AirflowTaskTerminated("Task received SIGTERM signal")
+airflow.exceptions.AirflowTaskTerminated: Task received SIGTERM signal
+[2026-03-03T17:40:53.265-0800] {logging_mixin.py:190} INFO - Task instance in failure state
+[2026-03-03T17:40:53.267-0800] {logging_mixin.py:190} INFO - Task start:2026-03-04 01:30:52.764170+00:00 end:2026-03-04 01:40:53.259392+00:00 duration:600.495222
+[2026-03-03T17:40:53.268-0800] {logging_mixin.py:190} INFO - Task:<Task(TriggerDagRunOperator): trigger_snowflake_load> dag:<DAG: dag_kaggle_download> dagrun:<DagRun dag_kaggle_download @ 2026-03-03 22:30:46.292833+00:00: manual__2026-03-03T22:30:46.292833+00:00, state:running, queued_at: 2026-03-03 22:30:46.308528+00:00. externally triggered: True>
+[2026-03-03T17:40:53.268-0800] {logging_mixin.py:190} INFO - Failure caused by Task received SIGTERM signal
+[2026-03-03T17:40:53.269-0800] {taskinstance.py:1242} INFO - Marking task as FAILED. dag_id=dag_kaggle_download, task_id=trigger_snowflake_load, run_id=manual__2026-03-03T22:30:46.292833+00:00, execution_date=20260303T223046, start_date=20260304T013052, end_date=20260304T014053
+[2026-03-03T17:40:53.321-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-03T17:40:53.380-0800] {process_utils.py:80} INFO - Process psutil.Process(pid=22145, status='terminated', exitcode=2, started='17:30:52') (22145) terminated with exit code 2

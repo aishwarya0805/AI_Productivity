@@ -1,0 +1,219 @@
+2026-02-11 17:40:25,139 INFO - Starting the scheduler
+2026-02-11 17:40:25,141 INFO - Processing each file at most -1 times
+2026-02-11 17:40:25,148 INFO - Launched DagFileProcessorManager with pid: 7075
+2026-02-11 17:40:25,155 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-11 17:45:27,601 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-11 17:50:29,551 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-11 17:55:30,914 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-11 17:58:34,521 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T01:58:29.832313+00:00 [scheduled]>
+2026-02-11 17:58:34,523 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-11 17:58:34,524 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T01:58:29.832313+00:00 [scheduled]>
+2026-02-11 17:58:34,526 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-11 17:58:34,530 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T01:58:29.832313+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-11 17:58:34,531 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T01:58:29.832313+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-11 17:58:34,534 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T01:58:29.832313+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-11 17:58:42,757 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T01:58:29.832313+00:00', try_number=1, map_index=-1)
+2026-02-11 17:58:42,771 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T01:58:29.832313+00:00, map_index=-1, run_start_date=2026-02-12 01:58:41.912626+00:00, run_end_date=2026-02-12 01:58:42.201922+00:00, run_duration=0.289296, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=2, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 01:58:34.525124+00:00, queued_by_job_id=1, pid=7998
+2026-02-11 17:58:44,689 ERROR - Marking run <DagRun kaggle_auth_dag @ 2026-02-12 01:58:29.832313+00:00: manual__2026-02-12T01:58:29.832313+00:00, state:running, queued_at: 2026-02-12 01:58:30.147470+00:00. externally triggered: True> failed
+2026-02-11 17:58:44,691 INFO - DagRun Finished: dag_id=kaggle_auth_dag, execution_date=2026-02-12 01:58:29.832313+00:00, run_id=manual__2026-02-12T01:58:29.832313+00:00, run_start_date=2026-02-12 01:58:34.474777+00:00, run_end_date=2026-02-12 01:58:44.691254+00:00, run_duration=10.216477, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-02-12 01:58:29.832313+00:00, data_interval_end=2026-02-12 01:58:29.832313+00:00, dag_hash=1805ab95f6b8cd8350588ab916d322d5
+2026-02-11 18:00:31,658 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-11 22:21:35,659 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-11 22:26:36,168 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 08:35:30,999 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 08:35:31,022 INFO - Marked 1 SchedulerJob instances as failed
+2026-02-12 12:05:05,311 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 12:10:06,715 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 12:35:05,538 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 12:35:05,548 INFO - Marked 1 SchedulerJob instances as failed
+2026-02-12 12:55:52,025 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:17:19,380 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:22:17,119 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:22:14.682726+00:00 [scheduled]>
+2026-02-12 13:22:17,122 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 13:22:17,123 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:22:14.682726+00:00 [scheduled]>
+2026-02-12 13:22:17,126 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 13:22:17,128 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:22:14.682726+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 13:22:17,129 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:22:14.682726+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:22:17,132 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:22:14.682726+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:22:20,905 ERROR - Failed to execute task Command '['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:22:14.682726+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']' returned non-zero exit status 1..
+2026-02-12 13:22:20,909 INFO - Received executor event with state failed for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:22:14.682726+00:00', try_number=1, map_index=-1)
+2026-02-12 13:22:20,922 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T21:22:14.682726+00:00, map_index=-1, run_start_date=None, run_end_date=None, run_duration=None, state=queued, executor_state=failed, try_number=1, max_tries=0, job_id=None, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 21:22:17.125636+00:00, queued_by_job_id=1, pid=None
+2026-02-12 13:22:20,925 ERROR - Executor reports task instance <TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:22:14.682726+00:00 [queued]> finished (failed) although the task says it's queued. (Info: None) Was the task killed externally?
+2026-02-12 13:22:20,933 ERROR - Executor reports task instance <TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:22:14.682726+00:00 [queued]> finished (failed) although the task says it's queued. (Info: None) Was the task killed externally?
+2026-02-12 13:22:21,042 INFO - Marking task as FAILED. dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, execution_date=20260212T212214, start_date=, end_date=20260212T212220
+2026-02-12 13:22:21,139 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:22:23,783 ERROR - Marking run <DagRun kaggle_auth_dag @ 2026-02-12 21:22:14.682726+00:00: manual__2026-02-12T21:22:14.682726+00:00, state:running, queued_at: 2026-02-12 21:22:14.712965+00:00. externally triggered: True> failed
+2026-02-12 13:22:23,785 INFO - DagRun Finished: dag_id=kaggle_auth_dag, execution_date=2026-02-12 21:22:14.682726+00:00, run_id=manual__2026-02-12T21:22:14.682726+00:00, run_start_date=2026-02-12 21:22:17.088286+00:00, run_end_date=2026-02-12 21:22:23.785204+00:00, run_duration=6.696918, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-02-12 21:22:14.682726+00:00, data_interval_end=2026-02-12 21:22:14.682726+00:00, dag_hash=1805ab95f6b8cd8350588ab916d322d5
+2026-02-12 13:27:21,587 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:32:22,872 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:37:23,610 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:39:55,307 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:39:52.072105+00:00 [scheduled]>
+2026-02-12 13:39:55,309 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 13:39:55,310 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:39:52.072105+00:00 [scheduled]>
+2026-02-12 13:39:55,312 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 13:39:55,314 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:39:52.072105+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 13:39:55,315 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:39:52.072105+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:39:55,324 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:39:52.072105+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:40:03,777 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:39:52.072105+00:00', try_number=1, map_index=-1)
+2026-02-12 13:40:03,789 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T21:39:52.072105+00:00, map_index=-1, run_start_date=2026-02-12 21:40:03.132317+00:00, run_end_date=2026-02-12 21:40:03.294572+00:00, run_duration=0.162255, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=3, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 21:39:55.311182+00:00, queued_by_job_id=1, pid=10916
+2026-02-12 13:40:05,716 ERROR - Marking run <DagRun kaggle_auth_dag @ 2026-02-12 21:39:52.072105+00:00: manual__2026-02-12T21:39:52.072105+00:00, state:running, queued_at: 2026-02-12 21:39:52.084169+00:00. externally triggered: True> failed
+2026-02-12 13:40:05,717 INFO - DagRun Finished: dag_id=kaggle_auth_dag, execution_date=2026-02-12 21:39:52.072105+00:00, run_id=manual__2026-02-12T21:39:52.072105+00:00, run_start_date=2026-02-12 21:39:55.263514+00:00, run_end_date=2026-02-12 21:40:05.717805+00:00, run_duration=10.454291, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-02-12 21:39:52.072105+00:00, data_interval_end=2026-02-12 21:39:52.072105+00:00, dag_hash=1805ab95f6b8cd8350588ab916d322d5
+2026-02-12 13:42:25,217 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:44:59,434 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:44:56.564841+00:00 [scheduled]>
+2026-02-12 13:44:59,436 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 13:44:59,437 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:44:56.564841+00:00 [scheduled]>
+2026-02-12 13:44:59,440 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 13:44:59,443 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:44:56.564841+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 13:44:59,444 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:44:56.564841+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:44:59,447 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:44:56.564841+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:45:07,731 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:44:56.564841+00:00', try_number=1, map_index=-1)
+2026-02-12 13:45:07,744 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T21:44:56.564841+00:00, map_index=-1, run_start_date=2026-02-12 21:45:07.072546+00:00, run_end_date=2026-02-12 21:45:07.222333+00:00, run_duration=0.149787, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=4, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 21:44:59.438456+00:00, queued_by_job_id=1, pid=11116
+2026-02-12 13:45:09,734 ERROR - Marking run <DagRun kaggle_auth_dag @ 2026-02-12 21:44:56.564841+00:00: manual__2026-02-12T21:44:56.564841+00:00, state:running, queued_at: 2026-02-12 21:44:56.582268+00:00. externally triggered: True> failed
+2026-02-12 13:45:09,740 INFO - DagRun Finished: dag_id=kaggle_auth_dag, execution_date=2026-02-12 21:44:56.564841+00:00, run_id=manual__2026-02-12T21:44:56.564841+00:00, run_start_date=2026-02-12 21:44:59.404081+00:00, run_end_date=2026-02-12 21:45:09.740196+00:00, run_duration=10.336115, state=failed, external_trigger=True, run_type=manual, data_interval_start=2026-02-12 21:44:56.564841+00:00, data_interval_end=2026-02-12 21:44:56.564841+00:00, dag_hash=1805ab95f6b8cd8350588ab916d322d5
+2026-02-12 13:47:26,734 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:50:59,701 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [scheduled]>
+2026-02-12 13:50:59,703 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 13:50:59,704 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [scheduled]>
+2026-02-12 13:50:59,706 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 13:50:59,709 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:50:58.084056+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 13:50:59,709 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:50:58.084056+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:50:59,712 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:50:58.084056+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:54:13,766 INFO - Exiting gracefully upon receiving signal 15
+2026-02-12 13:54:14,822 INFO - Sending 15 to group 7075. PIDs of all processes in the group: [7075]
+2026-02-12 13:54:14,824 INFO - Sending the signal 15 to group 7075
+2026-02-12 13:54:14,841 INFO - Process psutil.Process(pid=7075, status='terminated', exitcode=<Negsignal.SIGTERM: -15>, started='17:40:25') (7075) terminated with exit code -15
+2026-02-12 13:54:14,862 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:50:58.084056+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:54:23,971 INFO - Sending 15 to group 7075. PIDs of all processes in the group: []
+2026-02-12 13:54:23,973 INFO - Sending the signal 15 to group 7075
+2026-02-12 13:54:23,975 INFO - Sending the signal 15 to process 7075 as process group is missing.
+2026-02-12 13:54:23,977 INFO - Exited execute loop
+2026-02-12 13:54:31,264 INFO - Starting the scheduler
+2026-02-12 13:54:31,266 INFO - Processing each file at most -1 times
+2026-02-12 13:54:31,274 INFO - Launched DagFileProcessorManager with pid: 11537
+2026-02-12 13:54:31,283 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 13:54:31,355 INFO - Reset the following 1 orphaned TaskInstances:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [running]>
+2026-02-12 13:54:36,117 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [scheduled]>
+2026-02-12 13:54:36,118 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 13:54:36,120 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:50:58.084056+00:00 [scheduled]>
+2026-02-12 13:54:36,125 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:50:58.084056+00:00', try_number=2, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 13:54:36,126 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:50:58.084056+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:54:36,129 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:50:58.084056+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:58:11,709 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:50:58.084056+00:00', try_number=2, map_index=-1)
+2026-02-12 13:58:11,775 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T21:50:58.084056+00:00, map_index=-1, run_start_date=2026-02-12 21:54:43.840203+00:00, run_end_date=2026-02-12 21:57:04.955512+00:00, run_duration=141.115309, state=success, executor_state=success, try_number=2, max_tries=0, job_id=8, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 21:54:36.121969+00:00, queued_by_job_id=7, pid=11553
+2026-02-12 13:58:11,788 ERROR - DagFileProcessorManager (PID=11537) last sent a heartbeat 215.78 seconds ago! Restarting it
+2026-02-12 13:58:11,804 INFO - Sending 15 to group 11537. PIDs of all processes in the group: [11537]
+2026-02-12 13:58:11,813 INFO - Sending the signal 15 to group 11537
+2026-02-12 13:58:12,983 INFO - Process psutil.Process(pid=11537, status='terminated', exitcode=0, started='13:54:31') (11537) terminated with exit code 0
+2026-02-12 13:58:13,009 INFO - Launched DagFileProcessorManager with pid: 11649
+2026-02-12 13:58:26,038 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:55:46.562542+00:00 [scheduled]>
+2026-02-12 13:58:26,046 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 13:58:26,048 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T21:55:46.562542+00:00 [scheduled]>
+2026-02-12 13:58:26,053 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 13:58:26,056 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:55:46.562542+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 13:58:26,060 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:55:46.562542+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 13:58:26,064 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T21:55:46.562542+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 14:48:36,400 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T21:55:46.562542+00:00', try_number=1, map_index=-1)
+2026-02-12 14:48:36,438 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T21:55:46.562542+00:00, map_index=-1, run_start_date=2026-02-12 21:58:34.649945+00:00, run_end_date=2026-02-12 22:47:25.806229+00:00, run_duration=2931.156284, state=success, executor_state=success, try_number=1, max_tries=0, job_id=9, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 21:58:26.051668+00:00, queued_by_job_id=7, pid=11670
+2026-02-12 14:48:36,453 ERROR - DagFileProcessorManager (PID=11649) last sent a heartbeat 3010.51 seconds ago! Restarting it
+2026-02-12 14:48:36,466 INFO - Sending 15 to group 11649. PIDs of all processes in the group: [11649]
+2026-02-12 14:48:36,467 INFO - Sending the signal 15 to group 11649
+2026-02-12 14:48:37,008 INFO - Process psutil.Process(pid=11649, status='terminated', exitcode=0, started='13:58:12') (11649) terminated with exit code 0
+2026-02-12 14:48:37,021 INFO - Launched DagFileProcessorManager with pid: 12779
+2026-02-12 14:48:37,072 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 14:48:37,079 INFO - Marked 1 SchedulerJob instances as failed
+2026-02-12 14:48:41,051 INFO - 1 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [scheduled]>
+2026-02-12 14:48:41,052 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 14:48:41,054 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [scheduled]>
+2026-02-12 14:48:41,057 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 14:48:41,059 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T22:48:34+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 14:48:41,061 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T22:48:34+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 14:48:41,064 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T22:48:34+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 14:54:42,106 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T22:48:34+00:00', try_number=1, map_index=-1)
+2026-02-12 14:54:42,128 INFO - TaskInstance Finished: dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, run_id=manual__2026-02-12T22:48:34+00:00, map_index=-1, run_start_date=2026-02-12 22:48:49.367501+00:00, run_end_date=None, run_duration=None, state=queued, executor_state=success, try_number=1, max_tries=0, job_id=10, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2026-02-12 22:53:40.569393+00:00, queued_by_job_id=11, pid=12786
+2026-02-12 14:54:42,144 ERROR - DagFileProcessorManager (PID=12779) last sent a heartbeat 361.14 seconds ago! Restarting it
+2026-02-12 14:54:42,156 INFO - Sending 15 to group 12779. PIDs of all processes in the group: [12779]
+2026-02-12 14:54:42,158 INFO - Sending the signal 15 to group 12779
+2026-02-12 14:54:42,905 INFO - Process psutil.Process(pid=12779, status='terminated', exitcode=0, started='14:48:37') (12779) terminated with exit code 0
+2026-02-12 14:54:42,917 INFO - Launched DagFileProcessorManager with pid: 12957
+2026-02-12 14:54:43,018 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 14:54:43,026 INFO - Marked 2 SchedulerJob instances as failed
+2026-02-12 14:54:43,036 INFO - Reset the following 2 orphaned TaskInstances:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [queued]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]>
+2026-02-12 14:54:51,534 INFO - 2 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [scheduled]>
+2026-02-12 14:54:51,536 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 14:54:51,538 INFO - DAG kaggle_auth_dag has 1/16 running and queued tasks
+2026-02-12 14:54:51,539 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [scheduled]>
+2026-02-12 14:54:51,545 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', try_number=2, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 14:54:51,546 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 14:54:51,548 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T22:48:34+00:00', try_number=2, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 14:54:51,552 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T22:48:34+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 14:54:51,557 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 15:44:04,547 INFO - Exiting gracefully upon receiving signal 15
+2026-02-12 15:44:05,505 INFO - Sending 15 to group 12957. PIDs of all processes in the group: []
+2026-02-12 15:44:05,508 INFO - Sending the signal 15 to group 12957
+2026-02-12 15:44:05,511 INFO - Sending the signal 15 to process 12957 as process group is missing.
+2026-02-12 15:44:05,524 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 15:44:15,824 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T22:48:34+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 15:44:26,456 INFO - Sending 15 to group 12957. PIDs of all processes in the group: []
+2026-02-12 15:44:26,459 INFO - Sending the signal 15 to group 12957
+2026-02-12 15:44:26,461 INFO - Sending the signal 15 to process 12957 as process group is missing.
+2026-02-12 15:44:26,463 INFO - Exited execute loop
+2026-02-12 15:45:09,139 INFO - Starting the scheduler
+2026-02-12 15:45:09,143 INFO - Processing each file at most -1 times
+2026-02-12 15:45:09,161 INFO - Launched DagFileProcessorManager with pid: 17611
+2026-02-12 15:45:09,166 INFO - Adopting or resetting orphaned tasks for active dag runs
+2026-02-12 15:45:09,265 INFO - Reset the following 1 orphaned TaskInstances:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]>
+2026-02-12 15:45:17,453 INFO - Marking run <DagRun kaggle_auth_dag @ 2026-02-12 22:48:34+00:00: manual__2026-02-12T22:48:34+00:00, state:running, queued_at: 2026-02-12 22:48:34.803183+00:00. externally triggered: True> successful
+2026-02-12 15:45:17,455 INFO - DagRun Finished: dag_id=kaggle_auth_dag, execution_date=2026-02-12 22:48:34+00:00, run_id=manual__2026-02-12T22:48:34+00:00, run_start_date=2026-02-12 22:48:41.016205+00:00, run_end_date=2026-02-12 23:45:17.455453+00:00, run_duration=3396.439248, state=success, external_trigger=True, run_type=manual, data_interval_start=2026-02-12 22:48:34+00:00, data_interval_end=2026-02-12 22:48:34+00:00, dag_hash=1805ab95f6b8cd8350588ab916d322d5
+2026-02-12 15:45:17,484 INFO - 3 tasks up for execution:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:31:39.869905+00:00 [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:39:59.671251+00:00 [scheduled]>
+2026-02-12 15:45:17,486 INFO - DAG kaggle_auth_dag has 0/16 running and queued tasks
+2026-02-12 15:45:17,487 INFO - DAG kaggle_auth_dag has 1/16 running and queued tasks
+2026-02-12 15:45:17,488 INFO - DAG kaggle_auth_dag has 2/16 running and queued tasks
+2026-02-12 15:45:17,490 INFO - Setting the following tasks to queued state:
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:31:39.869905+00:00 [scheduled]>
+	<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T23:39:59.671251+00:00 [scheduled]>
+2026-02-12 15:45:17,494 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 15:45:17,496 WARNING - cannot record scheduled_duration for task test_kaggle_auth because previous state change time has not been saved
+2026-02-12 15:45:17,497 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', try_number=3, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 15:45:17,499 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 15:45:17,502 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T23:31:39.869905+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 15:45:17,503 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T23:31:39.869905+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 15:45:17,504 INFO - Sending TaskInstanceKey(dag_id='kaggle_auth_dag', task_id='test_kaggle_auth', run_id='manual__2026-02-12T23:39:59.671251+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2026-02-12 15:45:17,506 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T23:39:59.671251+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 15:45:17,509 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 16:00:56,897 INFO - Exiting gracefully upon receiving signal 15
+2026-02-12 16:00:57,725 INFO - Sending 15 to group 17611. PIDs of all processes in the group: []
+2026-02-12 16:00:57,727 INFO - Sending the signal 15 to group 17611
+2026-02-12 16:00:57,728 INFO - Sending the signal 15 to process 17611 as process group is missing.
+2026-02-12 16:00:57,739 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 16:01:07,775 INFO - Executing command: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T23:31:39.869905+00:00', '--local', '--subdir', 'DAGS_FOLDER/test_kaggle.py']
+2026-02-12 16:01:15,399 INFO - Exiting gracefully upon receiving signal 15
+2026-02-12 16:01:15,438 INFO - Sending 15 to group 17611. PIDs of all processes in the group: []
+2026-02-12 16:01:15,440 INFO - Sending the signal 15 to group 17611
+2026-02-12 16:01:15,442 INFO - Sending the signal 15 to process 17611 as process group is missing.

@@ -1,0 +1,27 @@
+[2026-03-03T14:30:31.479-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-03T14:30:31.506-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_auth_connections.generate_dbt_profiles manual__2026-03-03T22:26:51.949735+00:00 [queued]>
+[2026-03-03T14:30:31.542-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_auth_connections.generate_dbt_profiles manual__2026-03-03T22:26:51.949735+00:00 [queued]>
+[2026-03-03T14:30:31.543-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 1
+[2026-03-03T14:30:31.574-0800] {taskinstance.py:2907} INFO - Executing <Task(PythonOperator): generate_dbt_profiles> on 2026-03-03 22:26:51.949735+00:00
+[2026-03-03T14:30:31.580-0800] {standard_task_runner.py:72} INFO - Started process 20768 to run task
+[2026-03-03T14:30:31.596-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_auth_connections', 'generate_dbt_profiles', 'manual__2026-03-03T22:26:51.949735+00:00', '--job-id', '156', '--raw', '--subdir', 'DAGS_FOLDER/auth_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpacrfcrh3']
+[2026-03-03T14:30:31.599-0800] {standard_task_runner.py:105} INFO - Job 156: Subtask generate_dbt_profiles
+[2026-03-03T14:30:31.660-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_auth_connections.generate_dbt_profiles manual__2026-03-03T22:26:51.949735+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-03T14:30:31.736-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='dag_auth_connections' AIRFLOW_CTX_TASK_ID='generate_dbt_profiles' AIRFLOW_CTX_EXECUTION_DATE='2026-03-03T22:26:51.949735+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-03T22:26:51.949735+00:00'
+[2026-03-03T14:30:31.737-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-03T14:30:31.738-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-03T14:30:31.740-0800] {logging_mixin.py:190} INFO - Current task name:generate_dbt_profiles state:running start_date:2026-03-03 22:30:31.506881+00:00
+[2026-03-03T14:30:31.740-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections and current dag run status:running
+[2026-03-03T14:30:31.741-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-03T14:30:31.748-0800] {base.py:84} INFO - Retrieving connection 'snowflake_conn3'
+[2026-03-03T14:30:31.752-0800] {logging_mixin.py:190} INFO - dbt profiles.yml generated at /Users/sameer/.dbt/profiles.yml ✅
+[2026-03-03T14:30:31.753-0800] {python.py:240} INFO - Done. Returned value was: None
+[2026-03-03T14:30:31.759-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-03T14:30:31.760-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=dag_auth_connections, task_id=generate_dbt_profiles, run_id=manual__2026-03-03T22:26:51.949735+00:00, execution_date=20260303T222651, start_date=20260303T223031, end_date=20260303T223031
+[2026-03-03T14:30:31.776-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-03-03T14:30:31.777-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-03-03T14:30:31.778-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections queued_at:2026-03-03 22:26:51.973508+00:00
+[2026-03-03T14:30:31.779-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:PythonOperator
+[2026-03-03T14:30:31.810-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-03-03T14:30:31.837-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-03T14:30:31.839-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

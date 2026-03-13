@@ -1,0 +1,16 @@
+[2026-02-19T14:53:32.744-0800] {processor.py:186} INFO - Started process (PID=6201) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2026-02-19T14:53:32.745-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2026-02-19T14:53:32.746-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:32.745-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2026-02-19T14:53:32.898-0800] {processor.py:925} INFO - DAG(s) 'read_dataset_event_from_classic', 'read_dataset_event' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2026-02-19T14:53:33.097-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:33.097-0800] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-02-19T14:53:33.116-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:33.116-0800] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2026-02-18 00:00:00+00:00, run_after=2026-02-19 00:00:00+00:00
+[2026-02-19T14:53:33.120-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:33.119-0800] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2026-02-18 00:00:00+00:00, run_after=2026-02-19 00:00:00+00:00
+[2026-02-19T14:53:33.139-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py took 0.399 seconds
+[2026-02-19T14:56:54.662-0800] {processor.py:186} INFO - Started process (PID=6371) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2026-02-19T14:56:54.664-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py for tasks to queue
+[2026-02-19T14:56:54.665-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:54.665-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2026-02-19T14:56:54.798-0800] {processor.py:925} INFO - DAG(s) 'read_dataset_event', 'read_dataset_event_from_classic' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py
+[2026-02-19T14:56:54.894-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:54.894-0800] {dag.py:3239} INFO - Sync 2 DAGs
+[2026-02-19T14:56:54.914-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:54.914-0800] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event to 2026-02-18 00:00:00+00:00, run_after=2026-02-19 00:00:00+00:00
+[2026-02-19T14:56:54.919-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:54.919-0800] {dag.py:4180} INFO - Setting next_dagrun for read_dataset_event_from_classic to 2026-02-18 00:00:00+00:00, run_after=2026-02-19 00:00:00+00:00
+[2026-02-19T14:56:54.935-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_inlet_event_extra.py took 0.276 seconds

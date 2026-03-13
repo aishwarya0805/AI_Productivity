@@ -1,0 +1,13 @@
+[2026-02-12T14:55:59.259-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [queued]>
+[2026-02-12T14:55:59.269-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [queued]>
+[2026-02-12T14:55:59.269-0800] {taskinstance.py:1359} INFO - Starting attempt 2 of 1
+[2026-02-12T14:55:59.288-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): test_kaggle_auth> on 2026-02-12 22:48:34+00:00
+[2026-02-12T14:55:59.291-0800] {standard_task_runner.py:57} INFO - Started process 12992 to run task
+[2026-02-12T14:55:59.301-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-12T22:48:34+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpirjq_zwq']
+[2026-02-12T14:55:59.303-0800] {standard_task_runner.py:85} INFO - Job 14: Subtask test_kaggle_auth
+[2026-02-12T14:55:59.362-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-12T22:48:34+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-12T14:55:59.465-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='test_kaggle_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-12T22:48:34+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-12T22:48:34+00:00'
+[2026-02-12T14:55:59.468-0800] {logging_mixin.py:151} INFO - Hello Kaggle
+[2026-02-12T15:27:14.029-0800] {local_task_job_runner.py:294} WARNING - State of this instance has been externally set to failed. Terminating instance.
+[2026-02-12T15:27:14.094-0800] {process_utils.py:131} INFO - Sending 15 to group 12992. PIDs of all processes in the group: [12992]
+[2026-02-12T15:27:14.094-0800] {process_utils.py:86} INFO - Sending the signal 15 to group 12992

@@ -1,0 +1,14 @@
+[2026-02-19T14:53:23.823-0800] {processor.py:186} INFO - Started process (PID=6194) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-02-19T14:53:23.824-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2026-02-19T14:53:23.825-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:23.825-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-02-19T14:53:23.836-0800] {processor.py:925} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-02-19T14:53:24.085-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:24.084-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:53:24.104-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:24.104-0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only_with_trigger to 2026-02-19 16:00:00+00:00, run_after=2026-02-19 20:00:00+00:00
+[2026-02-19T14:53:24.123-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.303 seconds
+[2026-02-19T14:56:45.168-0800] {processor.py:186} INFO - Started process (PID=6363) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-02-19T14:56:45.170-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py for tasks to queue
+[2026-02-19T14:56:45.171-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:45.171-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-02-19T14:56:45.183-0800] {processor.py:925} INFO - DAG(s) 'latest_only_with_trigger' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py
+[2026-02-19T14:56:45.341-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:45.341-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:56:45.360-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:56:45.359-0800] {dag.py:4180} INFO - Setting next_dagrun for latest_only_with_trigger to 2026-02-19 16:00:00+00:00, run_after=2026-02-19 20:00:00+00:00
+[2026-02-19T14:56:45.379-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_latest_only_with_trigger.py took 0.214 seconds

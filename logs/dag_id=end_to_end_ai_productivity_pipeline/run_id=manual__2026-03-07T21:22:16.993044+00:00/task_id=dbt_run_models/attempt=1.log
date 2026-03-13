@@ -1,0 +1,52 @@
+[2026-03-07T13:46:25.795-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-07T13:46:25.828-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: end_to_end_ai_productivity_pipeline.dbt_run_models manual__2026-03-07T21:22:16.993044+00:00 [queued]>
+[2026-03-07T13:46:25.845-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: end_to_end_ai_productivity_pipeline.dbt_run_models manual__2026-03-07T21:22:16.993044+00:00 [queued]>
+[2026-03-07T13:46:25.851-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 2
+[2026-03-07T13:46:25.891-0800] {taskinstance.py:2907} INFO - Executing <Task(BashOperator): dbt_run_models> on 2026-03-07 21:22:16.993044+00:00
+[2026-03-07T13:46:25.904-0800] {standard_task_runner.py:72} INFO - Started process 5080 to run task
+[2026-03-07T13:46:25.925-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'end_to_end_ai_productivity_pipeline', 'dbt_run_models', 'manual__2026-03-07T21:22:16.993044+00:00', '--job-id', '261', '--raw', '--subdir', 'DAGS_FOLDER/de_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpeyr9i32u']
+[2026-03-07T13:46:25.928-0800] {standard_task_runner.py:105} INFO - Job 261: Subtask dbt_run_models
+[2026-03-07T13:46:26.188-0800] {task_command.py:467} INFO - Running <TaskInstance: end_to_end_ai_productivity_pipeline.dbt_run_models manual__2026-03-07T21:22:16.993044+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-07T13:46:26.303-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='end_to_end_ai_productivity_pipeline' AIRFLOW_CTX_TASK_ID='dbt_run_models' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T21:22:16.993044+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-07T21:22:16.993044+00:00'
+[2026-03-07T13:46:26.305-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-07T13:46:26.306-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-07T13:46:26.307-0800] {logging_mixin.py:190} INFO - Current task name:dbt_run_models state:running start_date:2026-03-07 21:46:25.829395+00:00
+[2026-03-07T13:46:26.307-0800] {logging_mixin.py:190} INFO - Dag name:end_to_end_ai_productivity_pipeline and current dag run status:running
+[2026-03-07T13:46:26.308-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-07T13:46:26.309-0800] {subprocess.py:78} INFO - Tmp dir root location: /var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T
+[2026-03-07T13:46:26.310-0800] {subprocess.py:88} INFO - Running command: ['/bin/bash', '-c', '\n        cd /Users/sameer/Aish_Interview_prep/Aish_prac/DBT/my_dbt_project &&\n        dbt run --profiles-dir /Users/sameer/.dbt\n        ']
+[2026-03-07T13:46:26.321-0800] {subprocess.py:99} INFO - Output:
+[2026-03-07T13:46:30.707-0800] {subprocess.py:106} INFO - [0m21:46:30  Running with dbt=1.11.5
+[2026-03-07T13:46:36.983-0800] {subprocess.py:106} INFO - [0m21:46:36  Registered adapter: snowflake=1.11.2
+[2026-03-07T13:46:38.594-0800] {subprocess.py:106} INFO - [0m21:46:38  Found 6 models, 6 data tests, 4 sources, 644 macros
+[2026-03-07T13:46:38.600-0800] {subprocess.py:106} INFO - [0m21:46:38
+[2026-03-07T13:46:38.601-0800] {subprocess.py:106} INFO - [0m21:46:38  Concurrency: 4 threads (target='dev')
+[2026-03-07T13:46:38.606-0800] {subprocess.py:106} INFO - [0m21:46:38
+[2026-03-07T13:46:40.792-0800] {subprocess.py:106} INFO - [0m21:46:40  1 of 6 START sql view model staging.stg_ai_productivity_targets ................ [RUN]
+[2026-03-07T13:46:40.794-0800] {subprocess.py:106} INFO - [0m21:46:40  2 of 6 START sql view model staging.stg_ai_tool_usage .......................... [RUN]
+[2026-03-07T13:46:41.239-0800] {subprocess.py:106} INFO - [0m21:46:41  1 of 6 OK created sql view model staging.stg_ai_productivity_targets ........... [[32mSUCCESS 1[0m in 0.44s]
+[2026-03-07T13:46:41.718-0800] {subprocess.py:106} INFO - [0m21:46:41  2 of 6 OK created sql view model staging.stg_ai_tool_usage ..................... [[32mSUCCESS 1[0m in 0.92s]
+[2026-03-07T13:46:41.725-0800] {subprocess.py:106} INFO - [0m21:46:41  3 of 6 START sql table model integration.int_employee_performance .............. [RUN]
+[2026-03-07T13:46:43.478-0800] {subprocess.py:106} INFO - [0m21:46:43  3 of 6 OK created sql table model integration.int_employee_performance ......... [[32mSUCCESS 4500[0m in 1.75s]
+[2026-03-07T13:46:43.483-0800] {subprocess.py:106} INFO - [0m21:46:43  4 of 6 START sql table model marts.dim_burnout_category ........................ [RUN]
+[2026-03-07T13:46:43.484-0800] {subprocess.py:106} INFO - [0m21:46:43  5 of 6 START sql table model marts.dim_job_role ................................ [RUN]
+[2026-03-07T13:46:43.485-0800] {subprocess.py:106} INFO - [0m21:46:43  6 of 6 START sql table model marts.fct_employee_performance .................... [RUN]
+[2026-03-07T13:46:44.484-0800] {subprocess.py:106} INFO - [0m21:46:44  5 of 6 OK created sql table model marts.dim_job_role ........................... [[32mSUCCESS 6[0m in 1.00s]
+[2026-03-07T13:46:44.500-0800] {subprocess.py:106} INFO - [0m21:46:44  4 of 6 OK created sql table model marts.dim_burnout_category ................... [[32mSUCCESS 4500[0m in 1.01s]
+[2026-03-07T13:46:44.898-0800] {subprocess.py:106} INFO - [0m21:46:44  6 of 6 OK created sql table model marts.fct_employee_performance ............... [[32mSUCCESS 4500[0m in 1.40s]
+[2026-03-07T13:46:45.448-0800] {subprocess.py:106} INFO - [0m21:46:45
+[2026-03-07T13:46:45.449-0800] {subprocess.py:106} INFO - [0m21:46:45  Finished running 4 table models, 2 view models in 0 hours 0 minutes and 6.84 seconds (6.84s).
+[2026-03-07T13:46:45.652-0800] {subprocess.py:106} INFO - [0m21:46:45
+[2026-03-07T13:46:45.652-0800] {subprocess.py:106} INFO - [0m21:46:45  [32mCompleted successfully[0m
+[2026-03-07T13:46:45.653-0800] {subprocess.py:106} INFO - [0m21:46:45
+[2026-03-07T13:46:45.654-0800] {subprocess.py:106} INFO - [0m21:46:45  Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+[2026-03-07T13:46:46.902-0800] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-03-07T13:46:46.936-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-07T13:46:46.938-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=end_to_end_ai_productivity_pipeline, task_id=dbt_run_models, run_id=manual__2026-03-07T21:22:16.993044+00:00, execution_date=20260307T212216, start_date=20260307T214625, end_date=20260307T214646
+[2026-03-07T13:46:46.963-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-03-07T13:46:46.964-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-03-07T13:46:46.964-0800] {logging_mixin.py:190} INFO - Dag name:end_to_end_ai_productivity_pipeline queued_at:2026-03-07 21:22:17.018250+00:00
+[2026-03-07T13:46:46.965-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:BashOperator
+[2026-03-07T13:46:47.008-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-03-07T13:46:47.037-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-07T13:46:47.041-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

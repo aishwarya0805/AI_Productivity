@@ -1,0 +1,338 @@
+[2026-02-13T17:20:44.292-0800] {processor.py:157} INFO - Started process (PID=3789) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:20:44.296-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:20:44.296-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:20:44.296-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:20:44.329-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:20:44.327-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:20:44.330-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:20:44.461-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.170 seconds
+[2026-02-13T17:22:03.383-0800] {processor.py:157} INFO - Started process (PID=3837) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:22:03.387-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:22:03.388-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:22:03.388-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:22:03.424-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:22:03.422-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:22:03.424-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:22:03.567-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.186 seconds
+[2026-02-13T17:23:58.765-0800] {processor.py:157} INFO - Started process (PID=3921) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:23:58.769-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:23:58.770-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:23:58.770-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:23:58.805-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:23:58.803-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:23:58.805-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:23:58.957-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.193 seconds
+[2026-02-13T17:25:36.819-0800] {processor.py:157} INFO - Started process (PID=3979) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:25:36.823-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:25:36.824-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:25:36.824-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:25:36.856-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:25:36.855-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:25:36.857-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:25:37.023-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.206 seconds
+[2026-02-13T17:27:18.780-0800] {processor.py:157} INFO - Started process (PID=4032) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:27:18.785-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:27:18.786-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:27:18.785-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:27:18.817-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:27:18.816-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:27:18.817-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:27:18.930-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.151 seconds
+[2026-02-13T17:29:07.821-0800] {processor.py:157} INFO - Started process (PID=4092) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:29:07.825-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:29:07.826-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:07.826-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:29:07.857-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:07.856-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:29:07.858-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:29:08.009-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.189 seconds
+[2026-02-13T17:31:01.574-0800] {processor.py:157} INFO - Started process (PID=4174) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:31:01.577-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:31:01.578-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:01.578-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:31:01.616-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:01.615-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 4, in <module>
+    from utils import load_to_snowflake
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:31:01.620-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:31:01.757-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.185 seconds
+[2026-02-13T17:32:39.457-0800] {processor.py:157} INFO - Started process (PID=4234) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:32:39.461-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:32:39.462-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:32:39.462-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:32:39.500-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:32:39.498-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 22, in <module>
+    python_callable=load_to_snowflake
+                    ^^^^^^^^^^^^^^^^^
+NameError: name 'load_to_snowflake' is not defined
+[2026-02-13T17:32:39.500-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:32:39.620-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.164 seconds
+[2026-02-13T17:34:26.095-0800] {processor.py:157} INFO - Started process (PID=4362) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:34:26.103-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:34:26.103-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:34:26.103-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:34:26.140-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:34:26.139-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 22, in <module>
+    python_callable=load_to_snowflake
+                    ^^^^^^^^^^^^^^^^^
+NameError: name 'load_to_snowflake' is not defined
+[2026-02-13T17:34:26.141-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:34:26.260-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.167 seconds
+[2026-02-13T17:36:23.345-0800] {processor.py:157} INFO - Started process (PID=4441) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:36:23.349-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:36:23.349-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:36:23.349-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:36:23.380-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:36:23.380-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 22, in <module>
+    python_callable=load_to_snowflake
+                    ^^^^^^^^^^^^^^^^^
+NameError: name 'load_to_snowflake' is not defined
+[2026-02-13T17:36:23.381-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:36:23.496-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.151 seconds
+[2026-02-13T17:38:15.884-0800] {processor.py:157} INFO - Started process (PID=4521) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:38:15.888-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:38:15.888-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:38:15.888-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:38:15.919-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:38:15.918-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 22, in <module>
+    python_callable=load_to_snowflake
+                    ^^^^^^^^^^^^^^^^^
+NameError: name 'load_to_snowflake' is not defined
+[2026-02-13T17:38:15.920-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:38:16.041-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.158 seconds
+[2026-02-13T17:40:14.183-0800] {processor.py:157} INFO - Started process (PID=4606) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:40:14.188-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:40:14.188-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:40:14.188-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:40:14.219-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:40:14.218-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 22, in <module>
+    python_callable=load_to_snowflake
+                    ^^^^^^^^^^^^^^^^^
+NameError: name 'load_to_snowflake' is not defined
+[2026-02-13T17:40:14.220-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:40:14.334-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.152 seconds
+[2026-02-13T17:42:07.848-0800] {processor.py:157} INFO - Started process (PID=4670) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:42:07.852-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:42:07.852-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:07.852-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:42:07.890-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:07.889-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 22, in <module>
+    python_callable=load_to_snowflake
+                    ^^^^^^^^^^^^^^^^^
+NameError: name 'load_to_snowflake' is not defined
+[2026-02-13T17:42:07.890-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:42:08.029-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.182 seconds
+[2026-02-13T17:43:59.877-0800] {processor.py:157} INFO - Started process (PID=4775) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:43:59.883-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:43:59.883-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:43:59.883-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:43:59.927-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:43:59.919-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 20, in <module>
+    load_task = PythonOperator(
+                ^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 177, in __init__
+    super().__init__(**kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 930, in __init__
+    self.dag = dag
+    ^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1045, in __setattr__
+    super().__setattr__(key, value)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1106, in dag
+    dag.add_task(self)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dag.py", line 2540, in add_task
+    raise AirflowException("DAG is missing the start_date parameter")
+airflow.exceptions.AirflowException: DAG is missing the start_date parameter
+[2026-02-13T17:43:59.928-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:44:00.070-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.194 seconds
+[2026-02-13T17:45:53.401-0800] {processor.py:157} INFO - Started process (PID=4845) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:45:53.408-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:45:53.412-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:45:53.412-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:45:53.474-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:45:53.470-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 20, in <module>
+    load_task = PythonOperator(
+                ^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 177, in __init__
+    super().__init__(**kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 930, in __init__
+    self.dag = dag
+    ^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1045, in __setattr__
+    super().__setattr__(key, value)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1106, in dag
+    dag.add_task(self)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dag.py", line 2540, in add_task
+    raise AirflowException("DAG is missing the start_date parameter")
+airflow.exceptions.AirflowException: DAG is missing the start_date parameter
+[2026-02-13T17:45:53.482-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:45:53.949-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.551 seconds
+[2026-02-13T17:47:46.889-0800] {processor.py:157} INFO - Started process (PID=4909) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:47:46.894-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:47:46.895-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:46.894-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:47:46.936-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:46.929-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/snowflake_load_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/snowflake_load_dag.py", line 20, in <module>
+    load_task = PythonOperator(
+                ^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 177, in __init__
+    super().__init__(**kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 930, in __init__
+    self.dag = dag
+    ^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1045, in __setattr__
+    super().__setattr__(key, value)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1106, in dag
+    dag.add_task(self)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dag.py", line 2540, in add_task
+    raise AirflowException("DAG is missing the start_date parameter")
+airflow.exceptions.AirflowException: DAG is missing the start_date parameter
+[2026-02-13T17:47:46.937-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:47:47.055-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.167 seconds
+[2026-02-13T17:49:47.450-0800] {processor.py:157} INFO - Started process (PID=4975) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:49:47.454-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:49:47.455-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:47.455-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:49:47.507-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:49:48.805-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.805-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-13T17:49:48.819-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.819-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-13T17:49:48.826-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.826-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-13T17:49:48.827-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.827-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dag_load_snowflake' as access control is unset.
+[2026-02-13T17:49:48.827-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.827-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:49:48.839-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.839-0800] {dag.py:2937} INFO - Creating ORM DAG for dag_load_snowflake
+[2026-02-13T17:49:48.839-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:48.839-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T17:49:48.872-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 1.422 seconds
+[2026-02-13T17:51:39.078-0800] {processor.py:157} INFO - Started process (PID=5069) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:51:39.083-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:51:39.083-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:51:39.083-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:51:39.129-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:51:39.361-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:51:39.360-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:51:39.372-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:51:39.371-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T17:51:39.392-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.314 seconds
+[2026-02-13T17:53:09.955-0800] {processor.py:157} INFO - Started process (PID=5114) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:53:09.959-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:53:09.960-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:09.960-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:53:10.003-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:53:10.180-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:10.180-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:53:10.190-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:10.190-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T17:53:10.207-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.255 seconds
+[2026-02-13T17:55:16.984-0800] {processor.py:157} INFO - Started process (PID=5217) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:55:16.988-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:55:16.988-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:16.988-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:55:17.024-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:55:17.194-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:17.194-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:55:17.204-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:17.204-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T17:55:17.222-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.238 seconds
+[2026-02-13T17:55:40.247-0800] {processor.py:157} INFO - Started process (PID=5229) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:55:40.251-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:55:40.251-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:40.251-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:55:40.287-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:55:40.453-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:40.452-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:55:40.462-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:40.462-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T17:55:40.480-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.234 seconds
+[2026-02-13T17:58:46.186-0800] {processor.py:157} INFO - Started process (PID=5305) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:58:46.190-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T17:58:46.190-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:58:46.190-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:58:46.236-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T17:58:46.417-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:58:46.417-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:58:46.426-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:58:46.426-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T17:58:46.443-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.257 seconds
+[2026-02-13T18:01:16.306-0800] {processor.py:157} INFO - Started process (PID=5395) to work on /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T18:01:16.311-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/snowflake_load_dag.py for tasks to queue
+[2026-02-13T18:01:16.311-0800] {logging_mixin.py:151} INFO - [2026-02-13T18:01:16.311-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T18:01:16.353-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_load_snowflake']) retrieved from /Users/sameer/airflow/dags/snowflake_load_dag.py
+[2026-02-13T18:01:16.567-0800] {logging_mixin.py:151} INFO - [2026-02-13T18:01:16.567-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T18:01:16.590-0800] {logging_mixin.py:151} INFO - [2026-02-13T18:01:16.589-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_load_snowflake to None, run_after=None
+[2026-02-13T18:01:16.627-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/snowflake_load_dag.py took 0.322 seconds

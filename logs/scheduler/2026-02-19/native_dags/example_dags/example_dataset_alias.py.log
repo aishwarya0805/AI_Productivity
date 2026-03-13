@@ -1,0 +1,20 @@
+[2026-02-19T14:53:56.067-0800] {processor.py:186} INFO - Started process (PID=6218) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-02-19T14:53:56.068-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-02-19T14:53:56.070-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:56.069-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-02-19T14:53:56.295-0800] {processor.py:925} INFO - DAG(s) 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_consumer', 'dataset_alias_example_alias_consumer' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-02-19T14:53:56.441-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:56.440-0800] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-02-19T14:53:56.459-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:56.459-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-02-19T14:53:56.461-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:56.461-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-02-19T14:53:56.463-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:56.462-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-02-19T14:53:56.464-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:53:56.463-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-02-19T14:53:56.486-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py took 0.422 seconds
+[2026-02-19T14:57:16.730-0800] {processor.py:186} INFO - Started process (PID=6390) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-02-19T14:57:16.732-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-02-19T14:57:16.733-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:16.733-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-02-19T14:57:16.961-0800] {processor.py:925} INFO - DAG(s) 'dataset_s3_bucket_consumer', 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_producer' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-02-19T14:57:16.984-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:16.984-0800] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-02-19T14:57:17.003-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:17.003-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-02-19T14:57:17.006-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:17.005-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-02-19T14:57:17.007-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:17.006-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-02-19T14:57:17.007-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:17.007-0800] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-02-19T14:57:17.029-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dataset_alias.py took 0.302 seconds

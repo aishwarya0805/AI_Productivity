@@ -1,0 +1,289 @@
+[2026-02-13T17:20:46.898-0800] {processor.py:157} INFO - Started process (PID=3799) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:20:46.905-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:20:46.906-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:20:46.906-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:20:46.949-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:20:46.948-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:20:46.949-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:20:47.075-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.178 seconds
+[2026-02-13T17:22:06.189-0800] {processor.py:157} INFO - Started process (PID=3839) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:22:06.193-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:22:06.194-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:22:06.194-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:22:06.223-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:22:06.223-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:22:06.224-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:22:06.340-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.152 seconds
+[2026-02-13T17:24:01.650-0800] {processor.py:157} INFO - Started process (PID=3922) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:24:01.654-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:24:01.655-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:24:01.655-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:24:01.695-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:24:01.695-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:24:01.696-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:24:01.836-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.189 seconds
+[2026-02-13T17:25:39.313-0800] {processor.py:157} INFO - Started process (PID=3981) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:25:39.316-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:25:39.316-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:25:39.316-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:25:39.346-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:25:39.346-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:25:39.347-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:25:39.471-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.160 seconds
+[2026-02-13T17:27:21.193-0800] {processor.py:157} INFO - Started process (PID=4034) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:27:21.197-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:27:21.198-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:27:21.198-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:27:21.228-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:27:21.227-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:27:21.228-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:27:21.342-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.150 seconds
+[2026-02-13T17:29:11.341-0800] {processor.py:157} INFO - Started process (PID=4093) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:29:11.347-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:29:11.348-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:11.348-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:29:11.408-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:11.405-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:29:11.409-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:29:11.566-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.231 seconds
+[2026-02-13T17:31:04.349-0800] {processor.py:157} INFO - Started process (PID=4176) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:31:04.353-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:31:04.354-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:04.354-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:31:04.383-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:04.382-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 4, in <module>
+    from utils import download_kaggle_dataset
+ModuleNotFoundError: No module named 'utils'
+[2026-02-13T17:31:04.383-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:31:04.513-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.165 seconds
+[2026-02-13T17:32:42.195-0800] {processor.py:157} INFO - Started process (PID=4235) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:32:42.200-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:32:42.200-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:32:42.200-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:32:42.234-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:32:42.233-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 22, in <module>
+    python_callable=download_kaggle_dataset
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'download_kaggle_dataset' is not defined
+[2026-02-13T17:32:42.234-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:32:42.351-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.157 seconds
+[2026-02-13T17:34:28.619-0800] {processor.py:157} INFO - Started process (PID=4363) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:34:28.622-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:34:28.623-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:34:28.623-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:34:28.661-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:34:28.660-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 22, in <module>
+    python_callable=download_kaggle_dataset
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'download_kaggle_dataset' is not defined
+[2026-02-13T17:34:28.662-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:34:28.794-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.176 seconds
+[2026-02-13T17:36:26.255-0800] {processor.py:157} INFO - Started process (PID=4442) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:36:26.267-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:36:26.267-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:36:26.267-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:36:26.347-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:36:26.345-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 22, in <module>
+    python_callable=download_kaggle_dataset
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'download_kaggle_dataset' is not defined
+[2026-02-13T17:36:26.348-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:36:26.533-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.284 seconds
+[2026-02-13T17:38:17.657-0800] {processor.py:157} INFO - Started process (PID=4523) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:38:17.661-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:38:17.661-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:38:17.661-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:38:17.691-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:38:17.691-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 22, in <module>
+    python_callable=download_kaggle_dataset
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'download_kaggle_dataset' is not defined
+[2026-02-13T17:38:17.692-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:38:17.805-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.149 seconds
+[2026-02-13T17:40:07.747-0800] {processor.py:157} INFO - Started process (PID=4601) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:40:07.752-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:40:07.752-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:40:07.752-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:40:07.796-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:40:07.794-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 23, in <module>
+    python_callable=download_kaggle_dataset
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'download_kaggle_dataset' is not defined
+[2026-02-13T17:40:07.797-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:40:07.957-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.211 seconds
+[2026-02-13T17:42:01.686-0800] {processor.py:157} INFO - Started process (PID=4664) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:42:01.692-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:42:01.692-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:01.692-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:42:01.757-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:01.755-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 23, in <module>
+    python_callable=dag_kaggle_download
+                    ^^^^^^^^^^^^^^^^^^^
+NameError: name 'dag_kaggle_download' is not defined
+[2026-02-13T17:42:01.758-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:42:01.949-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.264 seconds
+[2026-02-13T17:44:02.788-0800] {processor.py:157} INFO - Started process (PID=4776) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:44:02.794-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:44:02.795-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:44:02.795-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:44:02.927-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:44:02.926-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 16, in <module>
+    default_args=default_args,
+                 ^^^^^^^^^^^^
+NameError: name 'default_args' is not defined
+[2026-02-13T17:44:02.928-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:44:03.322-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.535 seconds
+[2026-02-13T17:45:49.271-0800] {processor.py:157} INFO - Started process (PID=4843) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:45:49.276-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:45:49.277-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:45:49.277-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:45:49.328-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:45:49.320-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/data_download_dag.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/data_download_dag.py", line 21, in <module>
+    download_task = PythonOperator(
+                    ^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 177, in __init__
+    super().__init__(**kwargs)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 930, in __init__
+    self.dag = dag
+    ^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1045, in __setattr__
+    super().__setattr__(key, value)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 1106, in dag
+    dag.add_task(self)
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dag.py", line 2540, in add_task
+    raise AirflowException("DAG is missing the start_date parameter")
+airflow.exceptions.AirflowException: DAG is missing the start_date parameter
+[2026-02-13T17:45:49.328-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:45:49.465-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.194 seconds
+[2026-02-13T17:47:49.516-0800] {processor.py:157} INFO - Started process (PID=4910) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:47:49.521-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:47:49.522-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:49.522-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:47:49.569-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:47:50.724-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.724-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-13T17:47:50.734-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.734-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-13T17:47:50.740-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.739-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-13T17:47:50.740-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.740-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:dag_kaggle_download' as access control is unset.
+[2026-02-13T17:47:50.740-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.740-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:47:50.749-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.749-0800] {dag.py:2937} INFO - Creating ORM DAG for dag_kaggle_download
+[2026-02-13T17:47:50.750-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:47:50.750-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T17:47:50.775-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 1.260 seconds
+[2026-02-13T17:49:51.534-0800] {processor.py:157} INFO - Started process (PID=4978) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:49:51.538-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:49:51.539-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:51.539-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:49:51.580-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:49:51.743-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:51.743-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:49:51.752-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:49:51.752-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T17:49:51.774-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.241 seconds
+[2026-02-13T17:51:42.216-0800] {processor.py:157} INFO - Started process (PID=5071) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:51:42.223-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:51:42.224-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:51:42.224-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:51:42.302-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:51:42.514-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:51:42.514-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:51:42.525-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:51:42.525-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T17:51:42.546-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.331 seconds
+[2026-02-13T17:53:12.515-0800] {processor.py:157} INFO - Started process (PID=5117) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:53:12.520-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:53:12.520-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:12.520-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:53:12.569-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:53:12.739-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:12.739-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:53:12.757-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:12.757-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T17:53:12.789-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.275 seconds
+[2026-02-13T17:55:42.802-0800] {processor.py:157} INFO - Started process (PID=5230) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:55:42.806-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:55:42.806-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:42.806-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:55:42.845-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:55:43.001-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:43.001-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:55:43.011-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:55:43.011-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T17:55:43.029-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.228 seconds
+[2026-02-13T17:58:48.787-0800] {processor.py:157} INFO - Started process (PID=5306) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:58:48.791-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T17:58:48.792-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:58:48.791-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:58:48.833-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T17:58:49.009-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:58:49.009-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:58:49.022-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:58:49.021-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T17:58:49.042-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.257 seconds
+[2026-02-13T18:01:13.098-0800] {processor.py:157} INFO - Started process (PID=5394) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T18:01:13.102-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-13T18:01:13.103-0800] {logging_mixin.py:151} INFO - [2026-02-13T18:01:13.102-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T18:01:13.190-0800] {processor.py:839} INFO - DAG(s) dict_keys(['dag_kaggle_download']) retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-13T18:01:13.383-0800] {logging_mixin.py:151} INFO - [2026-02-13T18:01:13.383-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T18:01:13.394-0800] {logging_mixin.py:151} INFO - [2026-02-13T18:01:13.393-0800] {dag.py:3696} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-13T18:01:13.416-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.319 seconds

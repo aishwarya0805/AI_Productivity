@@ -1,0 +1,15 @@
+[2026-02-13T14:59:23.230-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-13T22:59:14.807949+00:00 [queued]>
+[2026-02-13T14:59:23.236-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-13T22:59:14.807949+00:00 [queued]>
+[2026-02-13T14:59:23.237-0800] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2026-02-13T14:59:23.248-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): test_kaggle_auth> on 2026-02-13 22:59:14.807949+00:00
+[2026-02-13T14:59:23.250-0800] {standard_task_runner.py:57} INFO - Started process 2817 to run task
+[2026-02-13T14:59:23.257-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', 'manual__2026-02-13T22:59:14.807949+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmp04zce082']
+[2026-02-13T14:59:23.258-0800] {standard_task_runner.py:85} INFO - Job 6: Subtask test_kaggle_auth
+[2026-02-13T14:59:23.321-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth manual__2026-02-13T22:59:14.807949+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-13T14:59:23.386-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='test_kaggle_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-13T22:59:14.807949+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-13T22:59:14.807949+00:00'
+[2026-02-13T14:59:23.390-0800] {logging_mixin.py:151} INFO - Hello Kaggle
+[2026-02-13T14:59:23.392-0800] {logging_mixin.py:151} INFO - Kaggle authentication successful
+[2026-02-13T14:59:23.392-0800] {python.py:194} INFO - Done. Returned value was: None
+[2026-02-13T14:59:23.398-0800] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=kaggle_auth_dag, task_id=test_kaggle_auth, execution_date=20260213T225914, start_date=20260213T225923, end_date=20260213T225923
+[2026-02-13T14:59:23.441-0800] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2026-02-13T14:59:23.462-0800] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check

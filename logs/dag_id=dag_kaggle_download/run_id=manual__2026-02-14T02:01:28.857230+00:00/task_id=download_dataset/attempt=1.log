@@ -1,0 +1,10 @@
+[2026-02-13T18:01:38.383-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_kaggle_download.download_dataset manual__2026-02-14T02:01:28.857230+00:00 [queued]>
+[2026-02-13T18:01:38.389-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_kaggle_download.download_dataset manual__2026-02-14T02:01:28.857230+00:00 [queued]>
+[2026-02-13T18:01:38.389-0800] {taskinstance.py:1359} INFO - Starting attempt 1 of 2
+[2026-02-13T18:01:38.401-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): download_dataset> on 2026-02-14 02:01:28.857230+00:00
+[2026-02-13T18:01:38.403-0800] {standard_task_runner.py:57} INFO - Started process 5409 to run task
+[2026-02-13T18:01:38.410-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'dag_kaggle_download', 'download_dataset', 'manual__2026-02-14T02:01:28.857230+00:00', '--job-id', '23', '--raw', '--subdir', 'DAGS_FOLDER/data_download_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmp0o03l_yy']
+[2026-02-13T18:01:38.412-0800] {standard_task_runner.py:85} INFO - Job 23: Subtask download_dataset
+[2026-02-13T18:01:38.457-0800] {task_command.py:415} INFO - Running <TaskInstance: dag_kaggle_download.download_dataset manual__2026-02-14T02:01:28.857230+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-13T18:01:38.514-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='dag_kaggle_download' AIRFLOW_CTX_TASK_ID='download_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-02-14T02:01:28.857230+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-14T02:01:28.857230+00:00'
+[2026-02-13T18:01:38.867-0800] {logging_mixin.py:151} INFO - Dataset URL: https://www.kaggle.com/datasets/username/dataset-name

@@ -1,0 +1,833 @@
+[2026-02-15T19:09:11.133-0800] {processor.py:157} INFO - Started process (PID=2798) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:09:11.136-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:09:11.138-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:11.137-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:09:11.187-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:09:11.451-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:11.451-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:09:11.473-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:11.473-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:09:11.473234+00:00, run_after=2026-02-16T03:09:11.473234+00:00
+[2026-02-15T19:09:11.495-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.365 seconds
+[2026-02-15T19:11:19.525-0800] {processor.py:157} INFO - Started process (PID=2877) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:11:19.530-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:11:19.530-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:11:19.530-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:11:19.557-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:11:19.720-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:11:19.720-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:11:19.735-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:11:19.735-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:11:19.735086+00:00, run_after=2026-02-16T03:11:19.735086+00:00
+[2026-02-15T19:11:19.755-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.231 seconds
+[2026-02-15T19:14:18.796-0800] {processor.py:157} INFO - Started process (PID=3002) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:14:18.800-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:14:18.801-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:14:18.801-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:14:18.829-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:14:19.006-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:14:19.006-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:14:19.021-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:14:19.021-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:14:19.021461+00:00, run_after=2026-02-16T03:14:19.021461+00:00
+[2026-02-15T19:14:19.041-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.246 seconds
+[2026-02-15T19:16:14.224-0800] {processor.py:157} INFO - Started process (PID=3083) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:16:14.228-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:16:14.229-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:14.229-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:16:14.257-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:16:14.423-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:14.423-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:16:14.440-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:14.440-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:16:14.440060+00:00, run_after=2026-02-16T03:16:14.440060+00:00
+[2026-02-15T19:16:14.460-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.237 seconds
+[2026-02-15T19:17:51.891-0800] {processor.py:157} INFO - Started process (PID=3138) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:17:51.895-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:17:51.896-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:17:51.896-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:17:51.924-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:17:52.097-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:17:52.097-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:17:52.112-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:17:52.112-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:17:52.112301+00:00, run_after=2026-02-16T03:17:52.112301+00:00
+[2026-02-15T19:17:52.133-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.243 seconds
+[2026-02-15T19:21:10.892-0800] {processor.py:157} INFO - Started process (PID=3301) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:21:10.899-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:21:10.901-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:21:10.901-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:21:10.992-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:21:11.262-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:21:11.261-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:21:11.430-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:21:11.429-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:21:11.429668+00:00, run_after=2026-02-16T03:21:11.429668+00:00
+[2026-02-15T19:21:11.500-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.608 seconds
+[2026-02-15T19:23:08.740-0800] {processor.py:157} INFO - Started process (PID=3380) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:23:08.743-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:23:08.744-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:08.744-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:23:08.773-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:23:08.944-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:08.944-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:23:08.959-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:08.959-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:23:08.959147+00:00, run_after=2026-02-16T03:23:08.959147+00:00
+[2026-02-15T19:23:08.979-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.240 seconds
+[2026-02-15T19:24:53.409-0800] {processor.py:157} INFO - Started process (PID=3450) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:24:53.413-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:24:53.413-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:24:53.413-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:24:53.447-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:24:53.614-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:24:53.614-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:24:53.629-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:24:53.628-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:24:53.628808+00:00, run_after=2026-02-16T03:24:53.628808+00:00
+[2026-02-15T19:24:53.647-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.239 seconds
+[2026-02-15T19:26:35.083-0800] {processor.py:157} INFO - Started process (PID=3503) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:26:35.087-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:26:35.088-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:35.088-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:26:35.119-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:26:35.305-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:35.305-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:26:35.320-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:35.320-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:26:35.320572+00:00, run_after=2026-02-16T03:26:35.320572+00:00
+[2026-02-15T19:26:35.341-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.260 seconds
+[2026-02-15T19:28:46.855-0800] {processor.py:157} INFO - Started process (PID=3582) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:28:46.864-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:28:46.866-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:28:46.866-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:28:46.966-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:28:47.351-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:28:47.350-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:28:47.374-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:28:47.374-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:28:47.374040+00:00, run_after=2026-02-16T03:28:47.374040+00:00
+[2026-02-15T19:28:47.396-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.545 seconds
+[2026-02-15T19:31:13.028-0800] {processor.py:157} INFO - Started process (PID=3660) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:31:13.044-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:31:13.045-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:13.044-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:31:13.115-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_setup_teardown']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:31:13.758-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:13.757-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:31:13.914-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:13.913-0800] {dag.py:3696} INFO - Setting next_dagrun for example_setup_teardown to 2026-02-15T03:31:13.913362+00:00, run_after=2026-02-16T03:31:13.913362+00:00
+[2026-02-15T19:31:14.187-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 1.163 seconds
+[2026-02-15T19:55:42.721-0800] {processor.py:186} INFO - Started process (PID=5705) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:55:42.724-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:55:42.725-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:55:42.725-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:55:42.735-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:55:43.038-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:55:43.038-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:55:43.049-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:55:43.049-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T19:55:43.071-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.352 seconds
+[2026-02-15T19:59:25.342-0800] {processor.py:186} INFO - Started process (PID=5888) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:59:25.344-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T19:59:25.345-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:25.345-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:59:25.364-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T19:59:25.551-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:25.551-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:59:25.564-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:25.564-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T19:59:25.590-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.252 seconds
+[2026-02-15T20:04:16.428-0800] {processor.py:186} INFO - Started process (PID=6189) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T20:04:16.431-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T20:04:16.432-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:16.432-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T20:04:16.445-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T20:04:16.616-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:16.615-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:04:16.627-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:16.627-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T20:04:16.648-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.225 seconds
+[2026-02-15T20:47:12.017-0800] {processor.py:186} INFO - Started process (PID=6345) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T20:47:12.019-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T20:47:12.020-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:12.020-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T20:47:12.030-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T20:47:12.207-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:12.207-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:47:12.217-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:12.217-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T20:47:12.236-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.222 seconds
+[2026-02-15T21:08:30.283-0800] {processor.py:186} INFO - Started process (PID=6548) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:08:30.285-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:08:30.286-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:30.286-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:08:30.297-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:08:30.490-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:30.489-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:08:30.504-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:30.504-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:08:30.526-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.247 seconds
+[2026-02-15T21:11:31.064-0800] {processor.py:186} INFO - Started process (PID=6683) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:11:31.066-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:11:31.068-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:31.067-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:11:31.081-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:11:31.283-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:31.282-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:11:31.293-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:31.293-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:11:31.313-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.252 seconds
+[2026-02-15T21:14:51.859-0800] {processor.py:186} INFO - Started process (PID=6834) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:14:51.861-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:14:51.862-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:14:51.862-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:14:51.875-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:14:52.054-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:14:52.054-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:14:52.068-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:14:52.068-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:14:52.087-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.233 seconds
+[2026-02-15T21:17:58.272-0800] {processor.py:186} INFO - Started process (PID=6982) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:17:58.274-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:17:58.275-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:17:58.275-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:17:58.285-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:17:58.444-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:17:58.444-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:17:58.456-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:17:58.455-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:17:58.490-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.221 seconds
+[2026-02-15T21:20:55.599-0800] {processor.py:186} INFO - Started process (PID=7149) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:20:55.602-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:20:55.603-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:20:55.603-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:20:55.613-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:20:55.773-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:20:55.773-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:20:55.783-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:20:55.783-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:20:55.801-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.205 seconds
+[2026-02-15T21:25:33.704-0800] {processor.py:186} INFO - Started process (PID=7320) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:25:33.711-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:25:33.713-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:33.713-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:25:33.735-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:25:33.981-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:33.981-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:25:33.993-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:33.992-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:25:34.013-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.313 seconds
+[2026-02-15T21:28:58.670-0800] {processor.py:186} INFO - Started process (PID=7468) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:28:58.672-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:28:58.674-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:28:58.673-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:28:58.685-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:28:58.854-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:28:58.854-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:28:58.865-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:28:58.865-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:28:58.883-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.217 seconds
+[2026-02-15T21:32:21.412-0800] {processor.py:186} INFO - Started process (PID=7642) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:32:21.415-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:32:21.416-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:21.416-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:32:21.428-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:32:21.591-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:21.591-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:32:21.602-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:21.602-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:32:21.623-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.213 seconds
+[2026-02-15T21:35:49.079-0800] {processor.py:186} INFO - Started process (PID=7882) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:35:49.081-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:35:49.083-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:35:49.082-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:35:49.102-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:35:49.326-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:35:49.325-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:35:49.347-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:35:49.346-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:35:49.365-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.290 seconds
+[2026-02-15T21:39:29.985-0800] {processor.py:186} INFO - Started process (PID=8137) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:39:29.987-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:39:29.988-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:29.988-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:39:29.999-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:39:30.164-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:30.164-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:39:30.174-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:30.174-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:39:30.193-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.211 seconds
+[2026-02-15T21:42:59.789-0800] {processor.py:186} INFO - Started process (PID=8388) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:42:59.791-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:42:59.792-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:42:59.792-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:42:59.804-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:43:00.069-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:00.069-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:43:00.086-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:00.085-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:43:00.112-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.326 seconds
+[2026-02-15T21:46:10.048-0800] {processor.py:186} INFO - Started process (PID=8601) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:46:10.050-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:46:10.053-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:10.052-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:46:10.063-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:46:10.234-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:10.233-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:46:10.246-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:10.246-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:46:10.266-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.221 seconds
+[2026-02-15T21:49:22.062-0800] {processor.py:186} INFO - Started process (PID=8778) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:49:22.064-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:49:22.065-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:22.065-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:49:22.078-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:49:22.283-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:22.283-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:49:22.297-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:22.297-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:49:22.320-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.262 seconds
+[2026-02-15T21:52:08.189-0800] {processor.py:186} INFO - Started process (PID=8955) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:52:08.190-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:52:08.191-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:08.191-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:52:08.204-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:52:08.371-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:08.371-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:52:08.381-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:08.381-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:52:08.399-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.216 seconds
+[2026-02-15T21:55:01.464-0800] {processor.py:186} INFO - Started process (PID=9121) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:55:01.467-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:55:01.468-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:01.468-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:55:01.480-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:55:01.659-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:01.659-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:55:01.671-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:01.670-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:55:01.693-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.231 seconds
+[2026-02-15T21:58:15.961-0800] {processor.py:186} INFO - Started process (PID=9400) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:58:15.962-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T21:58:15.964-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:15.963-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:58:15.980-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T21:58:16.445-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:16.445-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:58:16.456-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:16.456-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T21:58:16.477-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.521 seconds
+[2026-02-15T22:01:26.835-0800] {processor.py:186} INFO - Started process (PID=9654) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:01:26.837-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:01:26.839-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:26.839-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:01:26.852-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:01:27.072-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:27.072-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:01:27.086-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:27.086-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:01:27.110-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.278 seconds
+[2026-02-15T22:04:32.762-0800] {processor.py:186} INFO - Started process (PID=9812) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:04:32.766-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:04:32.769-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:32.768-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:04:32.796-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:04:32.986-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:32.986-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:04:32.997-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:32.997-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:04:33.015-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.279 seconds
+[2026-02-15T22:07:37.216-0800] {processor.py:186} INFO - Started process (PID=9988) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:07:37.222-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:07:37.223-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:37.223-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:07:37.237-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:07:37.427-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:37.427-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:07:37.439-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:37.439-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:07:37.464-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.252 seconds
+[2026-02-15T22:10:43.196-0800] {processor.py:186} INFO - Started process (PID=10154) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:10:43.199-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:10:43.200-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:43.200-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:10:43.213-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:10:43.449-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:43.448-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:10:43.464-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:43.464-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:10:43.494-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.302 seconds
+[2026-02-15T22:13:46.370-0800] {processor.py:186} INFO - Started process (PID=10370) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:13:46.372-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:13:46.373-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:13:46.373-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:13:46.384-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:13:46.570-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:13:46.570-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:13:46.581-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:13:46.580-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:13:46.602-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.235 seconds
+[2026-02-15T22:16:41.026-0800] {processor.py:186} INFO - Started process (PID=10561) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:16:41.028-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:16:41.030-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:41.029-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:16:41.040-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:16:41.205-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:41.205-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:16:41.216-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:41.216-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:16:41.234-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.212 seconds
+[2026-02-15T22:20:16.685-0800] {processor.py:186} INFO - Started process (PID=10720) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:20:16.687-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:20:16.688-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:16.688-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:20:16.699-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:20:16.861-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:16.861-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:20:16.872-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:16.871-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:20:16.891-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.209 seconds
+[2026-02-15T22:22:56.245-0800] {processor.py:186} INFO - Started process (PID=10840) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:22:56.247-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:22:56.249-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:22:56.249-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:22:56.259-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:22:56.417-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:22:56.417-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:22:56.427-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:22:56.427-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:22:56.445-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.203 seconds
+[2026-02-15T22:26:01.760-0800] {processor.py:186} INFO - Started process (PID=11013) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:26:01.762-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:26:01.764-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:01.764-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:26:01.777-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:26:02.035-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:02.035-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:26:02.051-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:02.051-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:26:02.077-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.322 seconds
+[2026-02-15T22:29:12.230-0800] {processor.py:186} INFO - Started process (PID=11172) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:29:12.237-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:29:12.239-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:12.238-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:29:12.258-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:29:12.486-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:12.486-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:29:12.498-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:12.498-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:29:12.524-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.301 seconds
+[2026-02-15T22:32:43.505-0800] {processor.py:186} INFO - Started process (PID=11384) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:32:43.507-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:32:43.508-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:43.508-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:32:43.518-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:32:43.740-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:43.740-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:32:43.750-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:43.750-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:32:43.770-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.268 seconds
+[2026-02-15T22:36:04.458-0800] {processor.py:186} INFO - Started process (PID=11570) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:36:04.459-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:36:04.461-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:04.461-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:36:04.474-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:36:04.679-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:04.679-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:36:04.691-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:04.690-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:36:04.713-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.259 seconds
+[2026-02-15T22:39:24.470-0800] {processor.py:186} INFO - Started process (PID=11798) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:39:24.473-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:39:24.474-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:24.474-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:39:24.492-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:39:24.714-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:24.714-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:39:24.726-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:24.726-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:39:24.749-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.284 seconds
+[2026-02-15T22:42:35.214-0800] {processor.py:186} INFO - Started process (PID=11963) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:42:35.216-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:42:35.218-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:35.217-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:42:35.229-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:42:35.393-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:35.393-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:42:35.404-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:35.404-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:42:35.424-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.214 seconds
+[2026-02-15T22:45:36.091-0800] {processor.py:186} INFO - Started process (PID=12110) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:45:36.093-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:45:36.094-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:36.094-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:45:36.104-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:45:36.265-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:36.265-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:45:36.275-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:36.275-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:45:36.293-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.206 seconds
+[2026-02-15T22:48:50.837-0800] {processor.py:186} INFO - Started process (PID=12267) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:48:50.839-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-15T22:48:50.840-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:48:50.840-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:48:50.851-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-15T22:48:51.011-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:48:51.011-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:48:51.021-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:48:51.021-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-15T22:48:51.040-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.206 seconds
+[2026-02-16T09:51:01.743-0800] {processor.py:186} INFO - Started process (PID=1898) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:51:01.745-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T09:51:01.748-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:01.746-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:51:01.767-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:51:02.026-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:02.026-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:51:02.041-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:02.040-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T09:51:02.070-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.331 seconds
+[2026-02-16T09:54:59.500-0800] {processor.py:186} INFO - Started process (PID=2287) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:54:59.502-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T09:54:59.504-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:54:59.503-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:54:59.515-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:54:59.675-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:54:59.675-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:54:59.685-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:54:59.685-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T09:54:59.704-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.207 seconds
+[2026-02-16T09:58:03.118-0800] {processor.py:186} INFO - Started process (PID=2461) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:58:03.120-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T09:58:03.122-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:03.121-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:58:03.137-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T09:58:03.346-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:03.346-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:58:03.357-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:03.357-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T09:58:03.381-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.267 seconds
+[2026-02-16T10:01:14.363-0800] {processor.py:186} INFO - Started process (PID=2640) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:01:14.368-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:01:14.371-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:14.371-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:01:14.385-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:01:14.591-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:14.591-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:01:14.607-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:14.606-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:01:14.633-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.275 seconds
+[2026-02-16T10:04:18.227-0800] {processor.py:186} INFO - Started process (PID=2859) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:04:18.229-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:04:18.231-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:18.230-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:04:18.242-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:04:18.403-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:18.403-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:04:18.413-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:18.413-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:04:18.431-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.207 seconds
+[2026-02-16T10:07:04.031-0800] {processor.py:186} INFO - Started process (PID=3024) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:07:04.033-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:07:04.036-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:04.035-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:07:04.054-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:07:04.264-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:04.264-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:07:04.275-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:04.274-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:07:04.294-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.268 seconds
+[2026-02-16T10:10:07.993-0800] {processor.py:186} INFO - Started process (PID=3231) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:10:07.995-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:10:07.996-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:07.996-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:10:08.007-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:10:08.201-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:08.200-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:10:08.213-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:08.213-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:10:08.243-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.252 seconds
+[2026-02-16T10:13:51.841-0800] {processor.py:186} INFO - Started process (PID=3641) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:13:51.844-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:13:51.847-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:13:51.846-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:13:51.863-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:13:52.098-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:13:52.098-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:13:52.111-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:13:52.111-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:13:52.133-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.297 seconds
+[2026-02-16T10:37:07.775-0800] {processor.py:186} INFO - Started process (PID=3922) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:37:07.778-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:37:07.779-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:07.779-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:37:07.792-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:37:07.957-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:07.957-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:37:07.968-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:07.967-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:37:07.986-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.214 seconds
+[2026-02-16T10:40:47.331-0800] {processor.py:186} INFO - Started process (PID=4101) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:40:47.333-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:40:47.334-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:40:47.334-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:40:47.347-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:40:47.576-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:40:47.576-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:40:47.594-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:40:47.593-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:40:47.627-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.300 seconds
+[2026-02-16T10:43:38.568-0800] {processor.py:186} INFO - Started process (PID=4237) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:43:38.569-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:43:38.571-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:38.571-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:43:38.583-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:43:38.744-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:38.744-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:43:38.754-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:38.754-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:43:38.772-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.207 seconds
+[2026-02-16T10:47:02.485-0800] {processor.py:186} INFO - Started process (PID=4402) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:47:02.486-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:47:02.487-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:02.487-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:47:02.503-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:47:02.724-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:02.724-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:47:02.735-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:02.735-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:47:02.761-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.281 seconds
+[2026-02-16T10:50:12.880-0800] {processor.py:186} INFO - Started process (PID=4564) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:50:12.882-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:50:12.884-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:12.883-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:50:12.895-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:50:13.065-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:13.065-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:50:13.076-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:13.076-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:50:13.097-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.221 seconds
+[2026-02-16T10:53:20.261-0800] {processor.py:186} INFO - Started process (PID=4715) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:53:20.263-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:53:20.265-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:20.265-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:53:20.277-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:53:20.488-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:20.488-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:53:20.501-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:20.501-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:53:20.522-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.266 seconds
+[2026-02-16T10:56:36.895-0800] {processor.py:186} INFO - Started process (PID=4890) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:56:36.896-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:56:36.898-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:36.898-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:56:36.910-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:56:37.085-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:37.085-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:56:37.097-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:37.096-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:56:37.116-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.225 seconds
+[2026-02-16T10:59:48.412-0800] {processor.py:186} INFO - Started process (PID=5058) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:59:48.415-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T10:59:48.417-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:59:48.417-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:59:48.439-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T10:59:48.766-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:59:48.765-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:59:48.807-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:59:48.807-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T10:59:48.846-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.439 seconds
+[2026-02-16T11:03:21.287-0800] {processor.py:186} INFO - Started process (PID=5343) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:03:21.289-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:03:21.291-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:21.291-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:03:21.303-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:03:21.463-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:21.462-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:03:21.474-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:21.474-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:03:21.491-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.208 seconds
+[2026-02-16T11:06:29.224-0800] {processor.py:186} INFO - Started process (PID=5503) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:06:29.225-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:06:29.227-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:29.227-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:06:29.239-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:06:29.396-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:29.396-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:06:29.406-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:29.406-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:06:29.424-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.203 seconds
+[2026-02-16T11:09:38.506-0800] {processor.py:186} INFO - Started process (PID=5640) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:09:38.508-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:09:38.509-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:38.509-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:09:38.525-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:09:38.760-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:38.760-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:09:38.774-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:38.774-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:09:38.794-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.292 seconds
+[2026-02-16T11:13:23.439-0800] {processor.py:186} INFO - Started process (PID=5849) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:13:23.441-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:13:23.442-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:23.442-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:13:23.454-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:13:23.661-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:23.661-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:13:23.676-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:23.676-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:13:23.702-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.267 seconds
+[2026-02-16T11:17:14.847-0800] {processor.py:186} INFO - Started process (PID=6016) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:17:14.849-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:17:14.851-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:14.851-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:17:14.863-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:17:15.036-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:15.035-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:17:15.046-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:15.046-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:17:15.072-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.228 seconds
+[2026-02-16T11:20:37.156-0800] {processor.py:186} INFO - Started process (PID=7619) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:20:37.158-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:20:37.159-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:37.159-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:20:37.174-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:20:37.383-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:37.383-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:20:37.396-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:37.396-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:20:37.421-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.269 seconds
+[2026-02-16T11:26:26.358-0800] {processor.py:186} INFO - Started process (PID=10313) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:26:26.360-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:26:26.362-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:26.361-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:26:26.377-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:26:26.666-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:26.666-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:26:26.686-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:26.685-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:26:26.731-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.379 seconds
+[2026-02-16T11:33:58.578-0800] {processor.py:186} INFO - Started process (PID=13353) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:33:58.580-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:33:58.582-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:33:58.582-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:33:58.596-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:33:58.767-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:33:58.767-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:33:58.777-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:33:58.777-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:33:58.799-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.225 seconds
+[2026-02-16T11:37:47.325-0800] {processor.py:186} INFO - Started process (PID=13606) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:37:47.326-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:37:47.327-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:37:47.327-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:37:47.339-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:37:47.505-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:37:47.504-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:37:47.515-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:37:47.514-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:37:47.538-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.217 seconds
+[2026-02-16T11:41:02.644-0800] {processor.py:186} INFO - Started process (PID=13760) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:41:02.646-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:41:02.647-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:02.647-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:41:02.678-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:41:03.026-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:03.026-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:41:03.037-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:03.037-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:41:03.057-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.419 seconds
+[2026-02-16T11:44:23.699-0800] {processor.py:186} INFO - Started process (PID=13983) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:44:23.700-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:44:23.701-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:23.701-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:44:23.713-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:44:23.892-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:23.891-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:44:23.902-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:23.901-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:44:23.924-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.228 seconds
+[2026-02-16T11:47:36.409-0800] {processor.py:186} INFO - Started process (PID=14206) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:47:36.410-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:47:36.411-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:36.411-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:47:36.422-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:47:36.603-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:36.603-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:47:36.614-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:36.614-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:47:36.632-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.227 seconds
+[2026-02-16T11:51:00.173-0800] {processor.py:186} INFO - Started process (PID=14426) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:51:00.174-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:51:00.175-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:00.175-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:51:00.185-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:51:00.346-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:00.346-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:51:00.357-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:00.357-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:51:00.375-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.205 seconds
+[2026-02-16T11:54:07.369-0800] {processor.py:186} INFO - Started process (PID=14570) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:54:07.371-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:54:07.372-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:07.372-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:54:07.384-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:54:07.546-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:07.546-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:54:07.556-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:07.556-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:54:07.574-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.209 seconds
+[2026-02-16T11:57:30.710-0800] {processor.py:186} INFO - Started process (PID=14759) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:57:30.713-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T11:57:30.714-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:30.714-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:57:30.732-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T11:57:30.938-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:30.938-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:57:30.949-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:30.948-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T11:57:30.970-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.263 seconds
+[2026-02-16T12:00:50.500-0800] {processor.py:186} INFO - Started process (PID=14975) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:00:50.503-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:00:50.504-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:00:50.504-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:00:50.514-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:00:50.728-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:00:50.728-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:00:50.739-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:00:50.738-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:00:50.757-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.260 seconds
+[2026-02-16T12:04:14.632-0800] {processor.py:186} INFO - Started process (PID=15175) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:04:14.642-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:04:14.645-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:14.644-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:04:14.664-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:04:14.949-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:14.948-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:04:14.970-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:14.969-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:04:15.032-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.419 seconds
+[2026-02-16T12:07:47.137-0800] {processor.py:186} INFO - Started process (PID=15382) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:07:47.140-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:07:47.141-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:07:47.141-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:07:47.153-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:07:47.403-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:07:47.402-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:07:47.414-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:07:47.414-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:07:47.433-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.300 seconds
+[2026-02-16T12:11:12.058-0800] {processor.py:186} INFO - Started process (PID=15588) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:11:12.061-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:11:12.062-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:12.062-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:11:12.072-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:11:12.248-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:12.248-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:11:12.259-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:12.258-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:11:12.279-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.224 seconds
+[2026-02-16T12:14:25.350-0800] {processor.py:186} INFO - Started process (PID=15805) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:14:25.354-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:14:25.355-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:25.355-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:14:25.365-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:14:25.536-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:25.536-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:14:25.547-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:25.547-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:14:25.565-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.218 seconds
+[2026-02-16T12:17:44.501-0800] {processor.py:186} INFO - Started process (PID=15994) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:17:44.503-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:17:44.505-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:17:44.504-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:17:44.515-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:17:44.690-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:17:44.690-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:17:44.751-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:17:44.750-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:17:44.866-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.368 seconds
+[2026-02-16T12:21:05.707-0800] {processor.py:186} INFO - Started process (PID=16245) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:21:05.712-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:21:05.718-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:05.715-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:21:05.785-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:21:06.070-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:06.070-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:21:06.083-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:06.083-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:21:06.108-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.417 seconds
+[2026-02-16T12:24:26.684-0800] {processor.py:186} INFO - Started process (PID=16433) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:24:26.685-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:24:26.686-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:26.686-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:24:26.700-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:24:26.870-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:26.870-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:24:26.882-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:26.882-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:24:26.902-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.222 seconds
+[2026-02-16T12:28:28.780-0800] {processor.py:186} INFO - Started process (PID=16634) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:28:28.782-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T12:28:28.783-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:28:28.783-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:28:28.793-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T12:28:28.965-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:28:28.964-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:28:28.975-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:28:28.974-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T12:28:29.007-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.230 seconds
+[2026-02-16T13:09:34.587-0800] {processor.py:186} INFO - Started process (PID=16889) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:09:34.590-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:09:34.591-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:34.591-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:09:34.601-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:09:34.764-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:34.763-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:09:34.774-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:34.773-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:09:34.792-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.208 seconds
+[2026-02-16T13:12:39.695-0800] {processor.py:186} INFO - Started process (PID=17036) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:12:39.697-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:12:39.698-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:39.698-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:12:39.709-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:12:39.871-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:39.871-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:12:39.881-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:39.881-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:12:39.901-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.210 seconds
+[2026-02-16T13:15:45.723-0800] {processor.py:186} INFO - Started process (PID=17214) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:15:45.725-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:15:45.726-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:45.726-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:15:45.737-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:15:45.895-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:45.894-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:15:45.905-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:45.904-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:15:45.922-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.202 seconds
+[2026-02-16T13:18:49.411-0800] {processor.py:186} INFO - Started process (PID=18403) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:18:49.414-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:18:49.415-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:18:49.415-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:18:49.426-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:18:49.663-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:18:49.663-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:18:49.682-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:18:49.681-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:18:49.713-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.304 seconds
+[2026-02-16T13:22:19.005-0800] {processor.py:186} INFO - Started process (PID=30138) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:22:19.008-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:22:19.010-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:19.010-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:22:19.033-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:22:19.367-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:19.366-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:22:19.387-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:19.387-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:22:19.422-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.422 seconds
+[2026-02-16T13:27:17.377-0800] {processor.py:186} INFO - Started process (PID=31167) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:27:17.380-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:27:17.382-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:17.382-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:27:17.395-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:27:17.580-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:17.580-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:27:17.594-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:17.594-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:27:17.635-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.263 seconds
+[2026-02-16T13:38:03.833-0800] {processor.py:186} INFO - Started process (PID=33520) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:38:03.838-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:38:03.840-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:03.840-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:38:03.873-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:38:04.488-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:04.487-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:38:04.511-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:04.511-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:38:04.539-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.712 seconds
+[2026-02-16T13:45:47.009-0800] {processor.py:186} INFO - Started process (PID=33838) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:45:47.011-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:45:47.016-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:45:47.013-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:45:47.040-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:45:47.485-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:45:47.485-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:45:47.506-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:45:47.506-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:45:47.538-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.535 seconds
+[2026-02-16T13:50:27.700-0800] {processor.py:186} INFO - Started process (PID=38650) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:50:27.703-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:50:27.705-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:27.704-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:50:27.724-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:50:28.061-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:28.060-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:50:28.084-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:28.083-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:50:28.163-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.469 seconds
+[2026-02-16T13:56:53.791-0800] {processor.py:186} INFO - Started process (PID=52158) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:56:53.794-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T13:56:53.795-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:56:53.795-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:56:53.819-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T13:56:54.275-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:56:54.275-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:56:54.295-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:56:54.295-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T13:56:54.332-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.547 seconds
+[2026-02-16T14:42:26.789-0800] {processor.py:186} INFO - Started process (PID=54649) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:42:26.791-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T14:42:26.793-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:42:26.793-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:42:26.813-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:42:27.164-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:42:27.164-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:42:27.185-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:42:27.185-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T14:42:27.235-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.451 seconds
+[2026-02-16T14:48:06.631-0800] {processor.py:186} INFO - Started process (PID=58383) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:48:06.633-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T14:48:06.634-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:06.634-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:48:06.648-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:48:06.843-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:06.843-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:48:06.859-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:06.859-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T14:48:06.883-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.255 seconds
+[2026-02-16T14:51:54.298-0800] {processor.py:186} INFO - Started process (PID=58610) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:51:54.301-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T14:51:54.303-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:51:54.303-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:51:54.349-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:51:55.406-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:51:55.405-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:51:55.446-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:51:55.446-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T14:51:55.502-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 1.210 seconds
+[2026-02-16T14:56:20.429-0800] {processor.py:186} INFO - Started process (PID=58983) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:56:20.432-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T14:56:20.434-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:20.434-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:56:20.450-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T14:56:20.722-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:20.721-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:56:20.746-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:20.746-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T14:56:20.774-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.350 seconds
+[2026-02-16T15:00:27.146-0800] {processor.py:186} INFO - Started process (PID=59304) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:00:27.147-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:00:27.149-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:27.148-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:00:27.161-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:00:27.393-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:27.392-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:00:27.409-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:27.408-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:00:27.431-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.288 seconds
+[2026-02-16T15:04:26.746-0800] {processor.py:186} INFO - Started process (PID=59611) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:04:26.748-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:04:26.750-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:26.749-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:04:26.770-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:04:27.028-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:27.027-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:04:27.042-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:27.042-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:04:27.074-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.332 seconds
+[2026-02-16T15:08:31.703-0800] {processor.py:186} INFO - Started process (PID=59898) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:08:31.705-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:08:31.706-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:31.706-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:08:31.717-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:08:31.897-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:31.897-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:08:31.919-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:31.919-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:08:31.949-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.250 seconds
+[2026-02-16T15:12:23.635-0800] {processor.py:186} INFO - Started process (PID=60238) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:12:23.637-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:12:23.639-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:23.639-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:12:23.666-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:12:23.902-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:23.902-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:12:23.916-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:23.916-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:12:23.938-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.307 seconds
+[2026-02-16T15:16:39.215-0800] {processor.py:186} INFO - Started process (PID=60658) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:16:39.218-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:16:39.220-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:39.220-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:16:39.239-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:16:39.509-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:39.509-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:16:39.522-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:39.521-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:16:39.545-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.336 seconds
+[2026-02-16T15:21:28.029-0800] {processor.py:186} INFO - Started process (PID=60949) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:21:28.034-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:21:28.036-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:28.035-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:21:28.057-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:21:28.357-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:28.356-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:21:28.371-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:28.371-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:21:28.401-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.380 seconds
+[2026-02-16T15:25:04.618-0800] {processor.py:186} INFO - Started process (PID=61116) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:25:04.620-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:25:04.621-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:04.620-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:25:04.631-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:25:04.798-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:04.797-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:25:04.808-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:04.808-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:25:04.825-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.210 seconds
+[2026-02-16T15:27:57.433-0800] {processor.py:186} INFO - Started process (PID=61258) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:27:57.435-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:27:57.436-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:27:57.436-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:27:57.447-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:27:57.611-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:27:57.610-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:27:57.621-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:27:57.620-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:27:57.640-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.210 seconds
+[2026-02-16T15:30:45.318-0800] {processor.py:186} INFO - Started process (PID=61381) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:30:45.321-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:30:45.322-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:30:45.322-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:30:45.332-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:30:45.498-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:30:45.498-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:30:45.508-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:30:45.508-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:30:45.527-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.212 seconds
+[2026-02-16T15:33:53.376-0800] {processor.py:186} INFO - Started process (PID=61517) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:33:53.378-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:33:53.379-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:33:53.379-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:33:53.390-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:33:53.560-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:33:53.560-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:33:53.570-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:33:53.570-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:33:53.591-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.218 seconds
+[2026-02-16T15:36:44.796-0800] {processor.py:186} INFO - Started process (PID=61647) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:36:44.798-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:36:44.800-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:44.799-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:36:44.810-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:36:44.979-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:44.979-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:36:44.990-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:44.989-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:36:45.011-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.218 seconds
+[2026-02-16T15:39:31.957-0800] {processor.py:186} INFO - Started process (PID=61777) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:39:31.959-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:39:31.960-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:31.960-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:39:31.972-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:39:32.143-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:32.143-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:39:32.153-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:32.153-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:39:32.171-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.219 seconds
+[2026-02-16T15:42:25.030-0800] {processor.py:186} INFO - Started process (PID=61922) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:42:25.032-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:42:25.033-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:25.033-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:42:25.044-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:42:25.216-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:25.215-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:42:25.226-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:25.226-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:42:25.249-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.223 seconds
+[2026-02-16T15:45:40.580-0800] {processor.py:186} INFO - Started process (PID=62080) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:45:40.582-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:45:40.584-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:40.583-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:45:40.595-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:45:40.788-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:40.788-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:45:40.799-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:40.798-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:45:40.817-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.240 seconds
+[2026-02-16T15:48:22.513-0800] {processor.py:186} INFO - Started process (PID=62213) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:48:22.514-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:48:22.515-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:22.515-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:48:22.526-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:48:22.689-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:22.688-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:48:22.699-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:22.699-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:48:22.718-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.208 seconds
+[2026-02-16T15:51:47.432-0800] {processor.py:186} INFO - Started process (PID=62434) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:51:47.434-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:51:47.436-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:51:47.435-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:51:47.452-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:51:47.636-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:51:47.636-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:51:47.649-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:51:47.649-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:51:47.669-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.244 seconds
+[2026-02-16T15:55:37.239-0800] {processor.py:186} INFO - Started process (PID=62585) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:55:37.242-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:55:37.243-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:37.243-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:55:37.254-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:55:37.417-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:37.417-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:55:37.427-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:37.427-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:55:37.446-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.209 seconds
+[2026-02-16T15:59:19.431-0800] {processor.py:186} INFO - Started process (PID=62721) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:59:19.433-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py for tasks to queue
+[2026-02-16T15:59:19.434-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:19.434-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:59:19.449-0800] {processor.py:925} INFO - DAG(s) 'example_setup_teardown' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py
+[2026-02-16T15:59:19.981-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:19.981-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:59:20.004-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:20.004-0800] {dag.py:4180} INFO - Setting next_dagrun for example_setup_teardown to None, run_after=None
+[2026-02-16T15:59:20.031-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_setup_teardown.py took 0.604 seconds

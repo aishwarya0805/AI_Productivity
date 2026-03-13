@@ -1,0 +1,483 @@
+[2026-02-15T19:09:57.041-0800] {processor.py:157} INFO - Started process (PID=2832) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:09:57.044-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:09:57.045-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:57.045-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:09:57.375-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:09:58.371-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:58.370-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:09:58.371-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:58.371-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:09:58.379-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:58.379-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:09:58.398-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.359 seconds
+[2026-02-15T19:12:49.864-0800] {processor.py:157} INFO - Started process (PID=2939) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:12:49.868-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:12:49.868-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:12:49.868-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:12:50.111-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:12:50.839-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:12:50.839-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:12:50.839-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:12:50.839-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:12:50.847-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:12:50.847-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:12:50.869-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.005 seconds
+[2026-02-15T19:16:34.577-0800] {processor.py:157} INFO - Started process (PID=3093) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:16:34.581-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:16:34.582-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:34.582-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:16:34.887-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:16:35.822-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:35.821-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:16:35.822-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:35.822-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:16:35.830-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:35.830-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:16:35.849-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.273 seconds
+[2026-02-15T19:19:27.348-0800] {processor.py:157} INFO - Started process (PID=3199) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:19:27.352-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:19:27.353-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:27.353-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:19:27.658-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:19:28.602-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:28.602-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:19:28.603-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:28.603-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:19:28.611-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:28.610-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:19:28.628-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.281 seconds
+[2026-02-15T19:23:26.513-0800] {processor.py:157} INFO - Started process (PID=3393) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:23:26.518-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:23:26.518-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:26.518-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:23:26.835-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:23:27.827-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:27.826-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:23:27.827-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:27.827-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:23:27.834-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:27.834-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:23:27.852-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.340 seconds
+[2026-02-15T19:26:51.924-0800] {processor.py:157} INFO - Started process (PID=3511) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:26:51.929-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:26:51.929-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:51.929-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:26:52.285-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:26:54.340-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:54.340-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:26:54.341-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:54.341-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:26:54.351-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:54.351-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:26:54.374-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 2.450 seconds
+[2026-02-15T19:31:37.532-0800] {processor.py:157} INFO - Started process (PID=3678) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:31:37.536-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:31:37.537-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:37.536-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:31:38.122-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_dag_decorator']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:31:39.428-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:39.427-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_dag_decorator' as access control is unset.
+[2026-02-15T19:31:39.428-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:39.428-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:31:39.437-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:39.436-0800] {dag.py:3696} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:31:39.459-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.928 seconds
+[2026-02-15T19:57:09.683-0800] {processor.py:186} INFO - Started process (PID=5760) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:57:09.685-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T19:57:09.687-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:57:09.686-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:57:09.908-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T19:57:10.083-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:57:10.083-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:57:10.094-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:57:10.094-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T19:57:10.116-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.436 seconds
+[2026-02-15T20:02:28.461-0800] {processor.py:186} INFO - Started process (PID=6096) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T20:02:28.464-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T20:02:28.465-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:02:28.465-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T20:02:28.770-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T20:02:29.028-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:02:29.028-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:02:29.040-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:02:29.040-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T20:02:29.063-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.604 seconds
+[2026-02-15T21:06:43.487-0800] {processor.py:186} INFO - Started process (PID=6467) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:06:43.489-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:06:43.490-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:06:43.490-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:06:43.761-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:06:44.008-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:06:44.008-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:06:44.021-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:06:44.021-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:06:44.044-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.560 seconds
+[2026-02-15T21:13:01.124-0800] {processor.py:186} INFO - Started process (PID=6754) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:13:01.131-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:13:01.133-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:13:01.132-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:13:01.396-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:13:01.665-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:13:01.664-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:13:01.676-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:13:01.676-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:13:01.696-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.575 seconds
+[2026-02-15T21:19:11.514-0800] {processor.py:186} INFO - Started process (PID=7061) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:19:11.515-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:19:11.516-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:19:11.516-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:19:11.756-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:19:11.980-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:19:11.979-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:19:11.991-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:19:11.991-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:19:12.025-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.514 seconds
+[2026-02-15T21:26:58.031-0800] {processor.py:186} INFO - Started process (PID=7377) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:26:58.033-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:26:58.034-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:26:58.034-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:26:58.277-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:26:58.627-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:26:58.627-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:26:58.653-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:26:58.653-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:26:58.687-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.660 seconds
+[2026-02-15T21:30:25.699-0800] {processor.py:186} INFO - Started process (PID=7535) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:30:25.703-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:30:25.704-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:30:25.704-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:30:25.999-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:30:26.278-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:30:26.278-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:30:26.297-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:30:26.297-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:30:26.326-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.631 seconds
+[2026-02-15T21:37:21.527-0800] {processor.py:186} INFO - Started process (PID=7986) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:37:21.529-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:37:21.531-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:37:21.530-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:37:21.797-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:37:22.027-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:37:22.026-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:37:22.038-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:37:22.038-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:37:22.056-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.534 seconds
+[2026-02-15T21:41:05.324-0800] {processor.py:186} INFO - Started process (PID=8280) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:41:05.328-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:41:05.329-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:41:05.329-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:41:05.565-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:41:05.791-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:41:05.791-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:41:05.803-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:41:05.802-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:41:05.820-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.499 seconds
+[2026-02-15T21:47:21.543-0800] {processor.py:186} INFO - Started process (PID=8677) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:47:21.547-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:47:21.549-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:47:21.549-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:47:21.907-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:47:22.183-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:47:22.182-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:47:22.194-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:47:22.194-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:47:22.212-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.673 seconds
+[2026-02-15T21:53:22.224-0800] {processor.py:186} INFO - Started process (PID=9043) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:53:22.226-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:53:22.228-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:53:22.228-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:53:22.460-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:53:22.681-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:53:22.681-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:53:22.693-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:53:22.692-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:53:22.710-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.489 seconds
+[2026-02-15T21:59:22.403-0800] {processor.py:186} INFO - Started process (PID=9496) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:59:22.405-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T21:59:22.407-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:59:22.406-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:59:22.911-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T21:59:24.103-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:59:24.103-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:59:24.123-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:59:24.123-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T21:59:24.207-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.810 seconds
+[2026-02-15T22:05:41.154-0800] {processor.py:186} INFO - Started process (PID=9865) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:05:41.155-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:05:41.157-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:05:41.156-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:05:41.389-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:05:41.613-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:05:41.613-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:05:41.625-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:05:41.624-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:05:41.645-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.495 seconds
+[2026-02-15T22:12:00.930-0800] {processor.py:186} INFO - Started process (PID=10248) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:12:00.933-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:12:00.934-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:12:00.934-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:12:01.178-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:12:01.420-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:12:01.419-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:12:01.435-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:12:01.435-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:12:01.456-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.529 seconds
+[2026-02-15T22:17:35.558-0800] {processor.py:186} INFO - Started process (PID=10603) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:17:35.561-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:17:35.562-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:17:35.561-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:17:35.796-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:17:36.016-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:17:36.016-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:17:36.027-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:17:36.027-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:17:36.046-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.491 seconds
+[2026-02-15T22:24:04.716-0800] {processor.py:186} INFO - Started process (PID=10891) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:24:04.718-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:24:04.719-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:24:04.719-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:24:04.955-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:24:05.177-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:24:05.177-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:24:05.189-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:24:05.188-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:24:05.207-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.494 seconds
+[2026-02-15T22:30:41.324-0800] {processor.py:186} INFO - Started process (PID=11245) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:30:41.327-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:30:41.329-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:30:41.329-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:30:41.617-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:30:41.880-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:30:41.880-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:30:41.891-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:30:41.891-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:30:41.915-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.595 seconds
+[2026-02-15T22:37:15.076-0800] {processor.py:186} INFO - Started process (PID=11640) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:37:15.078-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:37:15.079-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:37:15.079-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:37:15.333-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:37:15.586-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:37:15.585-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:37:15.598-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:37:15.598-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:37:15.617-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.545 seconds
+[2026-02-15T22:43:44.485-0800] {processor.py:186} INFO - Started process (PID=12018) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:43:44.487-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-15T22:43:44.488-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:43:44.488-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:43:44.731-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-15T22:43:45.124-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:43:45.123-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:43:45.146-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:43:45.146-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-15T22:43:45.175-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.692 seconds
+[2026-02-16T09:52:52.170-0800] {processor.py:186} INFO - Started process (PID=2103) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T09:52:52.171-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T09:52:52.172-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:52:52.172-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T09:52:52.429-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T09:52:52.669-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:52:52.668-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:52:52.680-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:52:52.680-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T09:52:52.697-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.531 seconds
+[2026-02-16T09:56:13.714-0800] {processor.py:186} INFO - Started process (PID=2380) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T09:56:13.716-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T09:56:13.717-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:56:13.717-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T09:56:13.943-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T09:56:14.166-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:56:14.166-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:56:14.177-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:56:14.177-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T09:56:14.197-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.486 seconds
+[2026-02-16T10:02:32.957-0800] {processor.py:186} INFO - Started process (PID=2728) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:02:32.959-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:02:32.960-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:02:32.960-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:02:33.266-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:02:33.479-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:02:33.478-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:02:33.490-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:02:33.490-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:02:33.510-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.556 seconds
+[2026-02-16T10:08:18.000-0800] {processor.py:186} INFO - Started process (PID=3088) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:08:18.002-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:08:18.004-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:08:18.003-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:08:18.272-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:08:18.755-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:08:18.754-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:08:18.788-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:08:18.787-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:08:18.811-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.814 seconds
+[2026-02-16T10:15:03.092-0800] {processor.py:186} INFO - Started process (PID=3700) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:15:03.094-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:15:03.095-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:15:03.095-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:15:03.325-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:15:03.536-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:15:03.536-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:15:03.547-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:15:03.547-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:15:03.565-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.476 seconds
+[2026-02-16T10:38:44.964-0800] {processor.py:186} INFO - Started process (PID=3997) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:38:44.965-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:38:44.967-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:38:44.966-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:38:45.227-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:38:45.534-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:38:45.533-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:38:45.547-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:38:45.546-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:38:45.567-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.607 seconds
+[2026-02-16T10:42:06.497-0800] {processor.py:186} INFO - Started process (PID=4163) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:42:06.505-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:42:06.507-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:42:06.507-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:42:06.781-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:42:07.042-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:42:07.041-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:42:07.053-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:42:07.053-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:42:07.072-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.578 seconds
+[2026-02-16T10:48:22.580-0800] {processor.py:186} INFO - Started process (PID=4481) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:48:22.582-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:48:22.584-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:48:22.583-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:48:22.848-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:48:23.095-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:48:23.095-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:48:23.107-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:48:23.106-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:48:23.128-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.552 seconds
+[2026-02-16T10:54:41.352-0800] {processor.py:186} INFO - Started process (PID=4799) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:54:41.354-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T10:54:41.356-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:54:41.356-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:54:41.608-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T10:54:41.867-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:54:41.866-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:54:41.881-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:54:41.881-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T10:54:41.908-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.560 seconds
+[2026-02-16T11:01:27.324-0800] {processor.py:186} INFO - Started process (PID=5258) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:01:27.326-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:01:27.327-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:01:27.327-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:01:27.589-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:01:27.817-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:01:27.817-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:01:27.829-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:01:27.829-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:01:27.847-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.527 seconds
+[2026-02-16T11:07:45.916-0800] {processor.py:186} INFO - Started process (PID=5562) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:07:45.919-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:07:45.920-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:07:45.920-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:07:46.216-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:07:46.567-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:07:46.567-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:07:46.581-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:07:46.581-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:07:46.602-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.689 seconds
+[2026-02-16T11:15:07.233-0800] {processor.py:186} INFO - Started process (PID=5927) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:15:07.239-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:15:07.243-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:15:07.242-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:15:07.695-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:15:08.567-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:15:08.566-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:15:08.602-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:15:08.601-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:15:08.643-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.416 seconds
+[2026-02-16T11:22:20.310-0800] {processor.py:186} INFO - Started process (PID=8179) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:22:20.313-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:22:20.315-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:22:20.314-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:22:20.614-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:22:20.915-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:22:20.914-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:22:20.935-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:22:20.935-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:22:20.959-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.653 seconds
+[2026-02-16T11:30:19.276-0800] {processor.py:186} INFO - Started process (PID=12079) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:30:19.284-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:30:19.286-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:30:19.286-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:30:20.058-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:30:21.805-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:30:21.804-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:30:21.966-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:30:21.966-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:30:22.012-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 2.747 seconds
+[2026-02-16T11:35:20.819-0800] {processor.py:186} INFO - Started process (PID=13428) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:35:20.821-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:35:20.824-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:35:20.823-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:35:21.107-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:35:21.403-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:35:21.403-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:35:21.421-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:35:21.421-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:35:21.446-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.632 seconds
+[2026-02-16T11:39:13.048-0800] {processor.py:186} INFO - Started process (PID=13677) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:39:13.052-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:39:13.054-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:39:13.053-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:39:13.464-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:39:13.856-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:39:13.856-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:39:13.873-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:39:13.873-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:39:13.903-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.860 seconds
+[2026-02-16T11:45:44.564-0800] {processor.py:186} INFO - Started process (PID=14076) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:45:44.566-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:45:44.567-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:45:44.567-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:45:44.824-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:45:45.109-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:45:45.108-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:45:45.123-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:45:45.123-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:45:45.146-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.586 seconds
+[2026-02-16T11:52:03.384-0800] {processor.py:186} INFO - Started process (PID=14476) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:52:03.387-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:52:03.389-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:52:03.388-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:52:03.672-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:52:03.933-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:52:03.932-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:52:03.944-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:52:03.944-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:52:03.969-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.589 seconds
+[2026-02-16T11:58:46.886-0800] {processor.py:186} INFO - Started process (PID=14837) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:58:46.888-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T11:58:46.889-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:58:46.889-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:58:47.125-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T11:58:47.344-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:58:47.343-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:58:47.356-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:58:47.356-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T11:58:47.376-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.494 seconds
+[2026-02-16T12:05:32.830-0800] {processor.py:186} INFO - Started process (PID=15279) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:05:32.832-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T12:05:32.834-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:05:32.833-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:05:33.227-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:05:33.444-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:05:33.444-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:05:33.456-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:05:33.455-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T12:05:33.475-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.647 seconds
+[2026-02-16T12:12:26.690-0800] {processor.py:186} INFO - Started process (PID=15660) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:12:26.692-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T12:12:26.693-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:12:26.693-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:12:26.969-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:12:27.307-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:12:27.307-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:12:27.323-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:12:27.323-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T12:12:27.359-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.672 seconds
+[2026-02-16T12:19:03.447-0800] {processor.py:186} INFO - Started process (PID=16075) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:19:03.448-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T12:19:03.450-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:19:03.449-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:19:03.958-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:19:04.390-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:19:04.389-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:19:04.412-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:19:04.411-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T12:19:04.449-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.006 seconds
+[2026-02-16T12:25:46.505-0800] {processor.py:186} INFO - Started process (PID=16515) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:25:46.509-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T12:25:46.511-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:25:46.510-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:25:46.765-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T12:25:47.040-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:25:47.040-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:25:47.054-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:25:47.053-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T12:25:47.073-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.572 seconds
+[2026-02-16T13:10:59.239-0800] {processor.py:186} INFO - Started process (PID=16957) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:10:59.241-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T13:10:59.242-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:10:59.242-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:10:59.497-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:10:59.728-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:10:59.728-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:10:59.742-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:10:59.742-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T13:10:59.791-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.558 seconds
+[2026-02-16T13:16:54.461-0800] {processor.py:186} INFO - Started process (PID=17276) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:16:54.463-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T13:16:54.464-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:16:54.464-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:16:54.688-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:16:54.904-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:16:54.903-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:16:54.915-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:16:54.914-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T13:16:54.936-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.478 seconds
+[2026-02-16T13:24:24.418-0800] {processor.py:186} INFO - Started process (PID=30732) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:24:24.422-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T13:24:24.424-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:24:24.424-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:24:25.159-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:24:25.873-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:24:25.872-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:24:25.901-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:24:25.901-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T13:24:25.960-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.547 seconds
+[2026-02-16T13:29:03.860-0800] {processor.py:186} INFO - Started process (PID=31350) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:29:03.861-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T13:29:03.867-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:29:03.864-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:29:04.246-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:29:04.601-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:29:04.600-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:29:04.615-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:29:04.615-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T13:29:04.640-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.786 seconds
+[2026-02-16T13:40:16.419-0800] {processor.py:186} INFO - Started process (PID=33633) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:40:16.422-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T13:40:16.423-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:40:16.423-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:40:16.828-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:40:17.268-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:40:17.267-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:40:17.300-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:40:17.299-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T13:40:17.347-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.933 seconds
+[2026-02-16T13:52:45.642-0800] {processor.py:186} INFO - Started process (PID=43166) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:52:45.645-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T13:52:45.646-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:52:45.646-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:52:45.987-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T13:52:46.338-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:52:46.337-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:52:46.361-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:52:46.360-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T13:52:46.402-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.764 seconds
+[2026-02-16T14:00:23.291-0800] {processor.py:186} INFO - Started process (PID=53288) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:00:23.294-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T14:00:23.296-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:00:23.296-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:00:23.858-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:00:24.411-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:00:24.410-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:00:24.443-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:00:24.443-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T14:00:24.482-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 1.197 seconds
+[2026-02-16T14:45:29.285-0800] {processor.py:186} INFO - Started process (PID=56337) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:45:29.287-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T14:45:29.289-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:45:29.289-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:45:29.733-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:45:30.157-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:45:30.157-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:45:30.181-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:45:30.180-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T14:45:30.215-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.940 seconds
+[2026-02-16T14:49:38.784-0800] {processor.py:186} INFO - Started process (PID=58449) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:49:38.789-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T14:49:38.794-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:49:38.793-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:49:39.175-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:49:39.671-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:49:39.670-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:49:39.688-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:49:39.688-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T14:49:39.716-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.941 seconds
+[2026-02-16T14:58:01.351-0800] {processor.py:186} INFO - Started process (PID=59102) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:58:01.352-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T14:58:01.354-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:58:01.353-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:58:01.602-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T14:58:01.838-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:58:01.838-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:58:01.851-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:58:01.851-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T14:58:01.875-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.528 seconds
+[2026-02-16T15:06:07.660-0800] {processor.py:186} INFO - Started process (PID=59691) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:06:07.661-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:06:07.663-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:06:07.662-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:06:07.907-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:06:08.498-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:06:08.498-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:06:08.512-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:06:08.512-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:06:08.536-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.879 seconds
+[2026-02-16T15:14:05.403-0800] {processor.py:186} INFO - Started process (PID=60412) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:14:05.408-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:14:05.411-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:14:05.409-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:14:05.898-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:14:06.282-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:14:06.281-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:14:06.301-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:14:06.300-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:14:06.331-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.956 seconds
+[2026-02-16T15:19:06.186-0800] {processor.py:186} INFO - Started process (PID=60814) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:19:06.187-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:19:06.190-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:19:06.189-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:19:06.491-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:19:06.813-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:19:06.813-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:19:06.835-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:19:06.835-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:19:06.891-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.709 seconds
+[2026-02-16T15:26:11.315-0800] {processor.py:186} INFO - Started process (PID=61175) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:26:11.317-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:26:11.318-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:26:11.318-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:26:11.560-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:26:11.792-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:26:11.792-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:26:11.804-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:26:11.803-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:26:11.826-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.514 seconds
+[2026-02-16T15:31:56.451-0800] {processor.py:186} INFO - Started process (PID=61426) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:31:56.453-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:31:56.456-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:56.455-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:31:56.837-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:31:57.155-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:57.154-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:31:57.173-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:57.172-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:31:57.217-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.769 seconds
+[2026-02-16T15:37:43.476-0800] {processor.py:186} INFO - Started process (PID=61690) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:37:43.478-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:37:43.479-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:37:43.479-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:37:43.714-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:37:43.934-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:37:43.934-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:37:43.946-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:37:43.946-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:37:43.965-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.492 seconds
+[2026-02-16T15:43:32.369-0800] {processor.py:186} INFO - Started process (PID=61972) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:43:32.371-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:43:32.372-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:43:32.372-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:43:32.604-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:43:32.844-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:43:32.843-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:43:32.856-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:43:32.855-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:43:32.875-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.509 seconds
+[2026-02-16T15:49:17.779-0800] {processor.py:186} INFO - Started process (PID=62286) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:49:17.782-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:49:17.783-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:49:17.783-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:49:18.015-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:49:18.231-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:49:18.230-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:49:18.242-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:49:18.242-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:49:18.261-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.484 seconds
+[2026-02-16T15:57:01.576-0800] {processor.py:186} INFO - Started process (PID=62636) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:57:01.578-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2026-02-16T15:57:01.580-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:57:01.579-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:57:01.899-0800] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2026-02-16T15:57:02.205-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:57:02.205-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:57:02.218-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:57:02.217-0800] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2026-02-16T15:57:02.240-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.669 seconds

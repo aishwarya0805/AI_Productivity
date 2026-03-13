@@ -1,0 +1,98 @@
+[2026-02-17T10:14:38.019-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-17T10:14:38.036-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_kaggle_download.download_dataset manual__2026-02-17T18:12:33.081790+00:00 [queued]>
+[2026-02-17T10:14:38.042-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_kaggle_download.download_dataset manual__2026-02-17T18:12:33.081790+00:00 [queued]>
+[2026-02-17T10:14:38.043-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 2
+[2026-02-17T10:14:38.055-0800] {taskinstance.py:2907} INFO - Executing <Task(BashOperator): download_dataset> on 2026-02-17 18:12:33.081790+00:00
+[2026-02-17T10:14:38.057-0800] {standard_task_runner.py:72} INFO - Started process 75624 to run task
+[2026-02-17T10:14:38.064-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_kaggle_download', 'download_dataset', 'manual__2026-02-17T18:12:33.081790+00:00', '--job-id', '61', '--raw', '--subdir', 'DAGS_FOLDER/data_download_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpmakchf_0']
+[2026-02-17T10:14:38.067-0800] {standard_task_runner.py:105} INFO - Job 61: Subtask download_dataset
+[2026-02-17T10:14:38.118-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_kaggle_download.download_dataset manual__2026-02-17T18:12:33.081790+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-17T10:14:38.203-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='dag_kaggle_download' AIRFLOW_CTX_TASK_ID='download_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-02-17T18:12:33.081790+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-17T18:12:33.081790+00:00'
+[2026-02-17T10:14:38.205-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-02-17T10:14:38.206-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-02-17T10:14:38.206-0800] {logging_mixin.py:190} INFO - Current task name:download_dataset state:running start_date:2026-02-17 18:14:38.036561+00:00
+[2026-02-17T10:14:38.207-0800] {logging_mixin.py:190} INFO - Dag name:dag_kaggle_download and current dag run status:running
+[2026-02-17T10:14:38.208-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-02-17T10:14:38.209-0800] {subprocess.py:78} INFO - Tmp dir root location: /var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T
+[2026-02-17T10:14:38.210-0800] {subprocess.py:88} INFO - Running command: ['/bin/bash', '-c', '\n        kaggle datasets download aishwarya05/AI Workplace Productivity Dataset         -p /Users/sameer/airflow/data         --unzip\n        ']
+[2026-02-17T10:14:38.218-0800] {subprocess.py:99} INFO - Output:
+[2026-02-17T10:14:38.757-0800] {subprocess.py:106} INFO - usage: kaggle [-h] [-v] [-W]
+[2026-02-17T10:14:38.758-0800] {subprocess.py:106} INFO -               {competitions,c,datasets,d,kernels,k,models,m,files,f,config,auth}
+[2026-02-17T10:14:38.759-0800] {subprocess.py:106} INFO -               ...
+[2026-02-17T10:14:38.760-0800] {subprocess.py:106} INFO - kaggle: error: unrecognized arguments: Workplace Productivity Dataset
+[2026-02-17T10:14:38.841-0800] {subprocess.py:110} INFO - Command exited with return code 2
+[2026-02-17T10:14:38.861-0800] {taskinstance.py:3336} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-02-17T10:14:38.872-0800] {logging_mixin.py:190} INFO - Task instance in failure state
+[2026-02-17T10:14:38.873-0800] {logging_mixin.py:190} INFO - Task start:2026-02-17 18:14:38.036561+00:00 end:2026-02-17 18:14:38.871115+00:00 duration:0.834554
+[2026-02-17T10:14:38.873-0800] {logging_mixin.py:190} INFO - Task:<Task(BashOperator): download_dataset> dag:<DAG: dag_kaggle_download> dagrun:<DagRun dag_kaggle_download @ 2026-02-17 18:12:33.081790+00:00: manual__2026-02-17T18:12:33.081790+00:00, state:running, queued_at: 2026-02-17 18:12:33.108673+00:00. externally triggered: True>
+[2026-02-17T10:14:38.874-0800] {logging_mixin.py:190} INFO - Failure caused by Bash command failed. The command returned a non-zero exit code 2.
+[2026-02-17T10:14:38.875-0800] {taskinstance.py:1242} INFO - Marking task as UP_FOR_RETRY. dag_id=dag_kaggle_download, task_id=download_dataset, run_id=manual__2026-02-17T18:12:33.081790+00:00, execution_date=20260217T181233, start_date=20260217T181438, end_date=20260217T181438
+[2026-02-17T10:14:38.906-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-02-17T10:14:38.907-0800] {standard_task_runner.py:124} ERROR - Failed to execute job 61 for task download_dataset (Bash command failed. The command returned a non-zero exit code 2.; 75624)
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3029, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 282, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3184, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3208, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-02-17T10:14:38.931-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-02-17T10:14:38.954-0800] {taskinstance.py:3924} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-17T10:14:38.955-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

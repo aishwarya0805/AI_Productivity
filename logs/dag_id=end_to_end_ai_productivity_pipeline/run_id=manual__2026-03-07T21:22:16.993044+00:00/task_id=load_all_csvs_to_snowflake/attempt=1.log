@@ -1,0 +1,35 @@
+[2026-03-07T13:46:01.436-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-07T13:46:01.461-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: end_to_end_ai_productivity_pipeline.load_all_csvs_to_snowflake manual__2026-03-07T21:22:16.993044+00:00 [queued]>
+[2026-03-07T13:46:01.470-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: end_to_end_ai_productivity_pipeline.load_all_csvs_to_snowflake manual__2026-03-07T21:22:16.993044+00:00 [queued]>
+[2026-03-07T13:46:01.471-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 2
+[2026-03-07T13:46:01.491-0800] {taskinstance.py:2907} INFO - Executing <Task(PythonOperator): load_all_csvs_to_snowflake> on 2026-03-07 21:22:16.993044+00:00
+[2026-03-07T13:46:01.494-0800] {standard_task_runner.py:72} INFO - Started process 5071 to run task
+[2026-03-07T13:46:01.504-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'end_to_end_ai_productivity_pipeline', 'load_all_csvs_to_snowflake', 'manual__2026-03-07T21:22:16.993044+00:00', '--job-id', '260', '--raw', '--subdir', 'DAGS_FOLDER/de_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmp5e5pnva1']
+[2026-03-07T13:46:01.508-0800] {standard_task_runner.py:105} INFO - Job 260: Subtask load_all_csvs_to_snowflake
+[2026-03-07T13:46:01.580-0800] {task_command.py:467} INFO - Running <TaskInstance: end_to_end_ai_productivity_pipeline.load_all_csvs_to_snowflake manual__2026-03-07T21:22:16.993044+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-07T13:46:01.664-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='end_to_end_ai_productivity_pipeline' AIRFLOW_CTX_TASK_ID='load_all_csvs_to_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T21:22:16.993044+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-07T21:22:16.993044+00:00'
+[2026-03-07T13:46:01.668-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-07T13:46:01.671-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-07T13:46:01.672-0800] {logging_mixin.py:190} INFO - Current task name:load_all_csvs_to_snowflake state:running start_date:2026-03-07 21:46:01.461377+00:00
+[2026-03-07T13:46:01.673-0800] {logging_mixin.py:190} INFO - Dag name:end_to_end_ai_productivity_pipeline and current dag run status:running
+[2026-03-07T13:46:01.676-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-07T13:46:01.692-0800] {base.py:84} INFO - Retrieving connection 'snowflake_conn'
+[2026-03-07T13:46:01.696-0800] {connection.py:613} INFO - Snowflake Connector for Python Version: 4.3.0, Python Version: 3.11.9, Platform: macOS-12.7.6-x86_64-i386-64bit
+[2026-03-07T13:46:01.698-0800] {connection.py:1709} INFO - Connecting to GLOBAL Snowflake domain
+[2026-03-07T13:46:02.040-0800] {credentials.py:1392} INFO - Found credentials in shared credentials file: ~/.aws/credentials
+[2026-03-07T13:46:04.046-0800] {logging_mixin.py:190} INFO - Processing file: ai_productivity_targets.csv
+[2026-03-07T13:46:04.543-0800] {logging_mixin.py:190} INFO - Loading data into RAW_AI_PRODUCTIVITY_TARGETS
+[2026-03-07T13:46:07.817-0800] {logging_mixin.py:190} INFO - RAW_AI_PRODUCTIVITY_TARGETS loaded successfully (4500 rows)
+[2026-03-07T13:46:07.817-0800] {logging_mixin.py:190} INFO - Processing file: ai_productivity_features.csv
+[2026-03-07T13:46:08.345-0800] {logging_mixin.py:190} INFO - Loading data into RAW_AI_PRODUCTIVITY_FEATURES
+[2026-03-07T13:46:10.689-0800] {logging_mixin.py:190} INFO - RAW_AI_PRODUCTIVITY_FEATURES loaded successfully (4500 rows)
+[2026-03-07T13:46:10.866-0800] {python.py:240} INFO - Done. Returned value was: None
+[2026-03-07T13:46:10.882-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-07T13:46:10.883-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=end_to_end_ai_productivity_pipeline, task_id=load_all_csvs_to_snowflake, run_id=manual__2026-03-07T21:22:16.993044+00:00, execution_date=20260307T212216, start_date=20260307T214601, end_date=20260307T214610
+[2026-03-07T13:46:10.916-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-03-07T13:46:10.917-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-03-07T13:46:10.917-0800] {logging_mixin.py:190} INFO - Dag name:end_to_end_ai_productivity_pipeline queued_at:2026-03-07 21:22:17.018250+00:00
+[2026-03-07T13:46:10.918-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:PythonOperator
+[2026-03-07T13:46:10.965-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-03-07T13:46:11.011-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-07T13:46:11.015-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

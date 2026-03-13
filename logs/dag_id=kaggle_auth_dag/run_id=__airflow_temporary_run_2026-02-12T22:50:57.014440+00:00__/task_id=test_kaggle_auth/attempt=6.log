@@ -1,0 +1,14 @@
+[2026-02-12T16:40:43.448-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [queued]>
+[2026-02-12T16:40:43.518-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [queued]>
+[2026-02-12T16:40:43.518-0800] {taskinstance.py:1359} INFO - Starting attempt 6 of 5
+[2026-02-12T16:40:43.605-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): test_kaggle_auth> on 2026-02-12 00:00:00+00:00
+[2026-02-12T16:40:43.628-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'test_kaggle_auth', '__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__', '--job-id', '25', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpzfjfzxjf']
+[2026-02-12T16:40:43.631-0800] {standard_task_runner.py:85} INFO - Job 25: Subtask test_kaggle_auth
+[2026-02-12T16:40:43.629-0800] {standard_task_runner.py:57} INFO - Started process 19197 to run task
+[2026-02-12T16:40:43.927-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]> on host Sameers-MacBook-Pro.local
+[2026-02-12T16:40:44.308-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='test_kaggle_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-12T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='6' AIRFLOW_CTX_DAG_RUN_ID='__airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__'
+[2026-02-12T16:40:44.312-0800] {logging_mixin.py:151} INFO - Hello Kaggle
+[2026-02-12T16:40:44.315-0800] {logging_mixin.py:151} INFO - Dataset URL: https://www.kaggle.com/datasets/vishardmehta/ai-tool-usage-and-workplace-productivity-dataset
+[2026-02-12T16:40:56.193-0800] {taskinstance.py:1147} INFO - Dependencies not met for <TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]>, dependency 'Task Instance State' FAILED: Task is in the 'running' state.
+[2026-02-12T16:40:56.202-0800] {taskinstance.py:1147} INFO - Dependencies not met for <TaskInstance: kaggle_auth_dag.test_kaggle_auth __airflow_temporary_run_2026-02-12T22:50:57.014440+00:00__ [running]>, dependency 'Task Instance Not Running' FAILED: Task is in the running state
+[2026-02-12T16:40:56.203-0800] {local_task_job_runner.py:154} INFO - Task is not able to be run

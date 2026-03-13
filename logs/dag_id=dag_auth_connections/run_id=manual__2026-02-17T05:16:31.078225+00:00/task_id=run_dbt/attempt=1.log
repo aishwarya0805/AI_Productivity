@@ -1,0 +1,112 @@
+[2026-02-16T21:17:46.398-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-16T21:17:46.430-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_auth_connections.run_dbt manual__2026-02-17T05:16:31.078225+00:00 [queued]>
+[2026-02-16T21:17:46.441-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_auth_connections.run_dbt manual__2026-02-17T05:16:31.078225+00:00 [queued]>
+[2026-02-16T21:17:46.442-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 1
+[2026-02-16T21:17:46.467-0800] {taskinstance.py:2907} INFO - Executing <Task(PythonOperator): run_dbt> on 2026-02-17 05:16:31.078225+00:00
+[2026-02-16T21:17:46.470-0800] {standard_task_runner.py:72} INFO - Started process 72979 to run task
+[2026-02-16T21:17:46.486-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_auth_connections', 'run_dbt', 'manual__2026-02-17T05:16:31.078225+00:00', '--job-id', '42', '--raw', '--subdir', 'DAGS_FOLDER/auth_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpsu0uh4fm']
+[2026-02-16T21:17:46.488-0800] {standard_task_runner.py:105} INFO - Job 42: Subtask run_dbt
+[2026-02-16T21:17:46.572-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_auth_connections.run_dbt manual__2026-02-17T05:16:31.078225+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-16T21:17:46.679-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='dag_auth_connections' AIRFLOW_CTX_TASK_ID='run_dbt' AIRFLOW_CTX_EXECUTION_DATE='2026-02-17T05:16:31.078225+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-17T05:16:31.078225+00:00'
+[2026-02-16T21:17:46.685-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-02-16T21:17:46.686-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-02-16T21:17:46.686-0800] {logging_mixin.py:190} INFO - Current task name:run_dbt state:running start_date:2026-02-17 05:17:46.430871+00:00
+[2026-02-16T21:17:46.687-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections and current dag run status:running
+[2026-02-16T21:17:46.687-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-02-16T21:18:08.647-0800] {taskinstance.py:3336} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow/dags/auth_dag.py", line 93, in run_dbt
+    subprocess.run(
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['dbt', 'run', '--profiles-dir', '/Users/sameer/.dbt']' returned non-zero exit status 1.
+[2026-02-16T21:18:08.680-0800] {logging_mixin.py:190} INFO - Task instance in failure state
+[2026-02-16T21:18:08.681-0800] {logging_mixin.py:190} INFO - Task start:2026-02-17 05:17:46.430871+00:00 end:2026-02-17 05:18:08.679602+00:00 duration:22.248731
+[2026-02-16T21:18:08.682-0800] {logging_mixin.py:190} INFO - Task:<Task(PythonOperator): run_dbt> dag:<DAG: dag_auth_connections> dagrun:<DagRun dag_auth_connections @ 2026-02-17 05:16:31.078225+00:00: manual__2026-02-17T05:16:31.078225+00:00, state:running, queued_at: 2026-02-17 05:16:31.117178+00:00. externally triggered: True>
+[2026-02-16T21:18:08.682-0800] {logging_mixin.py:190} INFO - Failure caused by Command '['dbt', 'run', '--profiles-dir', '/Users/sameer/.dbt']' returned non-zero exit status 1.
+[2026-02-16T21:18:08.683-0800] {taskinstance.py:1242} INFO - Marking task as FAILED. dag_id=dag_auth_connections, task_id=run_dbt, run_id=manual__2026-02-17T05:16:31.078225+00:00, execution_date=20260217T051631, start_date=20260217T051746, end_date=20260217T051808
+[2026-02-16T21:18:08.714-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-02-16T21:18:08.715-0800] {standard_task_runner.py:124} ERROR - Failed to execute job 42 for task run_dbt (Command '['dbt', 'run', '--profiles-dir', '/Users/sameer/.dbt']' returned non-zero exit status 1.; 72979)
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3029, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 282, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3184, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3208, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow/dags/auth_dag.py", line 93, in run_dbt
+    subprocess.run(
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['dbt', 'run', '--profiles-dir', '/Users/sameer/.dbt']' returned non-zero exit status 1.
+[2026-02-16T21:18:08.770-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-02-16T21:18:08.808-0800] {taskinstance.py:3924} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-16T21:18:08.817-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

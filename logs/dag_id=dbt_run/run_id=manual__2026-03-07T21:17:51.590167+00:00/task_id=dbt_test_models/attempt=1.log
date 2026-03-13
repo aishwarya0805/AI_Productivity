@@ -1,0 +1,150 @@
+[2026-03-07T13:21:08.710-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-07T13:21:08.728-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dbt_run.dbt_test_models manual__2026-03-07T21:17:51.590167+00:00 [queued]>
+[2026-03-07T13:21:08.739-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dbt_run.dbt_test_models manual__2026-03-07T21:17:51.590167+00:00 [queued]>
+[2026-03-07T13:21:08.740-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 1
+[2026-03-07T13:21:08.756-0800] {taskinstance.py:2907} INFO - Executing <Task(BashOperator): dbt_test_models> on 2026-03-07 21:17:51.590167+00:00
+[2026-03-07T13:21:08.758-0800] {standard_task_runner.py:72} INFO - Started process 4340 to run task
+[2026-03-07T13:21:08.768-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dbt_run', 'dbt_test_models', 'manual__2026-03-07T21:17:51.590167+00:00', '--job-id', '253', '--raw', '--subdir', 'DAGS_FOLDER/dbt_run.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpwwf2__lm']
+[2026-03-07T13:21:08.772-0800] {standard_task_runner.py:105} INFO - Job 253: Subtask dbt_test_models
+[2026-03-07T13:21:08.837-0800] {task_command.py:467} INFO - Running <TaskInstance: dbt_run.dbt_test_models manual__2026-03-07T21:17:51.590167+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-07T13:21:08.942-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='dbt_run' AIRFLOW_CTX_TASK_ID='dbt_test_models' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T21:17:51.590167+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-07T21:17:51.590167+00:00'
+[2026-03-07T13:21:08.944-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-07T13:21:08.944-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-07T13:21:08.945-0800] {logging_mixin.py:190} INFO - Current task name:dbt_test_models state:running start_date:2026-03-07 21:21:08.728533+00:00
+[2026-03-07T13:21:08.946-0800] {logging_mixin.py:190} INFO - Dag name:dbt_run and current dag run status:running
+[2026-03-07T13:21:08.951-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-07T13:21:08.955-0800] {subprocess.py:78} INFO - Tmp dir root location: /var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T
+[2026-03-07T13:21:08.957-0800] {subprocess.py:88} INFO - Running command: ['/bin/bash', '-c', '\n        cd /Users/sameer/Aish_Interview_prep/Aish_prac/DBT/my_dbt_project &&\n        dbt test --profiles-dir /Users/sameer/.dbt\n        ']
+[2026-03-07T13:21:08.971-0800] {subprocess.py:99} INFO - Output:
+[2026-03-07T13:21:16.541-0800] {subprocess.py:106} INFO - [0m21:21:16  Running with dbt=1.11.5
+[2026-03-07T13:21:19.826-0800] {subprocess.py:106} INFO - [0m21:21:19  Registered adapter: snowflake=1.11.2
+[2026-03-07T13:21:21.032-0800] {subprocess.py:106} INFO - [0m21:21:21  Found 6 models, 6 data tests, 4 sources, 644 macros
+[2026-03-07T13:21:21.036-0800] {subprocess.py:106} INFO - [0m21:21:21
+[2026-03-07T13:21:21.040-0800] {subprocess.py:106} INFO - [0m21:21:21  Concurrency: 4 threads (target='dev')
+[2026-03-07T13:21:21.042-0800] {subprocess.py:106} INFO - [0m21:21:21
+[2026-03-07T13:21:22.912-0800] {subprocess.py:106} INFO - [0m21:21:22  1 of 6 START test source_not_null_integration_int_employee_performance_employee_id  [RUN]
+[2026-03-07T13:21:22.913-0800] {subprocess.py:106} INFO - [0m21:21:22  2 of 6 START test source_not_null_raw_raw_ai_productivity_features_Employee_ID . [RUN]
+[2026-03-07T13:21:22.914-0800] {subprocess.py:106} INFO - [0m21:21:22  3 of 6 START test source_not_null_raw_raw_ai_productivity_targets_Employee_ID .. [RUN]
+[2026-03-07T13:21:22.915-0800] {subprocess.py:106} INFO - [0m21:21:22  4 of 6 START test source_unique_integration_int_employee_performance_employee_id  [RUN]
+[2026-03-07T13:21:23.813-0800] {subprocess.py:106} INFO - [0m21:21:23  4 of 6 PASS source_unique_integration_int_employee_performance_employee_id ..... [[32mPASS[0m in 0.89s]
+[2026-03-07T13:21:23.816-0800] {subprocess.py:106} INFO - [0m21:21:23  5 of 6 START test source_unique_raw_raw_ai_productivity_features_Employee_ID ... [RUN]
+[2026-03-07T13:21:23.872-0800] {subprocess.py:106} INFO - [0m21:21:23  2 of 6 ERROR source_not_null_raw_raw_ai_productivity_features_Employee_ID ...... [[31mERROR[0m in 0.95s]
+[2026-03-07T13:21:23.884-0800] {subprocess.py:106} INFO - [0m21:21:23  6 of 6 START test source_unique_raw_raw_ai_productivity_targets_Employee_ID .... [RUN]
+[2026-03-07T13:21:23.921-0800] {subprocess.py:106} INFO - [0m21:21:23  3 of 6 ERROR source_not_null_raw_raw_ai_productivity_targets_Employee_ID ....... [[31mERROR[0m in 1.00s]
+[2026-03-07T13:21:24.005-0800] {subprocess.py:106} INFO - [0m21:21:24  5 of 6 ERROR source_unique_raw_raw_ai_productivity_features_Employee_ID ........ [[31mERROR[0m in 0.19s]
+[2026-03-07T13:21:24.130-0800] {subprocess.py:106} INFO - [0m21:21:24  6 of 6 ERROR source_unique_raw_raw_ai_productivity_targets_Employee_ID ......... [[31mERROR[0m in 0.24s]
+[2026-03-07T13:21:24.192-0800] {subprocess.py:106} INFO - [0m21:21:24  1 of 6 PASS source_not_null_integration_int_employee_performance_employee_id ... [[32mPASS[0m in 1.27s]
+[2026-03-07T13:21:25.348-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.350-0800] {subprocess.py:106} INFO - [0m21:21:25  Finished running 6 data tests in 0 hours 0 minutes and 4.30 seconds (4.30s).
+[2026-03-07T13:21:25.634-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.635-0800] {subprocess.py:106} INFO - [0m21:21:25  [31mCompleted with 4 errors, 0 partial successes, and 0 warnings:[0m
+[2026-03-07T13:21:25.636-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.637-0800] {subprocess.py:106} INFO - [0m21:21:25  [31mFailure in test source_not_null_raw_raw_ai_productivity_features_Employee_ID (models/staging/sources.yml)[0m
+[2026-03-07T13:21:25.638-0800] {subprocess.py:106} INFO - [0m21:21:25    Database Error in test source_not_null_raw_raw_ai_productivity_features_Employee_ID (models/staging/sources.yml)
+[2026-03-07T13:21:25.639-0800] {subprocess.py:106} INFO -   002003 (42S02): SQL compilation error:
+[2026-03-07T13:21:25.643-0800] {subprocess.py:106} INFO -   Object 'DE_POC.RAW.RAW_AI_PRODUCTIVITY_FEATURES' does not exist or not authorized.
+[2026-03-07T13:21:25.645-0800] {subprocess.py:106} INFO -   compiled code at target/run/my_dbt_project/models/staging/sources.yml/source_not_null_raw_raw_ai_productivity_features_Employee_ID.sql
+[2026-03-07T13:21:25.648-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.649-0800] {subprocess.py:106} INFO - [0m21:21:25    compiled code at target/compiled/my_dbt_project/models/staging/sources.yml/source_not_null_raw_raw_ai_productivity_features_Employee_ID.sql
+[2026-03-07T13:21:25.651-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.652-0800] {subprocess.py:106} INFO - [0m21:21:25  [31mFailure in test source_not_null_raw_raw_ai_productivity_targets_Employee_ID (models/staging/sources.yml)[0m
+[2026-03-07T13:21:25.653-0800] {subprocess.py:106} INFO - [0m21:21:25    Database Error in test source_not_null_raw_raw_ai_productivity_targets_Employee_ID (models/staging/sources.yml)
+[2026-03-07T13:21:25.654-0800] {subprocess.py:106} INFO -   002003 (42S02): SQL compilation error:
+[2026-03-07T13:21:25.655-0800] {subprocess.py:106} INFO -   Object 'DE_POC.RAW.RAW_AI_PRODUCTIVITY_TARGETS' does not exist or not authorized.
+[2026-03-07T13:21:25.660-0800] {subprocess.py:106} INFO -   compiled code at target/run/my_dbt_project/models/staging/sources.yml/source_not_null_raw_raw_ai_productivity_targets_Employee_ID.sql
+[2026-03-07T13:21:25.661-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.663-0800] {subprocess.py:106} INFO - [0m21:21:25    compiled code at target/compiled/my_dbt_project/models/staging/sources.yml/source_not_null_raw_raw_ai_productivity_targets_Employee_ID.sql
+[2026-03-07T13:21:25.664-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.665-0800] {subprocess.py:106} INFO - [0m21:21:25  [31mFailure in test source_unique_raw_raw_ai_productivity_features_Employee_ID (models/staging/sources.yml)[0m
+[2026-03-07T13:21:25.665-0800] {subprocess.py:106} INFO - [0m21:21:25    Database Error in test source_unique_raw_raw_ai_productivity_features_Employee_ID (models/staging/sources.yml)
+[2026-03-07T13:21:25.666-0800] {subprocess.py:106} INFO -   002003 (42S02): SQL compilation error:
+[2026-03-07T13:21:25.666-0800] {subprocess.py:106} INFO -   Object 'DE_POC.RAW.RAW_AI_PRODUCTIVITY_FEATURES' does not exist or not authorized.
+[2026-03-07T13:21:25.667-0800] {subprocess.py:106} INFO -   compiled code at target/run/my_dbt_project/models/staging/sources.yml/source_unique_raw_raw_ai_productivity_features_Employee_ID.sql
+[2026-03-07T13:21:25.667-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.668-0800] {subprocess.py:106} INFO - [0m21:21:25    compiled code at target/compiled/my_dbt_project/models/staging/sources.yml/source_unique_raw_raw_ai_productivity_features_Employee_ID.sql
+[2026-03-07T13:21:25.669-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.669-0800] {subprocess.py:106} INFO - [0m21:21:25  [31mFailure in test source_unique_raw_raw_ai_productivity_targets_Employee_ID (models/staging/sources.yml)[0m
+[2026-03-07T13:21:25.670-0800] {subprocess.py:106} INFO - [0m21:21:25    Database Error in test source_unique_raw_raw_ai_productivity_targets_Employee_ID (models/staging/sources.yml)
+[2026-03-07T13:21:25.671-0800] {subprocess.py:106} INFO -   002003 (42S02): SQL compilation error:
+[2026-03-07T13:21:25.672-0800] {subprocess.py:106} INFO -   Object 'DE_POC.RAW.RAW_AI_PRODUCTIVITY_TARGETS' does not exist or not authorized.
+[2026-03-07T13:21:25.676-0800] {subprocess.py:106} INFO -   compiled code at target/run/my_dbt_project/models/staging/sources.yml/source_unique_raw_raw_ai_productivity_targets_Employee_ID.sql
+[2026-03-07T13:21:25.677-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.678-0800] {subprocess.py:106} INFO - [0m21:21:25    compiled code at target/compiled/my_dbt_project/models/staging/sources.yml/source_unique_raw_raw_ai_productivity_targets_Employee_ID.sql
+[2026-03-07T13:21:25.681-0800] {subprocess.py:106} INFO - [0m21:21:25
+[2026-03-07T13:21:25.682-0800] {subprocess.py:106} INFO - [0m21:21:25  Done. PASS=2 WARN=0 ERROR=4 SKIP=0 NO-OP=0 TOTAL=6
+[2026-03-07T13:21:27.120-0800] {subprocess.py:110} INFO - Command exited with return code 1
+[2026-03-07T13:21:27.136-0800] {taskinstance.py:3336} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-03-07T13:21:27.150-0800] {logging_mixin.py:190} INFO - Task instance in failure state
+[2026-03-07T13:21:27.150-0800] {logging_mixin.py:190} INFO - Task start:2026-03-07 21:21:08.728533+00:00 end:2026-03-07 21:21:27.149221+00:00 duration:18.420688
+[2026-03-07T13:21:27.151-0800] {logging_mixin.py:190} INFO - Task:<Task(BashOperator): dbt_test_models> dag:<DAG: dbt_run> dagrun:<DagRun dbt_run @ 2026-03-07 21:17:51.590167+00:00: manual__2026-03-07T21:17:51.590167+00:00, state:running, queued_at: 2026-03-07 21:17:51.621943+00:00. externally triggered: True>
+[2026-03-07T13:21:27.151-0800] {logging_mixin.py:190} INFO - Failure caused by Bash command failed. The command returned a non-zero exit code 1.
+[2026-03-07T13:21:27.152-0800] {taskinstance.py:1242} INFO - Marking task as FAILED. dag_id=dbt_run, task_id=dbt_test_models, run_id=manual__2026-03-07T21:17:51.590167+00:00, execution_date=20260307T211751, start_date=20260307T212108, end_date=20260307T212127
+[2026-03-07T13:21:27.182-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-07T13:21:27.183-0800] {standard_task_runner.py:124} ERROR - Failed to execute job 253 for task dbt_test_models (Bash command failed. The command returned a non-zero exit code 1.; 4340)
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3029, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 282, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3184, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3208, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-03-07T13:21:27.203-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-03-07T13:21:27.227-0800] {taskinstance.py:3924} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-07T13:21:27.229-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,856 @@
+[2026-02-15T19:56:02.600-0800] {processor.py:186} INFO - Started process (PID=5716) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T19:56:02.602-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T19:56:02.605-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:02.604-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T19:56:02.697-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:02.697-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T19:56:02.704-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T19:56:03.285-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:03.284-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:56:03.301-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:03.300-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T19:56:03.327-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.733 seconds
+[2026-02-15T19:59:43.702-0800] {processor.py:186} INFO - Started process (PID=5906) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T19:59:43.706-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T19:59:43.707-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:43.707-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T19:59:43.791-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:43.790-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T19:59:43.795-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T19:59:44.442-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:44.441-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:59:44.487-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:44.486-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T19:59:44.555-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.861 seconds
+[2026-02-15T20:04:38.448-0800] {processor.py:186} INFO - Started process (PID=6206) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T20:04:38.449-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T20:04:38.450-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:38.450-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T20:04:38.542-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:38.542-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T20:04:38.545-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T20:04:38.971-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:38.971-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:04:38.989-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:38.989-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T20:04:39.041-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.597 seconds
+[2026-02-15T20:47:25.149-0800] {processor.py:186} INFO - Started process (PID=6356) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T20:47:25.151-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T20:47:25.152-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:25.152-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T20:47:25.185-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:25.185-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T20:47:25.187-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T20:47:25.344-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:25.343-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:47:25.353-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:25.353-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T20:47:25.373-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.227 seconds
+[2026-02-15T21:08:44.344-0800] {processor.py:186} INFO - Started process (PID=6557) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:08:44.347-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:08:44.348-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:44.348-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:08:44.389-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:44.389-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:08:44.392-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:08:44.586-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:44.585-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:08:44.598-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:44.598-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:08:44.619-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.278 seconds
+[2026-02-15T21:11:45.929-0800] {processor.py:186} INFO - Started process (PID=6693) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:11:45.931-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:11:45.934-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:45.933-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:11:45.975-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:45.975-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:11:45.978-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:11:46.180-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:46.180-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:11:46.198-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:46.198-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:11:46.227-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.302 seconds
+[2026-02-15T21:15:07.860-0800] {processor.py:186} INFO - Started process (PID=6847) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:15:07.862-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:15:07.863-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:07.863-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:15:07.904-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:07.904-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:15:07.907-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:15:08.082-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:08.081-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:15:08.092-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:08.091-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:15:08.112-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.257 seconds
+[2026-02-15T21:18:11.856-0800] {processor.py:186} INFO - Started process (PID=6991) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:18:11.858-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:18:11.859-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:11.859-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:18:11.894-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:11.894-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:18:11.896-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:18:12.057-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:12.056-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:18:12.067-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:12.067-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:18:12.087-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.234 seconds
+[2026-02-15T21:21:09.385-0800] {processor.py:186} INFO - Started process (PID=7158) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:21:09.387-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:21:09.388-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:09.388-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:21:09.431-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:09.431-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:21:09.433-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:21:09.599-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:09.598-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:21:09.609-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:09.608-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:21:09.627-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.246 seconds
+[2026-02-15T21:25:49.422-0800] {processor.py:186} INFO - Started process (PID=7330) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:25:49.424-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:25:49.425-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:49.425-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:25:49.460-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:49.460-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:25:49.463-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:25:49.622-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:49.621-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:25:49.633-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:49.633-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:25:49.658-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.240 seconds
+[2026-02-15T21:29:14.181-0800] {processor.py:186} INFO - Started process (PID=7477) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:29:14.183-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:29:14.184-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:14.184-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:29:14.220-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:14.220-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:29:14.223-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:29:14.396-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:14.396-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:29:14.412-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:14.412-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:29:14.433-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.255 seconds
+[2026-02-15T21:32:36.160-0800] {processor.py:186} INFO - Started process (PID=7652) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:32:36.162-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:32:36.163-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:36.163-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:32:36.210-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:36.210-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:32:36.212-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:32:36.461-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:36.460-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:32:36.475-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:36.475-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:32:36.504-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.349 seconds
+[2026-02-15T21:36:05.818-0800] {processor.py:186} INFO - Started process (PID=7894) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:36:05.820-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:36:05.822-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:05.822-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:36:05.884-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:05.884-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:36:05.889-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:36:06.751-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:06.751-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:36:06.820-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:06.820-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:36:06.854-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 1.039 seconds
+[2026-02-15T21:39:48.544-0800] {processor.py:186} INFO - Started process (PID=8147) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:39:48.547-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:39:48.548-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:48.547-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:39:48.595-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:48.594-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:39:48.597-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:39:48.829-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:48.829-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:39:48.844-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:48.844-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:39:48.873-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.333 seconds
+[2026-02-15T21:43:16.541-0800] {processor.py:186} INFO - Started process (PID=8400) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:43:16.542-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:43:16.544-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:16.543-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:43:16.590-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:16.590-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:43:16.593-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:43:16.806-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:16.806-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:43:16.822-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:16.822-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:43:16.860-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.322 seconds
+[2026-02-15T21:46:24.808-0800] {processor.py:186} INFO - Started process (PID=8610) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:46:24.810-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:46:24.812-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:24.811-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:46:24.849-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:24.849-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:46:24.852-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:46:25.016-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:25.016-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:46:25.026-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:25.026-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:46:25.049-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.244 seconds
+[2026-02-15T21:49:38.773-0800] {processor.py:186} INFO - Started process (PID=8809) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:49:38.779-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:49:38.780-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:38.780-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:49:38.834-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:38.833-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:49:38.843-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:49:39.082-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:39.081-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:49:39.098-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:39.098-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:49:39.124-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.357 seconds
+[2026-02-15T21:52:21.190-0800] {processor.py:186} INFO - Started process (PID=8965) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:52:21.192-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:52:21.193-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:21.192-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:52:21.226-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:21.225-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:52:21.228-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:52:21.380-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:21.380-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:52:21.390-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:21.390-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:52:21.409-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.222 seconds
+[2026-02-15T21:55:17.076-0800] {processor.py:186} INFO - Started process (PID=9142) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:55:17.079-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:55:17.080-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:17.079-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:55:17.118-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:17.118-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:55:17.120-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:55:17.316-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:17.316-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:55:17.330-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:17.330-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:55:17.358-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.285 seconds
+[2026-02-15T21:58:33.168-0800] {processor.py:186} INFO - Started process (PID=9425) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:58:33.171-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T21:58:33.173-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:33.172-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:58:33.210-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:33.209-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T21:58:33.212-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T21:58:33.384-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:33.383-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:58:33.394-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:33.394-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T21:58:33.415-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.250 seconds
+[2026-02-15T22:01:42.416-0800] {processor.py:186} INFO - Started process (PID=9668) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:01:42.418-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:01:42.419-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:42.419-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:01:42.460-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:42.459-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:01:42.462-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:01:42.656-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:42.656-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:01:42.666-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:42.666-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:01:42.687-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.274 seconds
+[2026-02-15T22:04:47.445-0800] {processor.py:186} INFO - Started process (PID=9822) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:04:47.448-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:04:47.449-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:47.449-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:04:47.483-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:47.483-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:04:47.485-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:04:47.641-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:47.641-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:04:47.651-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:47.651-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:04:47.670-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.228 seconds
+[2026-02-15T22:07:54.389-0800] {processor.py:186} INFO - Started process (PID=9998) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:07:54.392-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:07:54.393-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:54.393-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:07:54.432-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:54.432-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:07:54.434-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:07:54.609-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:54.609-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:07:54.620-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:07:54.620-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:07:54.641-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.256 seconds
+[2026-02-15T22:10:59.089-0800] {processor.py:186} INFO - Started process (PID=10173) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:10:59.091-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:10:59.092-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:59.092-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:10:59.130-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:59.129-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:10:59.132-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:10:59.323-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:59.323-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:10:59.334-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:10:59.333-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:10:59.355-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.269 seconds
+[2026-02-15T22:14:00.148-0800] {processor.py:186} INFO - Started process (PID=10384) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:14:00.151-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:14:00.153-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:00.152-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:14:00.187-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:00.187-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:14:00.189-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:14:00.346-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:00.345-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:14:00.356-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:00.356-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:14:00.375-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.230 seconds
+[2026-02-15T22:16:54.349-0800] {processor.py:186} INFO - Started process (PID=10571) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:16:54.351-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:16:54.353-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:54.352-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:16:54.387-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:54.387-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:16:54.389-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:16:54.550-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:54.549-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:16:54.560-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:54.560-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:16:54.583-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.237 seconds
+[2026-02-15T22:20:29.535-0800] {processor.py:186} INFO - Started process (PID=10729) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:20:29.537-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:20:29.538-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:29.538-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:20:29.572-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:29.571-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:20:29.574-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:20:29.728-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:29.728-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:20:29.738-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:29.738-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:20:29.758-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.226 seconds
+[2026-02-15T22:23:10.526-0800] {processor.py:186} INFO - Started process (PID=10850) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:23:10.528-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:23:10.530-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:10.530-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:23:10.570-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:10.570-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:23:10.572-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:23:10.747-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:10.747-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:23:10.758-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:10.757-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:23:10.778-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.255 seconds
+[2026-02-15T22:26:17.661-0800] {processor.py:186} INFO - Started process (PID=11023) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:26:17.664-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:26:17.667-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:17.667-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:26:17.709-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:17.709-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:26:17.712-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:26:17.906-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:17.906-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:26:17.920-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:17.920-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:26:17.943-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.286 seconds
+[2026-02-15T22:29:27.576-0800] {processor.py:186} INFO - Started process (PID=11190) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:29:27.578-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:29:27.579-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:27.579-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:29:27.614-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:27.614-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:29:27.616-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:29:27.773-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:27.773-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:29:27.784-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:27.784-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:29:27.810-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.238 seconds
+[2026-02-15T22:32:59.245-0800] {processor.py:186} INFO - Started process (PID=11408) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:32:59.247-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:32:59.248-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:59.248-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:32:59.287-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:59.287-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:32:59.289-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:32:59.476-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:59.475-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:32:59.490-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:32:59.490-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:32:59.516-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.277 seconds
+[2026-02-15T22:36:18.983-0800] {processor.py:186} INFO - Started process (PID=11580) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:36:18.985-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:36:18.986-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:18.986-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:36:19.021-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:19.021-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:36:19.024-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:36:19.211-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:19.211-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:36:19.221-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:19.221-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:36:19.241-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.262 seconds
+[2026-02-15T22:39:41.215-0800] {processor.py:186} INFO - Started process (PID=11810) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:39:41.217-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:39:41.219-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:41.218-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:39:41.279-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:41.279-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:39:41.282-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:39:41.537-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:41.537-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:39:41.551-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:41.551-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:39:41.586-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.379 seconds
+[2026-02-15T22:42:50.524-0800] {processor.py:186} INFO - Started process (PID=11978) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:42:50.527-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:42:50.528-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:50.528-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:42:50.562-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:50.562-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:42:50.564-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:42:50.749-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:50.749-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:42:50.763-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:50.763-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:42:50.792-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.271 seconds
+[2026-02-15T22:45:50.195-0800] {processor.py:186} INFO - Started process (PID=12120) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:45:50.197-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-15T22:45:50.199-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:50.199-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:45:50.275-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:50.274-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-15T22:45:50.277-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-15T22:45:50.451-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:50.451-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:45:50.461-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:50.461-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-15T22:45:50.481-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.290 seconds
+[2026-02-16T09:51:17.744-0800] {processor.py:186} INFO - Started process (PID=1909) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:51:17.747-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T09:51:17.749-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:17.748-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:51:17.784-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:17.784-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T09:51:17.787-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:51:17.980-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:17.979-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:51:17.990-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:17.990-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T09:51:18.021-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.280 seconds
+[2026-02-16T09:55:13.196-0800] {processor.py:186} INFO - Started process (PID=2297) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:55:13.197-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T09:55:13.198-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:13.198-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:55:13.235-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:13.235-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T09:55:13.238-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:55:13.415-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:13.414-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:55:13.426-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:13.426-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T09:55:13.451-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.259 seconds
+[2026-02-16T09:58:20.596-0800] {processor.py:186} INFO - Started process (PID=2475) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:58:20.598-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T09:58:20.600-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:20.599-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:58:20.645-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:20.645-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T09:58:20.647-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T09:58:20.855-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:20.854-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:58:20.870-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:20.870-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T09:58:20.900-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.308 seconds
+[2026-02-16T10:01:29.686-0800] {processor.py:186} INFO - Started process (PID=2650) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:01:29.688-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:01:29.689-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:29.689-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:01:29.726-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:29.725-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:01:29.728-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:01:29.911-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:29.911-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:01:29.922-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:29.921-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:01:29.941-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.259 seconds
+[2026-02-16T10:04:31.903-0800] {processor.py:186} INFO - Started process (PID=2874) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:04:31.905-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:04:31.906-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:31.906-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:04:31.940-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:31.939-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:04:31.942-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:04:32.106-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:32.106-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:04:32.116-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:32.116-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:04:32.136-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.236 seconds
+[2026-02-16T10:07:18.783-0800] {processor.py:186} INFO - Started process (PID=3034) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:07:18.787-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:07:18.789-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:18.788-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:07:18.844-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:18.843-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:07:18.849-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:07:19.123-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:19.122-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:07:19.139-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:19.138-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:07:19.172-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.395 seconds
+[2026-02-16T10:10:29.193-0800] {processor.py:186} INFO - Started process (PID=3261) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:10:29.195-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:10:29.197-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:29.196-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:10:29.283-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:29.282-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:10:29.287-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:10:29.543-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:29.543-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:10:29.557-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:29.557-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:10:29.583-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.393 seconds
+[2026-02-16T10:14:07.460-0800] {processor.py:186} INFO - Started process (PID=3655) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:14:07.466-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:14:07.470-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:07.470-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:14:07.542-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:07.542-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:14:07.545-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:14:07.862-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:07.861-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:14:07.882-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:07.881-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:14:07.927-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.471 seconds
+[2026-02-16T10:37:30.596-0800] {processor.py:186} INFO - Started process (PID=3940) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:37:30.598-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:37:30.599-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:30.599-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:37:30.677-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:30.676-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:37:30.682-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:37:31.139-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:31.138-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:37:31.163-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:31.163-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:37:31.193-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.601 seconds
+[2026-02-16T10:41:03.304-0800] {processor.py:186} INFO - Started process (PID=4110) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:41:03.307-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:41:03.311-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:03.310-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:41:03.364-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:03.363-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:41:03.367-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:41:03.553-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:03.553-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:41:03.563-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:03.563-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:41:03.584-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.284 seconds
+[2026-02-16T10:43:52.186-0800] {processor.py:186} INFO - Started process (PID=4249) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:43:52.187-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:43:52.188-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:52.188-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:43:52.223-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:52.222-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:43:52.225-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:43:52.388-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:52.388-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:43:52.400-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:52.399-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:43:52.419-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.237 seconds
+[2026-02-16T10:47:17.630-0800] {processor.py:186} INFO - Started process (PID=4411) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:47:17.633-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:47:17.635-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:17.634-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:47:17.677-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:17.677-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:47:17.679-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:47:17.863-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:17.862-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:47:17.876-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:17.875-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:47:17.902-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.276 seconds
+[2026-02-16T10:50:29.975-0800] {processor.py:186} INFO - Started process (PID=4574) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:50:29.979-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:50:29.980-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:29.980-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:50:30.021-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:30.021-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:50:30.023-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:50:30.233-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:30.233-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:50:30.248-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:30.248-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:50:30.274-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.302 seconds
+[2026-02-16T10:53:36.446-0800] {processor.py:186} INFO - Started process (PID=4733) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:53:36.456-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:53:36.457-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:36.457-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:53:36.512-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:36.511-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:53:36.517-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:53:36.723-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:36.723-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:53:36.736-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:36.736-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:53:36.757-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.316 seconds
+[2026-02-16T10:56:52.559-0800] {processor.py:186} INFO - Started process (PID=4902) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:56:52.562-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T10:56:52.564-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:52.563-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:56:52.597-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:52.596-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T10:56:52.599-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T10:56:52.779-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:52.779-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:56:52.790-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:52.790-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T10:56:52.812-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.256 seconds
+[2026-02-16T11:00:05.478-0800] {processor.py:186} INFO - Started process (PID=5078) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:00:05.488-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:00:05.490-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:05.489-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:00:05.530-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:05.529-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:00:05.532-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:00:05.711-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:05.711-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:00:05.722-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:05.722-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:00:05.746-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.272 seconds
+[2026-02-16T11:03:38.619-0800] {processor.py:186} INFO - Started process (PID=5359) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:03:38.622-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:03:38.624-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:38.623-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:03:38.690-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:38.690-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:03:38.694-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:03:38.935-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:38.935-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:03:38.959-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:38.959-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:03:38.981-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.367 seconds
+[2026-02-16T11:06:41.733-0800] {processor.py:186} INFO - Started process (PID=5512) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:06:41.735-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:06:41.736-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:41.736-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:06:41.799-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:41.799-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:06:41.801-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:06:42.028-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:42.028-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:06:42.039-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:42.039-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:06:42.059-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.329 seconds
+[2026-02-16T11:09:56.068-0800] {processor.py:186} INFO - Started process (PID=5651) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:09:56.070-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:09:56.072-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:56.072-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:09:56.109-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:56.109-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:09:56.112-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:09:56.306-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:56.306-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:09:56.320-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:09:56.320-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:09:56.347-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.282 seconds
+[2026-02-16T11:13:40.795-0800] {processor.py:186} INFO - Started process (PID=5863) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:13:40.805-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:13:40.808-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:40.807-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:13:40.863-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:40.863-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:13:40.867-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:13:41.158-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:41.147-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:13:41.174-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:41.174-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:13:41.200-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.421 seconds
+[2026-02-16T11:17:30.271-0800] {processor.py:186} INFO - Started process (PID=6026) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:17:30.273-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:17:30.274-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:30.274-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:17:30.310-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:30.309-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:17:30.312-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:17:30.470-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:30.469-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:17:30.482-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:30.482-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:17:30.506-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.238 seconds
+[2026-02-16T11:20:55.118-0800] {processor.py:186} INFO - Started process (PID=7647) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:20:55.120-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:20:55.121-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:55.121-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:20:55.165-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:55.164-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:20:55.167-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:20:55.343-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:55.342-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:20:55.353-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:20:55.353-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:20:55.375-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.260 seconds
+[2026-02-16T11:26:42.971-0800] {processor.py:186} INFO - Started process (PID=10426) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:26:42.973-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:26:42.974-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:42.974-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:26:43.011-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:43.011-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:26:43.013-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:26:43.192-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:43.192-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:26:43.203-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:43.203-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:26:43.225-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.258 seconds
+[2026-02-16T11:34:15.693-0800] {processor.py:186} INFO - Started process (PID=13368) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:34:15.694-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:34:15.698-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:15.698-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:34:15.757-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:15.756-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:34:15.760-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:34:15.982-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:15.981-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:34:15.998-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:15.997-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:34:16.016-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.327 seconds
+[2026-02-16T11:38:05.107-0800] {processor.py:186} INFO - Started process (PID=13622) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:38:05.108-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:38:05.110-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:05.110-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:38:05.240-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:05.240-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:38:05.250-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:38:05.696-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:05.696-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:38:05.715-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:05.714-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:38:05.746-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.644 seconds
+[2026-02-16T11:41:19.186-0800] {processor.py:186} INFO - Started process (PID=13772) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:41:19.190-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:41:19.193-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:19.193-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:41:19.306-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:19.306-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:41:19.325-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:41:19.644-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:19.643-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:41:19.677-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:19.677-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:41:19.766-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.589 seconds
+[2026-02-16T11:44:39.344-0800] {processor.py:186} INFO - Started process (PID=14000) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:44:39.347-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:44:39.348-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:39.348-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:44:39.383-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:39.383-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:44:39.385-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:44:39.541-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:39.541-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:44:39.551-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:39.551-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:44:39.570-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.229 seconds
+[2026-02-16T11:47:52.500-0800] {processor.py:186} INFO - Started process (PID=14218) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:47:52.503-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:47:52.504-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:52.504-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:47:52.546-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:52.546-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:47:52.549-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:47:52.733-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:52.732-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:47:52.753-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:52.753-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:47:52.785-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.288 seconds
+[2026-02-16T11:51:13.108-0800] {processor.py:186} INFO - Started process (PID=14437) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:51:13.110-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:51:13.111-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:13.111-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:51:13.148-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:13.148-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:51:13.151-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:51:13.335-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:13.335-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:51:13.348-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:13.348-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:51:13.369-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.265 seconds
+[2026-02-16T11:54:23.538-0800] {processor.py:186} INFO - Started process (PID=14582) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:54:23.540-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:54:23.542-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:23.541-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:54:23.593-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:23.593-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:54:23.596-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:54:23.852-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:23.852-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:54:23.863-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:23.863-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:54:23.884-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.351 seconds
+[2026-02-16T11:57:47.143-0800] {processor.py:186} INFO - Started process (PID=14769) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:57:47.145-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T11:57:47.147-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:47.146-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:57:47.186-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:47.186-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T11:57:47.189-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T11:57:47.382-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:47.382-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:57:47.394-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:47.393-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T11:57:47.419-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.279 seconds
+[2026-02-16T12:01:07.319-0800] {processor.py:186} INFO - Started process (PID=15027) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:01:07.320-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:01:07.322-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:07.321-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:01:07.358-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:07.357-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:01:07.360-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:01:07.571-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:07.570-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:01:07.584-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:07.584-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:01:07.611-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.295 seconds
+[2026-02-16T12:04:29.968-0800] {processor.py:186} INFO - Started process (PID=15198) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:04:29.970-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:04:29.972-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:29.971-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:04:30.009-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:30.009-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:04:30.012-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:04:30.204-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:30.203-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:04:30.215-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:30.215-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:04:30.236-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.271 seconds
+[2026-02-16T12:08:01.737-0800] {processor.py:186} INFO - Started process (PID=15391) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:08:01.739-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:08:01.741-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:01.740-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:08:01.775-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:01.774-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:08:01.777-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:08:01.938-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:01.938-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:08:01.949-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:01.948-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:08:01.968-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.234 seconds
+[2026-02-16T12:11:27.253-0800] {processor.py:186} INFO - Started process (PID=15599) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:11:27.256-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:11:27.257-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:27.257-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:11:27.306-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:27.305-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:11:27.308-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:11:27.519-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:27.518-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:11:27.532-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:27.532-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:11:27.556-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.308 seconds
+[2026-02-16T12:14:40.802-0800] {processor.py:186} INFO - Started process (PID=15816) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:14:40.803-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:14:40.805-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:40.804-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:14:40.843-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:40.843-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:14:40.847-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:14:41.015-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:41.015-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:14:41.025-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:41.025-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:14:41.046-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.247 seconds
+[2026-02-16T12:18:01.446-0800] {processor.py:186} INFO - Started process (PID=16010) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:18:01.450-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:18:01.452-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:01.451-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:18:01.510-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:01.509-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:18:01.517-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:18:01.738-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:01.738-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:18:01.751-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:01.751-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:18:01.776-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.336 seconds
+[2026-02-16T12:21:20.246-0800] {processor.py:186} INFO - Started process (PID=16255) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:21:20.249-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:21:20.250-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:20.250-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:21:20.300-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:20.300-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:21:20.304-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:21:20.530-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:20.529-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:21:20.547-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:20.547-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:21:20.580-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.338 seconds
+[2026-02-16T12:24:41.923-0800] {processor.py:186} INFO - Started process (PID=16443) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:24:41.925-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:24:41.926-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:41.926-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:24:41.964-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:41.964-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:24:41.966-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:24:42.144-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:42.144-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:24:42.156-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:42.156-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:24:42.177-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.257 seconds
+[2026-02-16T12:48:54.434-0800] {processor.py:186} INFO - Started process (PID=16655) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:48:54.437-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T12:48:54.438-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:48:54.438-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:48:54.547-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:48:54.547-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T12:48:54.554-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T12:48:54.889-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:48:54.889-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:48:54.903-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:48:54.903-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T12:48:54.940-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.513 seconds
+[2026-02-16T13:09:48.388-0800] {processor.py:186} INFO - Started process (PID=16900) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:09:48.391-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:09:48.393-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:48.393-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:09:48.428-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:48.428-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:09:48.431-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:09:48.587-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:48.587-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:09:48.597-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:48.597-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:09:48.617-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.232 seconds
+[2026-02-16T13:12:53.636-0800] {processor.py:186} INFO - Started process (PID=17047) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:12:53.638-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:12:53.640-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:53.640-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:12:53.675-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:53.674-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:12:53.677-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:12:53.838-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:53.837-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:12:53.848-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:53.848-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:12:53.868-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.234 seconds
+[2026-02-16T13:15:58.296-0800] {processor.py:186} INFO - Started process (PID=17223) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:15:58.298-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:15:58.299-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:58.299-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:15:58.333-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:58.333-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:15:58.336-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:15:58.493-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:58.493-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:15:58.504-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:15:58.503-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:15:58.524-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.232 seconds
+[2026-02-16T13:19:05.540-0800] {processor.py:186} INFO - Started process (PID=20885) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:19:05.542-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:19:05.544-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:05.543-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:19:05.590-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:05.590-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:19:05.593-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:19:05.826-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:05.826-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:19:05.839-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:05.838-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:19:05.864-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.328 seconds
+[2026-02-16T13:22:48.488-0800] {processor.py:186} INFO - Started process (PID=30396) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:22:48.490-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:22:48.492-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:48.492-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:22:48.553-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:48.553-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:22:48.559-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:22:48.886-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:48.885-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:22:48.907-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:22:48.906-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:22:48.938-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.455 seconds
+[2026-02-16T13:27:36.068-0800] {processor.py:186} INFO - Started process (PID=31180) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:27:36.070-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:27:36.072-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:36.071-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:27:36.134-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:36.134-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:27:36.138-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:27:36.389-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:36.389-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:27:36.400-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:36.400-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:27:36.421-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.359 seconds
+[2026-02-16T13:38:34.593-0800] {processor.py:186} INFO - Started process (PID=33536) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:38:34.597-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:38:34.600-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:34.599-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:38:34.694-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:34.694-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:38:34.699-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:38:35.082-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:35.081-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:38:35.105-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:35.104-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:38:35.145-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.572 seconds
+[2026-02-16T13:46:16.766-0800] {processor.py:186} INFO - Started process (PID=34000) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:46:16.768-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:46:16.770-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:16.769-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:46:16.841-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:16.839-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:46:16.847-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:46:17.788-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:17.788-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:46:17.835-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:17.835-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:46:17.873-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 1.115 seconds
+[2026-02-16T13:50:54.129-0800] {processor.py:186} INFO - Started process (PID=38994) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:50:54.131-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:50:54.133-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:54.133-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:50:54.239-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:54.215-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:50:54.244-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:50:54.765-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:54.764-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:50:54.804-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:50:54.803-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:50:54.873-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.754 seconds
+[2026-02-16T13:57:38.960-0800] {processor.py:186} INFO - Started process (PID=52406) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:57:38.963-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T13:57:38.965-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:38.965-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:57:39.056-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:39.056-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T13:57:39.063-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T13:57:39.680-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:39.677-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:57:39.754-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:39.754-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T13:57:39.826-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.874 seconds
+[2026-02-16T14:43:26.965-0800] {processor.py:186} INFO - Started process (PID=54876) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:43:26.969-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T14:43:26.971-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:26.971-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:43:27.264-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:27.263-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T14:43:27.270-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:43:28.111-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:28.017-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:43:28.159-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:28.159-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T14:43:28.229-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 1.274 seconds
+[2026-02-16T14:48:24.008-0800] {processor.py:186} INFO - Started process (PID=58398) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:48:24.010-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T14:48:24.012-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:24.011-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:48:24.067-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:24.066-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T14:48:24.069-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:48:24.264-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:24.263-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:48:24.286-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:24.286-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T14:48:24.311-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.307 seconds
+[2026-02-16T14:52:22.704-0800] {processor.py:186} INFO - Started process (PID=58647) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:52:22.706-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T14:52:22.709-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:22.708-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:52:22.946-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:22.945-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T14:52:22.950-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:52:23.532-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:23.531-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:52:23.559-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:23.559-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T14:52:23.622-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.925 seconds
+[2026-02-16T14:56:40.513-0800] {processor.py:186} INFO - Started process (PID=59004) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:56:40.514-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T14:56:40.516-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:40.515-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:56:40.560-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:40.559-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T14:56:40.564-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T14:56:40.836-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:40.834-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:56:40.857-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:40.857-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T14:56:40.890-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.382 seconds
+[2026-02-16T15:00:44.890-0800] {processor.py:186} INFO - Started process (PID=59320) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:00:44.893-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:00:44.895-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:44.894-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:00:44.980-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:44.979-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:00:44.989-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:00:45.207-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:45.206-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:00:45.219-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:45.218-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:00:45.243-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.361 seconds
+[2026-02-16T15:04:49.368-0800] {processor.py:186} INFO - Started process (PID=59629) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:04:49.372-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:04:49.374-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:49.374-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:04:49.472-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:49.472-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:04:49.478-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:04:50.023-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:50.023-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:04:50.071-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:04:50.070-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:04:50.154-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.799 seconds
+[2026-02-16T15:08:51.521-0800] {processor.py:186} INFO - Started process (PID=59910) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:08:51.525-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:08:51.529-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:51.528-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:08:51.688-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:51.687-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:08:51.693-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:08:52.194-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:52.194-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:08:52.215-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:52.214-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:08:52.256-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.740 seconds
+[2026-02-16T15:12:44.465-0800] {processor.py:186} INFO - Started process (PID=60278) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:12:44.468-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:12:44.469-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:44.469-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:12:44.510-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:44.510-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:12:44.513-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:12:44.719-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:44.719-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:12:44.731-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:44.731-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:12:44.752-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.290 seconds
+[2026-02-16T15:16:57.185-0800] {processor.py:186} INFO - Started process (PID=60680) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:16:57.186-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:16:57.187-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:57.187-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:16:57.223-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:57.222-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:16:57.225-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:16:57.442-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:57.441-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:16:57.482-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:16:57.482-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:16:57.509-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.327 seconds
+[2026-02-16T15:21:50.659-0800] {processor.py:186} INFO - Started process (PID=60959) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:21:50.662-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:21:50.664-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:50.663-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:21:50.763-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:50.763-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:21:50.774-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:21:51.488-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:51.487-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:21:51.514-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:21:51.513-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:21:51.601-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.963 seconds
+[2026-02-16T15:25:18.130-0800] {processor.py:186} INFO - Started process (PID=61125) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:25:18.132-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:25:18.133-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:18.133-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:25:18.182-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:18.182-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:25:18.186-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:25:18.400-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:18.400-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:25:18.416-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:18.415-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:25:18.441-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.314 seconds
+[2026-02-16T15:28:11.093-0800] {processor.py:186} INFO - Started process (PID=61267) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:28:11.096-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:28:11.097-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:11.096-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:28:11.132-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:11.131-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:28:11.134-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:28:11.297-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:11.297-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:28:11.308-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:11.308-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:28:11.329-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.240 seconds
+[2026-02-16T15:31:01.945-0800] {processor.py:186} INFO - Started process (PID=61393) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:31:01.946-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:31:01.947-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:01.947-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:31:01.984-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:01.984-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:31:01.987-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:31:02.155-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:02.155-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:31:02.166-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:02.166-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:31:02.186-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.245 seconds
+[2026-02-16T15:34:06.989-0800] {processor.py:186} INFO - Started process (PID=61526) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:34:06.992-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:34:06.996-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:06.994-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:34:07.064-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:07.064-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:34:07.070-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:34:07.357-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:07.357-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:34:07.379-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:07.378-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:34:07.442-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.456 seconds
+[2026-02-16T15:36:58.389-0800] {processor.py:186} INFO - Started process (PID=61656) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:36:58.391-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:36:58.392-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:58.391-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:36:58.427-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:58.426-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:36:58.429-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:36:58.595-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:58.594-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:36:58.605-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:36:58.605-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:36:58.625-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.239 seconds
+[2026-02-16T15:39:45.887-0800] {processor.py:186} INFO - Started process (PID=61787) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:39:45.888-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:39:45.889-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:45.889-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:39:45.935-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:45.934-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:39:45.939-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:39:46.268-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:46.267-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:39:46.291-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:46.290-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:39:46.334-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.450 seconds
+[2026-02-16T15:42:39.091-0800] {processor.py:186} INFO - Started process (PID=61932) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:42:39.096-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:42:39.102-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:39.102-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:42:39.139-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:39.139-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:42:39.142-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:42:39.307-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:39.307-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:42:39.318-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:39.317-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:42:39.338-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.250 seconds
+[2026-02-16T15:45:54.279-0800] {processor.py:186} INFO - Started process (PID=62089) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:45:54.281-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:45:54.283-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:54.282-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:45:54.320-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:54.320-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:45:54.323-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:45:54.488-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:54.488-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:45:54.499-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:45:54.498-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:45:54.519-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.243 seconds
+[2026-02-16T15:48:35.284-0800] {processor.py:186} INFO - Started process (PID=62239) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:48:35.286-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:48:35.288-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:35.287-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:48:35.322-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:35.322-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:48:35.324-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:48:35.486-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:35.485-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:48:35.496-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:35.495-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:48:35.515-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.234 seconds
+[2026-02-16T15:52:05.375-0800] {processor.py:186} INFO - Started process (PID=62443) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:52:05.378-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:52:05.380-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:05.380-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:52:05.451-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:05.451-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:52:05.456-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:52:05.745-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:05.744-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:52:05.760-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:05.760-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:52:05.829-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.462 seconds
+[2026-02-16T15:55:52.837-0800] {processor.py:186} INFO - Started process (PID=62595) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:55:52.839-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:55:52.841-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:52.840-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:55:52.880-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:52.880-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:55:52.883-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:55:53.075-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:53.075-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:55:53.088-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:55:53.088-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:55:53.108-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.274 seconds
+[2026-02-16T15:59:42.981-0800] {processor.py:186} INFO - Started process (PID=62735) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:59:42.984-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-02-16T15:59:42.987-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:42.986-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:59:43.028-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:43.027-0800] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-16T15:59:43.030-0800] {processor.py:925} INFO - DAG(s) 'example_python_decorator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-02-16T15:59:43.246-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:43.246-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:59:43.259-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:43.259-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-02-16T15:59:43.280-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_decorator.py took 0.305 seconds

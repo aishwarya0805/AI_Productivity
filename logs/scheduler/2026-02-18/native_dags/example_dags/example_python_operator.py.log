@@ -1,0 +1,584 @@
+[2026-02-17T16:00:49.523-0800] {processor.py:186} INFO - Started process (PID=81248) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:00:49.525-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:00:49.526-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:00:49.525-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:00:49.607-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:00:49.607-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:00:49.612-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:00:49.729-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:00:49.729-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:00:49.744-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:00:49.744-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:00:49.768-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.248 seconds
+[2026-02-17T16:05:01.658-0800] {processor.py:186} INFO - Started process (PID=81463) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:05:01.660-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:05:01.661-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:05:01.661-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:05:01.745-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:05:01.745-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:05:01.749-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:05:01.848-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:05:01.848-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:05:01.858-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:05:01.858-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:05:01.877-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.222 seconds
+[2026-02-17T16:09:27.552-0800] {processor.py:186} INFO - Started process (PID=81655) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:09:27.554-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:09:27.555-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:09:27.555-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:09:27.639-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:09:27.639-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:09:27.642-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:09:27.744-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:09:27.743-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:09:27.756-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:09:27.755-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:09:27.776-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.227 seconds
+[2026-02-17T16:12:47.085-0800] {processor.py:186} INFO - Started process (PID=81822) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:12:47.086-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:12:47.088-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:12:47.087-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:12:47.181-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:12:47.180-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:12:47.184-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:12:47.280-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:12:47.279-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:12:47.290-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:12:47.289-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:12:47.308-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.226 seconds
+[2026-02-17T16:15:34.807-0800] {processor.py:186} INFO - Started process (PID=81959) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:15:34.809-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:15:34.811-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:15:34.811-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:15:34.897-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:15:34.897-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:15:34.900-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:15:34.997-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:15:34.996-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:15:35.007-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:15:35.006-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:15:35.024-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.220 seconds
+[2026-02-17T16:18:25.690-0800] {processor.py:186} INFO - Started process (PID=82099) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:18:25.692-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:18:25.693-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:18:25.693-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:18:25.782-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:18:25.782-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:18:25.786-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:18:25.883-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:18:25.883-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:18:25.893-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:18:25.893-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:18:25.912-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.225 seconds
+[2026-02-17T16:26:36.492-0800] {processor.py:186} INFO - Started process (PID=82295) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:26:36.494-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:26:36.495-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:26:36.495-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:26:36.579-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:26:36.579-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:26:36.583-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:26:36.796-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:26:36.796-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:26:36.807-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:26:36.807-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:26:36.824-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.335 seconds
+[2026-02-17T16:29:51.168-0800] {processor.py:186} INFO - Started process (PID=82486) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:29:51.170-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:29:51.171-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:29:51.171-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:29:51.253-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:29:51.253-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:29:51.257-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:29:51.361-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:29:51.360-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:29:51.372-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:29:51.372-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:29:51.392-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.228 seconds
+[2026-02-17T16:50:36.187-0800] {processor.py:186} INFO - Started process (PID=83040) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:50:36.190-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:50:36.192-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:36.191-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:50:36.297-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:36.297-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:50:36.301-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:50:36.594-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:36.593-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:50:36.619-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:36.618-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:50:36.672-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.488 seconds
+[2026-02-17T16:50:36.746-0800] {processor.py:186} INFO - Started process (PID=83041) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:50:36.748-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:50:36.749-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:36.749-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:50:36.875-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:36.875-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:50:36.879-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:50:37.021-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:37.020-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:50:37.034-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:50:37.033-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:50:37.057-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.319 seconds
+[2026-02-17T16:57:18.405-0800] {processor.py:186} INFO - Started process (PID=83428) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:57:18.407-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:57:18.408-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:18.408-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:57:18.501-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:18.501-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:57:18.506-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:57:18.638-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:18.637-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:57:18.661-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:18.660-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:57:18.691-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.291 seconds
+[2026-02-17T16:57:42.139-0800] {processor.py:186} INFO - Started process (PID=83448) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:57:42.142-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T16:57:42.147-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:42.146-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:57:42.395-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:42.394-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T16:57:42.408-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T16:57:42.737-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:42.736-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T16:57:42.772-0800] {logging_mixin.py:190} INFO - [2026-02-17T16:57:42.771-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T16:57:42.830-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.702 seconds
+[2026-02-17T17:02:05.708-0800] {processor.py:186} INFO - Started process (PID=83731) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:02:05.711-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:02:05.712-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:05.712-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:02:05.800-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:05.799-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:02:05.805-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:02:05.913-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:05.912-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:02:05.934-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:05.934-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:02:05.953-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.249 seconds
+[2026-02-17T17:02:08.841-0800] {processor.py:186} INFO - Started process (PID=83735) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:02:08.842-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:02:08.844-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:08.843-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:02:08.959-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:08.958-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:02:08.964-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:02:09.151-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:09.150-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:02:09.167-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:02:09.167-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:02:09.209-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.372 seconds
+[2026-02-17T17:06:22.496-0800] {processor.py:186} INFO - Started process (PID=84002) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:06:22.498-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:06:22.499-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:22.499-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:06:22.593-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:22.593-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:06:22.600-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:06:22.802-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:22.802-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:06:22.821-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:22.821-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:06:22.850-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.358 seconds
+[2026-02-17T17:06:23.733-0800] {processor.py:186} INFO - Started process (PID=84003) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:06:23.734-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:06:23.736-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:23.736-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:06:23.835-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:23.834-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:06:23.841-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:06:23.962-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:23.961-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:06:23.976-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:06:23.975-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:06:23.998-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.272 seconds
+[2026-02-17T17:11:44.271-0800] {processor.py:186} INFO - Started process (PID=84325) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:11:44.273-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:11:44.274-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:44.274-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:11:44.509-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:44.509-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:11:44.509-0800] {processor.py:186} INFO - Started process (PID=84326) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:11:44.510-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:11:44.512-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:44.511-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:11:44.524-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:11:44.789-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:44.788-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:11:44.822-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:11:44.890-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:44.889-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:11:44.925-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:44.925-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:11:44.966-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.698 seconds
+[2026-02-17T17:11:45.038-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:45.037-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:11:45.053-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:11:45.053-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:11:45.078-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.583 seconds
+[2026-02-17T17:16:44.487-0800] {processor.py:186} INFO - Started process (PID=84713) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:16:44.489-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:16:44.490-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.490-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:16:44.495-0800] {processor.py:186} INFO - Started process (PID=84712) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:16:44.496-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:16:44.498-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.498-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:16:44.583-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.582-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:16:44.586-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:16:44.593-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.592-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:16:44.596-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:16:44.718-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.717-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:16:44.734-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.734-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:16:44.740-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.740-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:16:44.759-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:16:44.758-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:16:44.763-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.280 seconds
+[2026-02-17T17:16:44.787-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.295 seconds
+[2026-02-17T17:21:07.070-0800] {processor.py:186} INFO - Started process (PID=84991) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:21:07.076-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:21:07.079-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:07.079-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:21:07.482-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:07.482-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:21:07.504-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:21:07.888-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:07.887-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:21:07.924-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:07.923-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:21:07.991-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.926 seconds
+[2026-02-17T17:21:54.426-0800] {processor.py:186} INFO - Started process (PID=85043) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:21:54.427-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:21:54.429-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:54.428-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:21:54.539-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:54.539-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:21:54.543-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:21:54.676-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:54.676-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:21:54.688-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:21:54.688-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:21:54.714-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.292 seconds
+[2026-02-17T17:25:56.315-0800] {processor.py:186} INFO - Started process (PID=85337) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:25:56.318-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:25:56.320-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:56.319-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:25:56.444-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:56.444-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:25:56.449-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:25:56.569-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:56.568-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:25:56.581-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:56.581-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:25:56.604-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.294 seconds
+[2026-02-17T17:25:59.437-0800] {processor.py:186} INFO - Started process (PID=85341) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:25:59.438-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:25:59.439-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:59.439-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:25:59.528-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:59.528-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:25:59.534-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:25:59.651-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:59.650-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:25:59.663-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:25:59.662-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:25:59.682-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.248 seconds
+[2026-02-17T17:30:18.619-0800] {processor.py:186} INFO - Started process (PID=85671) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:30:18.624-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:30:18.626-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:18.625-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:30:18.748-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:18.748-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:30:18.752-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:30:18.949-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:18.948-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:30:18.972-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:18.972-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:30:19.002-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.394 seconds
+[2026-02-17T17:30:36.466-0800] {processor.py:186} INFO - Started process (PID=85694) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:30:36.467-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:30:36.469-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:36.469-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:30:36.594-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:36.594-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:30:36.603-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:30:36.863-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:36.861-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:30:36.876-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:30:36.876-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:30:36.894-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.433 seconds
+[2026-02-17T17:34:34.901-0800] {processor.py:186} INFO - Started process (PID=85973) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:34:34.909-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:34:34.911-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:34:34.911-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:34:35.046-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:34:35.046-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:34:35.050-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:34:35.235-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:34:35.234-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:34:35.263-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:34:35.263-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:34:35.311-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.416 seconds
+[2026-02-17T17:35:10.812-0800] {processor.py:186} INFO - Started process (PID=86008) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:35:10.814-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:35:10.816-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:35:10.815-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:35:10.917-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:35:10.917-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:35:10.922-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:35:11.059-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:35:11.058-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:35:11.074-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:35:11.073-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:35:11.094-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.288 seconds
+[2026-02-17T17:38:32.960-0800] {processor.py:186} INFO - Started process (PID=86256) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:38:32.962-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:38:32.963-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:38:32.962-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:38:33.047-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:38:33.047-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:38:33.052-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:38:33.156-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:38:33.156-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:38:33.166-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:38:33.166-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:38:33.189-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.232 seconds
+[2026-02-17T17:39:01.233-0800] {processor.py:186} INFO - Started process (PID=86290) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:39:01.235-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:39:01.237-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:39:01.236-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:39:01.317-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:39:01.316-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:39:01.320-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:39:01.449-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:39:01.449-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:39:01.460-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:39:01.460-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:39:01.482-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.251 seconds
+[2026-02-17T17:47:31.820-0800] {processor.py:186} INFO - Started process (PID=86564) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:47:31.824-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:47:31.825-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:47:31.824-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:47:31.925-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:47:31.924-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:47:31.929-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:47:32.089-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:47:32.088-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:47:32.106-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:47:32.106-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:47:32.136-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.319 seconds
+[2026-02-17T17:48:38.868-0800] {processor.py:186} INFO - Started process (PID=86640) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:48:38.873-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:48:38.874-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:48:38.874-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:48:39.106-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:48:39.106-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:48:39.113-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:48:39.326-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:48:39.324-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:48:39.351-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:48:39.350-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:48:39.389-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.529 seconds
+[2026-02-17T17:52:10.178-0800] {processor.py:186} INFO - Started process (PID=86838) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:52:10.180-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:52:10.181-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:52:10.181-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:52:10.267-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:52:10.267-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:52:10.272-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:52:10.392-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:52:10.392-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:52:10.403-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:52:10.402-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:52:10.429-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.254 seconds
+[2026-02-17T17:53:36.908-0800] {processor.py:186} INFO - Started process (PID=86948) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:53:36.910-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:53:36.911-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:53:36.911-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:53:37.004-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:53:37.004-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:53:37.008-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:53:37.132-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:53:37.132-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:53:37.144-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:53:37.144-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:53:37.165-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.260 seconds
+[2026-02-17T17:56:25.550-0800] {processor.py:186} INFO - Started process (PID=87135) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:56:25.552-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:56:25.554-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:56:25.553-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:56:25.660-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:56:25.659-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:56:25.666-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:56:25.926-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:56:25.925-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:56:25.939-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:56:25.939-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:56:25.970-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.423 seconds
+[2026-02-17T17:57:45.460-0800] {processor.py:186} INFO - Started process (PID=87248) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:57:45.461-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T17:57:45.463-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:57:45.462-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:57:45.556-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:57:45.556-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T17:57:45.560-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T17:57:45.675-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:57:45.674-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T17:57:45.686-0800] {logging_mixin.py:190} INFO - [2026-02-17T17:57:45.686-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T17:57:45.711-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.254 seconds
+[2026-02-17T18:00:19.321-0800] {processor.py:186} INFO - Started process (PID=87468) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:00:19.324-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:00:19.325-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:00:19.324-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:00:19.413-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:00:19.413-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:00:19.418-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:00:19.553-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:00:19.552-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:00:19.568-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:00:19.568-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:00:19.643-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.325 seconds
+[2026-02-17T18:01:45.220-0800] {processor.py:186} INFO - Started process (PID=87582) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:01:45.222-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:01:45.224-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:01:45.224-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:01:45.310-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:01:45.309-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:01:45.314-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:01:45.459-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:01:45.459-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:01:45.470-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:01:45.470-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:01:45.492-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.277 seconds
+[2026-02-17T18:04:13.307-0800] {processor.py:186} INFO - Started process (PID=87843) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:04:13.309-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:04:13.310-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:04:13.310-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:04:13.403-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:04:13.403-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:04:13.407-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:04:13.520-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:04:13.519-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:04:13.529-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:04:13.529-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:04:13.548-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.244 seconds
+[2026-02-17T18:05:28.935-0800] {processor.py:186} INFO - Started process (PID=87953) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:05:28.937-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:05:28.938-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:05:28.938-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:05:29.046-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:05:29.046-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:05:29.050-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:05:29.196-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:05:29.196-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:05:29.207-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:05:29.207-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:05:29.231-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.299 seconds
+[2026-02-17T18:17:53.535-0800] {processor.py:186} INFO - Started process (PID=88172) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:17:53.537-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:17:53.538-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:17:53.538-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:17:53.669-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:17:53.669-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:17:53.674-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:17:53.797-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:17:53.797-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:17:53.810-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:17:53.809-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:17:53.830-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.298 seconds
+[2026-02-17T18:19:12.673-0800] {processor.py:186} INFO - Started process (PID=88292) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:19:12.676-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:19:12.677-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:19:12.677-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:19:12.801-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:19:12.800-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:19:12.806-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:19:12.938-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:19:12.937-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:19:12.956-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:19:12.955-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:19:12.983-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.313 seconds
+[2026-02-17T18:41:30.543-0800] {processor.py:186} INFO - Started process (PID=88843) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:41:30.546-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:41:30.548-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:30.547-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:41:30.653-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:30.652-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:41:30.657-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:41:30.829-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:30.828-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:41:30.843-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:30.842-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:41:30.875-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.335 seconds
+[2026-02-17T18:41:44.697-0800] {processor.py:186} INFO - Started process (PID=88857) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:41:44.718-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:41:44.720-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:44.719-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:41:45.343-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:45.343-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:41:45.363-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:41:46.200-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:46.199-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:41:46.326-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:41:46.326-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:41:46.444-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 1.768 seconds
+[2026-02-17T18:46:09.402-0800] {processor.py:186} INFO - Started process (PID=89151) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:46:09.404-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:46:09.405-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:09.405-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:46:09.492-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:09.492-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:46:09.496-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:46:09.603-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:09.602-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:46:09.614-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:09.614-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:46:09.637-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.238 seconds
+[2026-02-17T18:46:34.942-0800] {processor.py:186} INFO - Started process (PID=89182) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:46:34.942-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T18:46:34.944-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:34.943-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:46:35.023-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:35.023-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T18:46:35.027-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T18:46:35.152-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:35.152-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T18:46:35.162-0800] {logging_mixin.py:190} INFO - [2026-02-17T18:46:35.162-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T18:46:35.180-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.242 seconds
+[2026-02-17T19:30:53.625-0800] {processor.py:186} INFO - Started process (PID=89553) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:30:53.628-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:30:53.630-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:30:53.630-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:30:53.776-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:30:53.776-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:30:53.792-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:30:53.974-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:30:53.973-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:30:53.990-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:30:53.990-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:30:54.016-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.396 seconds
+[2026-02-17T19:31:59.133-0800] {processor.py:186} INFO - Started process (PID=89594) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:31:59.141-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:31:59.147-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:31:59.145-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:32:00.235-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:32:00.235-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:32:00.251-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:32:01.195-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:32:01.194-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:32:01.290-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:32:01.288-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:32:01.488-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 2.371 seconds
+[2026-02-17T19:39:15.697-0800] {processor.py:186} INFO - Started process (PID=89943) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:39:15.700-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:39:15.702-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:15.701-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:39:15.931-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:15.931-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:39:15.937-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:39:16.193-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:16.191-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:39:16.229-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:16.229-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:39:16.321-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.629 seconds
+[2026-02-17T19:39:32.595-0800] {processor.py:186} INFO - Started process (PID=89954) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:39:32.596-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:39:32.598-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:32.598-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:39:32.716-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:32.716-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:39:32.728-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:39:32.882-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:32.882-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:39:32.901-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:39:32.900-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:39:32.955-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.363 seconds
+[2026-02-17T19:47:48.949-0800] {processor.py:186} INFO - Started process (PID=90346) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:47:48.951-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:47:48.952-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:48.952-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:47:49.112-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:49.112-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:47:49.117-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:47:49.227-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:49.227-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:47:49.238-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:49.238-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:47:49.259-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.313 seconds
+[2026-02-17T19:47:55.982-0800] {processor.py:186} INFO - Started process (PID=90357) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:47:55.984-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:47:55.986-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:55.985-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:47:56.089-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:56.089-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:47:56.093-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:47:56.246-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:56.245-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:47:56.257-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:47:56.257-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:47:56.306-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.329 seconds
+[2026-02-17T19:52:36.733-0800] {processor.py:186} INFO - Started process (PID=90685) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:52:36.735-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:52:36.736-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:36.736-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:52:36.852-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:36.852-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:52:36.864-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:52:37.030-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:37.029-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:52:37.042-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:37.042-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:52:37.062-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.334 seconds
+[2026-02-17T19:52:38.835-0800] {processor.py:186} INFO - Started process (PID=90687) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:52:38.836-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:52:38.838-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:38.838-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:52:38.938-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:38.937-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:52:38.943-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:52:39.059-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:39.059-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:52:39.071-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:52:39.071-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:52:39.096-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.267 seconds
+[2026-02-17T19:56:13.009-0800] {processor.py:186} INFO - Started process (PID=90949) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:56:13.016-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:56:13.020-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.020-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:56:13.170-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.169-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:56:13.179-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:56:13.336-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.336-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:56:13.349-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.349-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:56:13.370-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.368 seconds
+[2026-02-17T19:56:13.605-0800] {processor.py:186} INFO - Started process (PID=90950) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:56:13.606-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T19:56:13.608-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.608-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:56:13.736-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.735-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T19:56:13.744-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T19:56:13.904-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.903-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T19:56:13.919-0800] {logging_mixin.py:190} INFO - [2026-02-17T19:56:13.919-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T19:56:13.976-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.374 seconds
+[2026-02-17T20:00:26.967-0800] {processor.py:186} INFO - Started process (PID=91239) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:00:26.969-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:00:26.971-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:26.971-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:00:27.053-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:27.052-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:00:27.057-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:00:27.168-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:27.167-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:00:27.177-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:27.177-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:00:27.195-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.232 seconds
+[2026-02-17T20:00:28.937-0800] {processor.py:186} INFO - Started process (PID=91241) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:00:28.938-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:00:28.939-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:28.939-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:00:29.024-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:29.023-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:00:29.027-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:00:29.135-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:29.135-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:00:29.146-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:00:29.146-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:00:29.185-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.252 seconds
+[2026-02-17T20:03:54.977-0800] {processor.py:186} INFO - Started process (PID=91513) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:03:54.980-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:03:54.981-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:54.981-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:03:55.069-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:55.069-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:03:55.073-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:03:55.198-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:55.197-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:03:55.209-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:55.209-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:03:55.231-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.257 seconds
+[2026-02-17T20:03:56.444-0800] {processor.py:186} INFO - Started process (PID=91515) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:03:56.445-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:03:56.446-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:56.446-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:03:56.527-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:56.526-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:03:56.531-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:03:56.629-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:56.629-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:03:56.640-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:03:56.639-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:03:56.657-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.217 seconds
+[2026-02-17T20:06:56.240-0800] {processor.py:186} INFO - Started process (PID=91758) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:06:56.242-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:06:56.243-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:06:56.243-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:06:56.327-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:06:56.327-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:06:56.331-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:06:56.438-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:06:56.437-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:06:56.449-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:06:56.448-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:06:56.468-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.231 seconds
+[2026-02-17T20:07:01.315-0800] {processor.py:186} INFO - Started process (PID=91765) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:07:01.316-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:07:01.318-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:07:01.318-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:07:01.403-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:07:01.402-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:07:01.407-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:07:01.525-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:07:01.525-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:07:01.536-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:07:01.536-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:07:01.557-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.245 seconds
+[2026-02-17T20:13:13.664-0800] {processor.py:186} INFO - Started process (PID=92066) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:13:13.670-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:13:13.678-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:13.677-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:13:13.781-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:13.780-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:13:13.784-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:13:13.894-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:13.894-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:13:13.905-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:13.905-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:13:13.924-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.264 seconds
+[2026-02-17T20:13:20.936-0800] {processor.py:186} INFO - Started process (PID=92081) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:13:20.937-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:13:20.938-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:20.938-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:13:21.040-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:21.040-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:13:21.046-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:13:21.199-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:21.199-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:13:21.219-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:13:21.219-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:13:21.252-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.320 seconds
+[2026-02-17T20:16:54.955-0800] {processor.py:186} INFO - Started process (PID=92364) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:16:54.956-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:16:54.957-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:54.957-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:16:55.047-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:55.047-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:16:55.051-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:16:55.161-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:55.160-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:16:55.176-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:55.176-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:16:55.195-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.244 seconds
+[2026-02-17T20:16:57.841-0800] {processor.py:186} INFO - Started process (PID=92368) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:16:57.842-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:16:57.843-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:57.843-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:16:57.944-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:57.942-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:16:57.950-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:16:58.066-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:58.065-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:16:58.076-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:16:58.076-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:16:58.096-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.258 seconds
+[2026-02-17T20:20:51.144-0800] {processor.py:186} INFO - Started process (PID=92633) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:20:51.151-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:20:51.156-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:51.155-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:20:51.355-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:51.355-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:20:51.362-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:20:51.574-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:51.574-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:20:51.595-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:51.595-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:20:51.642-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.502 seconds
+[2026-02-17T20:20:54.055-0800] {processor.py:186} INFO - Started process (PID=92637) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:20:54.056-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:20:54.057-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:54.057-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:20:54.227-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:54.227-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:20:54.240-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:20:54.381-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:54.380-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:20:54.393-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:20:54.393-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:20:54.414-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.372 seconds
+[2026-02-17T20:24:19.317-0800] {processor.py:186} INFO - Started process (PID=92826) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:24:19.318-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:24:19.320-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:24:19.319-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:24:19.401-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:24:19.401-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:24:19.405-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:24:19.518-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:24:19.517-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:24:19.531-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:24:19.530-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:24:19.596-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.283 seconds
+[2026-02-17T20:27:56.703-0800] {processor.py:186} INFO - Started process (PID=92994) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:27:56.706-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:27:56.707-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:27:56.706-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:27:56.787-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:27:56.787-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:27:56.791-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:27:56.889-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:27:56.888-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:27:56.905-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:27:56.905-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:27:56.923-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.223 seconds
+[2026-02-17T20:31:20.052-0800] {processor.py:186} INFO - Started process (PID=93140) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:31:20.056-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:31:20.058-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:31:20.057-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:31:20.193-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:31:20.193-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:31:20.198-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:31:20.370-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:31:20.365-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:31:20.388-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:31:20.388-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:31:20.413-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.366 seconds
+[2026-02-17T20:55:19.801-0800] {processor.py:186} INFO - Started process (PID=93309) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:55:19.802-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T20:55:19.804-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:55:19.804-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:55:19.892-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:55:19.892-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T20:55:19.895-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T20:55:19.991-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:55:19.991-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T20:55:20.001-0800] {logging_mixin.py:190} INFO - [2026-02-17T20:55:20.000-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T20:55:20.019-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 0.221 seconds
+[2026-02-17T22:17:31.578-0800] {processor.py:186} INFO - Started process (PID=93464) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T22:17:31.582-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2026-02-17T22:17:31.585-0800] {logging_mixin.py:190} INFO - [2026-02-17T22:17:31.584-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T22:17:31.800-0800] {logging_mixin.py:190} INFO - [2026-02-17T22:17:31.800-0800] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-02-17T22:17:31.829-0800] {processor.py:925} INFO - DAG(s) 'example_python_operator' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py
+[2026-02-17T22:17:32.455-0800] {logging_mixin.py:190} INFO - [2026-02-17T22:17:32.454-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-17T22:17:32.501-0800] {logging_mixin.py:190} INFO - [2026-02-17T22:17:32.500-0800] {dag.py:4180} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2026-02-17T22:17:32.750-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_python_operator.py took 1.179 seconds

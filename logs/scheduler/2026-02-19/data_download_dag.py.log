@@ -1,0 +1,21 @@
+[2026-02-19T14:51:15.910-0800] {processor.py:186} INFO - Started process (PID=6055) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:51:15.911-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-19T14:51:15.912-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:51:15.912-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:51:15.987-0800] {processor.py:925} INFO - DAG(s) 'dag_kaggle_download' retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:51:16.187-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:51:16.187-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:51:16.198-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:51:16.197-0800] {dag.py:4180} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-19T14:51:16.220-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.313 seconds
+[2026-02-19T14:54:42.227-0800] {processor.py:186} INFO - Started process (PID=6265) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:54:42.229-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-19T14:54:42.231-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:42.230-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:54:42.307-0800] {processor.py:925} INFO - DAG(s) 'dag_kaggle_download' retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:54:42.400-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:42.400-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:54:42.416-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:42.415-0800] {dag.py:4180} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-19T14:54:42.434-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.210 seconds
+[2026-02-19T14:57:31.365-0800] {processor.py:186} INFO - Started process (PID=6403) to work on /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:57:31.366-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/data_download_dag.py for tasks to queue
+[2026-02-19T14:57:31.367-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:31.367-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:57:31.443-0800] {processor.py:925} INFO - DAG(s) 'dag_kaggle_download' retrieved from /Users/sameer/airflow/dags/data_download_dag.py
+[2026-02-19T14:57:31.536-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:31.536-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:57:31.548-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:57:31.547-0800] {dag.py:4180} INFO - Setting next_dagrun for dag_kaggle_download to None, run_after=None
+[2026-02-19T14:57:31.564-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/data_download_dag.py took 0.203 seconds

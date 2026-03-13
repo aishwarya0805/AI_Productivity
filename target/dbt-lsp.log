@@ -1,0 +1,26 @@
+==================== 2026-03-04T01:57:17.105296Z | 6bbfdda5-5e87-4f83-b746-6476af4f4f2f ====================
+01:57:17.105370 [info ]: Starting dbt LSP server
+01:57:17.105406 [info ]: Connecting to LSP client on port 8000
+01:57:17.105898 [info ]: Successfully connected to LSP client
+01:57:17.105927 [info ]: Creating LSP service...
+01:57:17.291586 [info ]: Creating LSP server...
+01:57:17.291611 [info ]: Starting LSP server...
+01:57:17.367965 [info ]: Started loading project
+01:57:19.711684 [info ]: Started parsing
+01:57:19.824549 [error]: dbt1013: Invalid model definition `my_dbt_project.integration.+tables`: invalid type: sequence, expected struct ProjectModelConfig at line 33 column 7
+  --> dbt_project.yml:33:7
+01:57:19.824987 [error]: dbt1013: Invalid model definition `my_dbt_project.marts.+table`: invalid type: sequence, expected struct ProjectModelConfig at line 40 column 9
+  --> dbt_project.yml:40:9
+01:57:19.824956 [info ]: Finished loading project [  2.46s]
+01:57:19.825347 [error]: dbt1013: Invalid model definition `my_dbt_project.staging.+views`: invalid type: sequence, expected struct ProjectModelConfig at line 25 column 9
+  --> dbt_project.yml:25:9
+01:57:19.843674 [info ]: Finished parsing [  0.13s]
+01:57:19.843837 [info ]: Cached model count updated: 0 models (estimate)
+01:57:19.843857 [info ]: Cached model count updated: 0 models (accurate)
+01:57:19.844101 [info ]: Started scheduling
+01:57:19.845134 [info ]: Finished scheduling [  0.00s]
+01:57:20.654012 [info ]: Started building task graph
+01:57:20.654921 [info ]: Finished building task graph [  0.00s]
+01:57:20.665600 [info ]: Cached model count updated: 0 models (accurate)
+01:59:58.702022 [info ]: Started loading project
+01:59:58.702307 [info ]: Finished loading project [  0.00s]

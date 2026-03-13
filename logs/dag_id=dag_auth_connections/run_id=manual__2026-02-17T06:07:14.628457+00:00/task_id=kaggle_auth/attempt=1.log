@@ -1,0 +1,27 @@
+[2026-02-16T22:07:41.741-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-02-16T22:07:41.763-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_auth_connections.kaggle_auth manual__2026-02-17T06:07:14.628457+00:00 [queued]>
+[2026-02-16T22:07:41.781-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_auth_connections.kaggle_auth manual__2026-02-17T06:07:14.628457+00:00 [queued]>
+[2026-02-16T22:07:41.782-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 1
+[2026-02-16T22:07:41.807-0800] {taskinstance.py:2907} INFO - Executing <Task(PythonOperator): kaggle_auth> on 2026-02-17 06:07:14.628457+00:00
+[2026-02-16T22:07:41.811-0800] {standard_task_runner.py:72} INFO - Started process 74740 to run task
+[2026-02-16T22:07:41.825-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'dag_auth_connections', 'kaggle_auth', 'manual__2026-02-17T06:07:14.628457+00:00', '--job-id', '53', '--raw', '--subdir', 'DAGS_FOLDER/auth_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpa252p3co']
+[2026-02-16T22:07:41.829-0800] {standard_task_runner.py:105} INFO - Job 53: Subtask kaggle_auth
+[2026-02-16T22:07:42.042-0800] {task_command.py:467} INFO - Running <TaskInstance: dag_auth_connections.kaggle_auth manual__2026-02-17T06:07:14.628457+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-16T22:07:42.193-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='dag_auth_connections' AIRFLOW_CTX_TASK_ID='kaggle_auth' AIRFLOW_CTX_EXECUTION_DATE='2026-02-17T06:07:14.628457+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-17T06:07:14.628457+00:00'
+[2026-02-16T22:07:42.197-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-02-16T22:07:42.198-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-02-16T22:07:42.198-0800] {logging_mixin.py:190} INFO - Current task name:kaggle_auth state:running start_date:2026-02-17 06:07:41.765099+00:00
+[2026-02-16T22:07:42.199-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections and current dag run status:running
+[2026-02-16T22:07:42.200-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-02-16T22:07:42.224-0800] {base.py:84} INFO - Retrieving connection 'kaggle_conn'
+[2026-02-16T22:07:42.228-0800] {logging_mixin.py:190} INFO - Kaggle authenticated ✅
+[2026-02-16T22:07:42.229-0800] {python.py:240} INFO - Done. Returned value was: None
+[2026-02-16T22:07:42.239-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-02-16T22:07:42.244-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=dag_auth_connections, task_id=kaggle_auth, run_id=manual__2026-02-17T06:07:14.628457+00:00, execution_date=20260217T060714, start_date=20260217T060741, end_date=20260217T060742
+[2026-02-16T22:07:42.267-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-02-16T22:07:42.268-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-02-16T22:07:42.270-0800] {logging_mixin.py:190} INFO - Dag name:dag_auth_connections queued_at:2026-02-17 06:07:14.665252+00:00
+[2026-02-16T22:07:42.272-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:PythonOperator
+[2026-02-16T22:07:42.298-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-02-16T22:07:42.340-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-16T22:07:42.342-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,33 @@
+[2026-03-07T13:47:36.031-0800] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-03-07T13:47:36.063-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: end_to_end_ai_productivity_pipeline.download_dataset manual__2026-03-07T21:45:29.176667+00:00 [queued]>
+[2026-03-07T13:47:36.083-0800] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: end_to_end_ai_productivity_pipeline.download_dataset manual__2026-03-07T21:45:29.176667+00:00 [queued]>
+[2026-03-07T13:47:36.084-0800] {taskinstance.py:2884} INFO - Starting attempt 1 of 2
+[2026-03-07T13:47:36.126-0800] {taskinstance.py:2907} INFO - Executing <Task(BashOperator): download_dataset> on 2026-03-07 21:45:29.176667+00:00
+[2026-03-07T13:47:36.133-0800] {standard_task_runner.py:72} INFO - Started process 5123 to run task
+[2026-03-07T13:47:36.151-0800] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'end_to_end_ai_productivity_pipeline', 'download_dataset', 'manual__2026-03-07T21:45:29.176667+00:00', '--job-id', '263', '--raw', '--subdir', 'DAGS_FOLDER/de_dag.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmprw_qehra']
+[2026-03-07T13:47:36.159-0800] {standard_task_runner.py:105} INFO - Job 263: Subtask download_dataset
+[2026-03-07T13:47:36.246-0800] {task_command.py:467} INFO - Running <TaskInstance: end_to_end_ai_productivity_pipeline.download_dataset manual__2026-03-07T21:45:29.176667+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-03-07T13:47:36.355-0800] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='sameer' AIRFLOW_CTX_DAG_ID='end_to_end_ai_productivity_pipeline' AIRFLOW_CTX_TASK_ID='download_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-03-07T21:45:29.176667+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-07T21:45:29.176667+00:00'
+[2026-03-07T13:47:36.357-0800] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-03-07T13:47:36.358-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-03-07T13:47:36.359-0800] {logging_mixin.py:190} INFO - Current task name:download_dataset state:running start_date:2026-03-07 21:47:36.064356+00:00
+[2026-03-07T13:47:36.359-0800] {logging_mixin.py:190} INFO - Dag name:end_to_end_ai_productivity_pipeline and current dag run status:running
+[2026-03-07T13:47:36.360-0800] {taskinstance.py:740} INFO - ::endgroup::
+[2026-03-07T13:47:36.361-0800] {subprocess.py:78} INFO - Tmp dir root location: /var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T
+[2026-03-07T13:47:36.362-0800] {subprocess.py:88} INFO - Running command: ['/bin/bash', '-c', '\n        kaggle datasets download vishardmehta/ai-tool-usage-and-workplace-productivity-dataset         -p /Users/sameer/airflow/data         --unzip\n        ']
+[2026-03-07T13:47:36.376-0800] {subprocess.py:99} INFO - Output:
+[2026-03-07T13:47:38.101-0800] {subprocess.py:106} INFO - Dataset URL: https://www.kaggle.com/datasets/vishardmehta/ai-tool-usage-and-workplace-productivity-dataset
+[2026-03-07T13:47:38.103-0800] {subprocess.py:106} INFO - License(s): CC0-1.0
+[2026-03-07T13:47:38.108-0800] {subprocess.py:106} INFO - Downloading ai-tool-usage-and-workplace-productivity-dataset.zip to /Users/sameer/airflow/data
+[2026-03-07T13:47:38.169-0800] {subprocess.py:106} INFO -   0%|          | 0.00/305k [00:00<?, ?B/s]100%|██████████| 305k/305k [00:00<00:00, 4.60MB/s]
+[2026-03-07T13:47:38.205-0800] {subprocess.py:106} INFO - 
+[2026-03-07T13:47:38.334-0800] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-03-07T13:47:38.361-0800] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-03-07T13:47:38.362-0800] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=end_to_end_ai_productivity_pipeline, task_id=download_dataset, run_id=manual__2026-03-07T21:45:29.176667+00:00, execution_date=20260307T214529, start_date=20260307T214736, end_date=20260307T214738
+[2026-03-07T13:47:38.378-0800] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-03-07T13:47:38.379-0800] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-03-07T13:47:38.380-0800] {logging_mixin.py:190} INFO - Dag name:end_to_end_ai_productivity_pipeline queued_at:2026-03-07 21:45:29.216685+00:00
+[2026-03-07T13:47:38.380-0800] {logging_mixin.py:190} INFO - Task hostname:Sameers-MacBook-Pro.local operator:BashOperator
+[2026-03-07T13:47:38.428-0800] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-03-07T13:47:38.460-0800] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-07T13:47:38.465-0800] {local_task_job_runner.py:245} INFO - ::endgroup::

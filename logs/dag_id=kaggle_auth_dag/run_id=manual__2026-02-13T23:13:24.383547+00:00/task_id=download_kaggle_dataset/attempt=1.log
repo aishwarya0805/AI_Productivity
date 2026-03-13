@@ -1,0 +1,12 @@
+[2026-02-13T15:13:34.771-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.download_kaggle_dataset manual__2026-02-13T23:13:24.383547+00:00 [queued]>
+[2026-02-13T15:13:34.785-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.download_kaggle_dataset manual__2026-02-13T23:13:24.383547+00:00 [queued]>
+[2026-02-13T15:13:34.786-0800] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2026-02-13T15:13:34.804-0800] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): download_kaggle_dataset> on 2026-02-13 23:13:24.383547+00:00
+[2026-02-13T15:13:34.806-0800] {standard_task_runner.py:57} INFO - Started process 3344 to run task
+[2026-02-13T15:13:34.813-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'download_kaggle_dataset', 'manual__2026-02-13T23:13:24.383547+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmphhraz941']
+[2026-02-13T15:13:34.814-0800] {standard_task_runner.py:85} INFO - Job 7: Subtask download_kaggle_dataset
+[2026-02-13T15:13:34.860-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.download_kaggle_dataset manual__2026-02-13T23:13:24.383547+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-13T15:13:34.926-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='download_kaggle_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-02-13T23:13:24.383547+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-13T23:13:24.383547+00:00'
+[2026-02-13T15:13:34.929-0800] {logging_mixin.py:151} INFO - Starting Kaggle download...
+[2026-02-13T15:13:34.937-0800] {logging_mixin.py:151} INFO - Authenticated with Kaggle
+[2026-02-13T15:13:34.938-0800] {logging_mixin.py:151} INFO - Dataset URL: https://www.kaggle.com/datasets/vishardmehta/ai-tool-usage-and-workplace-productivity-dataset

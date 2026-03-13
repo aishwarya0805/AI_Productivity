@@ -1,0 +1,21 @@
+[2026-02-13T15:58:42.887-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: kaggle_auth_dag.download_dataset manual__2026-02-13T23:58:23.780871+00:00 [queued]>
+[2026-02-13T15:58:42.893-0800] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: kaggle_auth_dag.download_dataset manual__2026-02-13T23:58:23.780871+00:00 [queued]>
+[2026-02-13T15:58:42.894-0800] {taskinstance.py:1359} INFO - Starting attempt 1 of 1
+[2026-02-13T15:58:42.910-0800] {taskinstance.py:1380} INFO - Executing <Task(BashOperator): download_dataset> on 2026-02-13 23:58:23.780871+00:00
+[2026-02-13T15:58:42.912-0800] {standard_task_runner.py:57} INFO - Started process 1139 to run task
+[2026-02-13T15:58:42.920-0800] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'kaggle_auth_dag', 'download_dataset', 'manual__2026-02-13T23:58:23.780871+00:00', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/test_kaggle.py', '--cfg-path', '/var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T/tmpawkf1z99']
+[2026-02-13T15:58:42.922-0800] {standard_task_runner.py:85} INFO - Job 19: Subtask download_dataset
+[2026-02-13T15:58:42.999-0800] {task_command.py:415} INFO - Running <TaskInstance: kaggle_auth_dag.download_dataset manual__2026-02-13T23:58:23.780871+00:00 [running]> on host Sameers-MacBook-Pro.local
+[2026-02-13T15:58:43.071-0800] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='kaggle_auth_dag' AIRFLOW_CTX_TASK_ID='download_dataset' AIRFLOW_CTX_EXECUTION_DATE='2026-02-13T23:58:23.780871+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-13T23:58:23.780871+00:00'
+[2026-02-13T15:58:43.074-0800] {subprocess.py:63} INFO - Tmp dir root location: /var/folders/zg/6jqrnssn1dg02n2xp5w1slkr0000gn/T
+[2026-02-13T15:58:43.075-0800] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'mkdir -p /Users/sameer/airflow/data && kaggle datasets download vishardmehta/ai-tool-usage-and-workplace-productivity-dataset -p /Users/sameer/airflow/data --unzip']
+[2026-02-13T15:58:43.081-0800] {subprocess.py:86} INFO - Output:
+[2026-02-13T15:58:44.637-0800] {subprocess.py:93} INFO - Dataset URL: https://www.kaggle.com/datasets/vishardmehta/ai-tool-usage-and-workplace-productivity-dataset
+[2026-02-13T15:58:44.638-0800] {subprocess.py:93} INFO - License(s): CC0-1.0
+[2026-02-13T15:58:44.643-0800] {subprocess.py:93} INFO - Downloading ai-tool-usage-and-workplace-productivity-dataset.zip to /Users/sameer/airflow/data
+[2026-02-13T15:58:44.680-0800] {subprocess.py:93} INFO -   0%|          | 0.00/305k [00:00<?, ?B/s]100%|██████████| 305k/305k [00:00<00:00, 7.49MB/s]
+[2026-02-13T15:58:44.700-0800] {subprocess.py:93} INFO - 
+[2026-02-13T15:58:44.840-0800] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-13T15:58:44.874-0800] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=kaggle_auth_dag, task_id=download_dataset, execution_date=20260213T235823, start_date=20260213T235842, end_date=20260213T235844
+[2026-02-13T15:58:44.918-0800] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2026-02-13T15:58:44.935-0800] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check

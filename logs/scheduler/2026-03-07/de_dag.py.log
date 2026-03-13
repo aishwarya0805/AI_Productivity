@@ -1,0 +1,78 @@
+[2026-03-07T13:21:53.150-0800] {processor.py:186} INFO - Started process (PID=4372) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:21:53.152-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:21:53.153-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:53.152-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:21:54.501-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:21:54.759-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.758-0800] {override.py:1930} INFO - Created Permission View: can edit on DAG:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.768-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.768-0800] {override.py:1930} INFO - Created Permission View: can delete on DAG:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.775-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.775-0800] {override.py:1930} INFO - Created Permission View: can read on DAG:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.784-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.784-0800] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.790-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.790-0800] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.797-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.796-0800] {override.py:1930} INFO - Created Permission View: can create on DAG Run:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.802-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.802-0800] {override.py:1930} INFO - Created Permission View: can read on DAG Run:end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.803-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.803-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:21:54.816-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.815-0800] {dag.py:3262} INFO - Creating ORM DAG for end_to_end_ai_productivity_pipeline
+[2026-03-07T13:21:54.816-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:21:54.816-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:21:54.842-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.698 seconds
+[2026-03-07T13:37:13.387-0800] {processor.py:186} INFO - Started process (PID=4611) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:37:13.388-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:37:13.389-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:37:13.389-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:37:14.496-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:37:14.596-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:37:14.596-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:37:14.607-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:37:14.606-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:37:14.630-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.247 seconds
+[2026-03-07T13:40:55.798-0800] {processor.py:186} INFO - Started process (PID=4811) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:40:55.800-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:40:55.801-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:40:55.801-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:40:56.912-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:40:57.012-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:40:57.012-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:40:57.025-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:40:57.025-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:40:57.061-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.266 seconds
+[2026-03-07T13:43:50.661-0800] {processor.py:186} INFO - Started process (PID=4967) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:43:50.664-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:43:50.667-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:43:50.666-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:43:52.416-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:43:52.523-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:43:52.522-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:43:52.533-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:43:52.533-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:43:52.551-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.892 seconds
+[2026-03-07T13:44:00.250-0800] {processor.py:186} INFO - Started process (PID=4976) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:44:00.251-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:44:00.252-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:44:00.252-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:44:01.596-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:44:01.696-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:44:01.696-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:44:01.708-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:44:01.708-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:44:01.727-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.481 seconds
+[2026-03-07T13:45:05.343-0800] {processor.py:186} INFO - Started process (PID=5031) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:45:05.345-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:45:05.346-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:45:05.346-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:45:06.780-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:45:06.949-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:45:06.948-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:45:06.964-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:45:06.964-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:45:06.984-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.645 seconds
+[2026-03-07T13:50:05.076-0800] {processor.py:186} INFO - Started process (PID=5219) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:50:05.078-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:50:05.079-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:50:05.079-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:50:06.179-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:50:06.279-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:50:06.278-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:50:06.289-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:50:06.289-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:50:06.317-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.244 seconds
+[2026-03-07T13:52:57.473-0800] {processor.py:186} INFO - Started process (PID=5301) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:52:57.475-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:52:57.476-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:52:57.476-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:52:58.551-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:52:58.668-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:52:58.668-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:52:58.715-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:52:58.715-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:52:58.751-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.281 seconds
+[2026-03-07T13:58:56.616-0800] {processor.py:186} INFO - Started process (PID=5557) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:58:56.618-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T13:58:56.619-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:58:56.619-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:58:57.686-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T13:58:57.782-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:58:57.782-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T13:58:57.792-0800] {logging_mixin.py:190} INFO - [2026-03-07T13:58:57.792-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T13:58:57.810-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.198 seconds
+[2026-03-07T15:31:00.174-0800] {processor.py:186} INFO - Started process (PID=5726) to work on /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T15:31:00.176-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/de_dag.py for tasks to queue
+[2026-03-07T15:31:00.178-0800] {logging_mixin.py:190} INFO - [2026-03-07T15:31:00.178-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T15:31:01.224-0800] {processor.py:925} INFO - DAG(s) 'end_to_end_ai_productivity_pipeline' retrieved from /Users/sameer/airflow/dags/de_dag.py
+[2026-03-07T15:31:01.317-0800] {logging_mixin.py:190} INFO - [2026-03-07T15:31:01.317-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-07T15:31:01.327-0800] {logging_mixin.py:190} INFO - [2026-03-07T15:31:01.327-0800] {dag.py:4180} INFO - Setting next_dagrun for end_to_end_ai_productivity_pipeline to None, run_after=None
+[2026-03-07T15:31:01.345-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/de_dag.py took 1.174 seconds

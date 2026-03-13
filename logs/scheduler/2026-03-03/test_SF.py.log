@@ -1,0 +1,14 @@
+[2026-03-03T13:35:30.200-0800] {processor.py:186} INFO - Started process (PID=19829) to work on /Users/sameer/airflow/dags/test_SF.py
+[2026-03-03T13:35:30.201-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/test_SF.py for tasks to queue
+[2026-03-03T13:35:30.203-0800] {logging_mixin.py:190} INFO - [2026-03-03T13:35:30.202-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_SF.py
+[2026-03-03T13:35:30.353-0800] {processor.py:925} INFO - DAG(s) 'snowflake_test2' retrieved from /Users/sameer/airflow/dags/test_SF.py
+[2026-03-03T13:35:30.477-0800] {logging_mixin.py:190} INFO - [2026-03-03T13:35:30.477-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-03T13:35:30.492-0800] {logging_mixin.py:190} INFO - [2026-03-03T13:35:30.491-0800] {dag.py:4180} INFO - Setting next_dagrun for snowflake_test2 to None, run_after=None
+[2026-03-03T13:35:30.510-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/test_SF.py took 0.314 seconds
+[2026-03-03T14:30:35.231-0800] {processor.py:186} INFO - Started process (PID=20769) to work on /Users/sameer/airflow/dags/test_SF.py
+[2026-03-03T14:30:35.232-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow/dags/test_SF.py for tasks to queue
+[2026-03-03T14:30:35.234-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:30:35.233-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_SF.py
+[2026-03-03T14:30:35.355-0800] {processor.py:925} INFO - DAG(s) 'snowflake_test2' retrieved from /Users/sameer/airflow/dags/test_SF.py
+[2026-03-03T14:30:35.464-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:30:35.464-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-03-03T14:30:35.477-0800] {logging_mixin.py:190} INFO - [2026-03-03T14:30:35.477-0800] {dag.py:4180} INFO - Setting next_dagrun for snowflake_test2 to None, run_after=None
+[2026-03-03T14:30:35.499-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow/dags/test_SF.py took 0.272 seconds

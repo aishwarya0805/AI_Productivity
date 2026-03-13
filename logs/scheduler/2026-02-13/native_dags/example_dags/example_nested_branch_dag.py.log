@@ -1,0 +1,82 @@
+[2026-02-12T18:17:15.276-0800] {processor.py:157} INFO - Started process (PID=20694) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-12T18:17:15.279-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-12T18:17:15.279-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:15.279-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-12T18:17:15.341-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-12T18:17:16.327-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.327-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:16.342-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.341-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:16.352-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.352-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-12T18:17:16.353-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.352-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_nested_branch_dag' as access control is unset.
+[2026-02-12T18:17:16.353-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.353-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T18:17:16.374-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.374-0800] {dag.py:2937} INFO - Creating ORM DAG for example_nested_branch_dag
+[2026-02-12T18:17:16.389-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:17:16.389-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-12T18:17:16.423-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 1.148 seconds
+[2026-02-12T18:19:44.039-0800] {processor.py:157} INFO - Started process (PID=20779) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-12T18:19:44.043-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-12T18:19:44.044-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:19:44.044-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-12T18:19:44.111-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-12T18:19:44.297-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:19:44.297-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T18:19:44.315-0800] {logging_mixin.py:151} INFO - [2026-02-12T18:19:44.315-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-12T18:19:44.334-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.297 seconds
+[2026-02-13T14:53:22.603-0800] {processor.py:157} INFO - Started process (PID=2564) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:53:22.607-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T14:53:22.608-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:22.607-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:53:22.661-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:53:22.859-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:22.858-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T14:53:22.883-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:53:22.883-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T14:53:22.922-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.320 seconds
+[2026-02-13T14:55:35.492-0800] {processor.py:157} INFO - Started process (PID=2641) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:55:35.496-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T14:55:35.497-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:55:35.497-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:55:35.564-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:55:35.747-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:55:35.747-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T14:55:35.769-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:55:35.769-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T14:55:35.789-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.298 seconds
+[2026-02-13T14:59:14.280-0800] {processor.py:157} INFO - Started process (PID=2814) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:59:14.286-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T14:59:14.287-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:59:14.287-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:59:14.351-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T14:59:14.575-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:59:14.574-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T14:59:14.598-0800] {logging_mixin.py:151} INFO - [2026-02-13T14:59:14.598-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T14:59:14.621-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.341 seconds
+[2026-02-13T15:03:03.266-0800] {processor.py:157} INFO - Started process (PID=2931) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:03:03.277-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T15:03:03.278-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:03.278-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:03:03.433-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:03:03.652-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:03.652-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T15:03:03.673-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:03:03.673-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:03:03.704-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.440 seconds
+[2026-02-13T15:06:31.853-0800] {processor.py:157} INFO - Started process (PID=3070) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:06:31.857-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T15:06:31.858-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:31.857-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:06:31.911-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:06:32.253-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:32.252-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T15:06:32.295-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:06:32.295-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:06:32.331-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.480 seconds
+[2026-02-13T15:09:45.666-0800] {processor.py:157} INFO - Started process (PID=3217) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:09:45.670-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T15:09:45.670-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:09:45.670-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:09:45.724-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:09:45.886-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:09:45.886-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T15:09:45.904-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:09:45.904-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:09:45.924-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.259 seconds
+[2026-02-13T15:12:56.978-0800] {processor.py:157} INFO - Started process (PID=3325) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:12:56.984-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T15:12:56.984-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:12:56.984-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:12:57.070-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:12:57.317-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:12:57.316-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T15:12:57.337-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:12:57.337-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:12:57.357-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.380 seconds
+[2026-02-13T15:57:10.872-0800] {processor.py:157} INFO - Started process (PID=1002) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:57:10.883-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T15:57:10.883-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:10.883-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:57:11.034-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:57:11.522-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:11.522-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T15:57:11.558-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:57:11.558-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:57:11.609-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.740 seconds
+[2026-02-13T15:59:56.502-0800] {processor.py:157} INFO - Started process (PID=1181) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:59:56.511-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py for tasks to queue
+[2026-02-13T15:59:56.512-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:59:56.512-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:59:56.590-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_nested_branch_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py
+[2026-02-13T15:59:56.822-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:59:56.822-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T15:59:56.843-0800] {logging_mixin.py:151} INFO - [2026-02-13T15:59:56.843-0800] {dag.py:3696} INFO - Setting next_dagrun for example_nested_branch_dag to 2026-02-12T00:00:00+00:00, run_after=2026-02-13T00:00:00+00:00
+[2026-02-13T15:59:56.870-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_nested_branch_dag.py took 0.369 seconds

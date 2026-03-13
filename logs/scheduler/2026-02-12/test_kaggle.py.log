@@ -1,0 +1,462 @@
+[2026-02-11T17:40:28.236-0800] {processor.py:157} INFO - Started process (PID=7081) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:40:28.240-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:40:28.241-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:40:28.241-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:40:28.281-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:40:28.279-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 5, in <module>
+    from kaggle.api.kaggle_api_extended import KaggleApi
+ModuleNotFoundError: No module named 'kaggle'
+[2026-02-11T17:40:28.281-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:40:28.477-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.241 seconds
+[2026-02-11T17:43:14.168-0800] {processor.py:157} INFO - Started process (PID=7259) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:43:14.172-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:43:14.172-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:43:14.172-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:43:15.406-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:43:15.404-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 25, in <module>
+    python_callable=test_kaggle
+                    ^^^^^^^^^^^
+NameError: name 'test_kaggle' is not defined
+[2026-02-11T17:43:15.408-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:43:15.589-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.423 seconds
+[2026-02-11T17:44:58.574-0800] {processor.py:157} INFO - Started process (PID=7314) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:44:58.580-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:44:58.581-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:44:58.580-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:44:59.316-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:44:59.314-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 25, in <module>
+    python_callable=test_kaggle
+                    ^^^^^^^^^^^
+NameError: name 'test_kaggle' is not defined
+[2026-02-11T17:44:59.317-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:44:59.447-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.875 seconds
+[2026-02-11T17:46:34.426-0800] {processor.py:157} INFO - Started process (PID=7382) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:46:34.432-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:46:34.433-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:46:34.433-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:46:34.696-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:46:34.694-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 25, in <module>
+    python_callable=kaggle_auth_dag
+                    ^^^^^^^^^^^^^^^
+NameError: name 'kaggle_auth_dag' is not defined
+[2026-02-11T17:46:34.697-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:46:34.824-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.400 seconds
+[2026-02-11T17:48:09.353-0800] {processor.py:157} INFO - Started process (PID=7475) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:48:09.359-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:48:09.359-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:09.359-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:48:09.594-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:48:10.661-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.661-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-11T17:48:10.676-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.675-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-11T17:48:10.682-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.682-0800] {manager.py:499} INFO - Created Permission View: %s
+[2026-02-11T17:48:10.683-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.682-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:kaggle_auth_dag' as access control is unset.
+[2026-02-11T17:48:10.683-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.683-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:48:10.693-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.693-0800] {dag.py:2937} INFO - Creating ORM DAG for kaggle_auth_dag
+[2026-02-11T17:48:10.694-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:48:10.693-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T17:48:10.715-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.363 seconds
+[2026-02-11T17:49:43.250-0800] {processor.py:157} INFO - Started process (PID=7581) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:49:43.255-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:49:43.255-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:49:43.255-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:49:43.319-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:49:43.317-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 3, in <module>
+    from airflow.utils.dates import pendulum
+ImportError: cannot import name 'pendulum' from 'airflow.utils.dates' (/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/utils/dates.py)
+[2026-02-11T17:49:43.319-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:49:43.472-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.223 seconds
+[2026-02-11T17:51:18.785-0800] {processor.py:157} INFO - Started process (PID=7679) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:51:18.789-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:51:18.790-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:51:18.789-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:51:19.019-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:51:19.017-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 19, in <module>
+    start_date=pendulum.today('UTC').add(days=-N-1),
+                                               ^
+NameError: name 'N' is not defined
+[2026-02-11T17:51:19.019-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:51:19.137-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.353 seconds
+[2026-02-11T17:52:54.389-0800] {processor.py:157} INFO - Started process (PID=7761) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:52:54.395-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:52:54.396-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:54.395-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:52:54.767-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:52:56.355-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:56.355-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:kaggle_auth_dag' as access control is unset.
+[2026-02-11T17:52:56.356-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:56.356-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:52:56.372-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:52:56.372-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T17:52:56.408-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 2.020 seconds
+[2026-02-11T17:54:39.562-0800] {processor.py:157} INFO - Started process (PID=7846) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:54:39.567-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:54:39.567-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:54:39.567-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:54:39.572-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:54:39.570-0800] {dagbag.py:347} ERROR - Failed to import: /Users/sameer/airflow/dags/test_kaggle.py
+Traceback (most recent call last):
+  File "/Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 936, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1074, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1004, in source_to_code
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/sameer/airflow/dags/test_kaggle.py", line 18
+    N=1
+      ^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-02-11T17:54:39.573-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:54:39.702-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.141 seconds
+[2026-02-11T17:56:23.062-0800] {processor.py:157} INFO - Started process (PID=7927) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:56:23.067-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:56:23.068-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:23.067-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:56:23.244-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:56:24.381-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:24.380-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:kaggle_auth_dag' as access control is unset.
+[2026-02-11T17:56:24.381-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:24.381-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:56:24.391-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:56:24.391-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T17:56:24.418-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.356 seconds
+[2026-02-11T17:58:08.409-0800] {processor.py:157} INFO - Started process (PID=7979) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:58:08.414-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T17:58:08.414-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:58:08.414-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:58:08.644-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T17:58:08.808-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:58:08.808-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T17:58:08.816-0800] {logging_mixin.py:151} INFO - [2026-02-11T17:58:08.816-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T17:58:08.838-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.429 seconds
+[2026-02-11T18:00:04.534-0800] {processor.py:157} INFO - Started process (PID=8043) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T18:00:04.538-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T18:00:04.539-0800] {logging_mixin.py:151} INFO - [2026-02-11T18:00:04.539-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T18:00:04.773-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T18:00:04.942-0800] {logging_mixin.py:151} INFO - [2026-02-11T18:00:04.941-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T18:00:04.952-0800] {logging_mixin.py:151} INFO - [2026-02-11T18:00:04.951-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T18:00:04.977-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.444 seconds
+[2026-02-11T18:21:26.924-0800] {processor.py:157} INFO - Started process (PID=8097) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T18:21:26.928-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T18:21:26.929-0800] {logging_mixin.py:151} INFO - [2026-02-11T18:21:26.929-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T18:21:27.175-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T18:21:27.333-0800] {logging_mixin.py:151} INFO - [2026-02-11T18:21:27.333-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T18:21:27.341-0800] {logging_mixin.py:151} INFO - [2026-02-11T18:21:27.341-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T18:21:27.361-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.438 seconds
+[2026-02-11T19:02:33.807-0800] {processor.py:157} INFO - Started process (PID=8153) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T19:02:33.811-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T19:02:33.812-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:02:33.812-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T19:02:34.043-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T19:02:34.198-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:02:34.198-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T19:02:34.206-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:02:34.206-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T19:02:34.226-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.421 seconds
+[2026-02-11T19:43:53.719-0800] {processor.py:157} INFO - Started process (PID=8233) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T19:43:53.724-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T19:43:53.724-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:43:53.724-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T19:43:53.954-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T19:43:54.113-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:43:54.112-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T19:43:54.122-0800] {logging_mixin.py:151} INFO - [2026-02-11T19:43:54.122-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T19:43:54.142-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.424 seconds
+[2026-02-11T22:22:40.632-0800] {processor.py:157} INFO - Started process (PID=8354) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:22:40.636-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T22:22:40.637-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:22:40.637-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:22:40.882-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:22:41.061-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:22:41.060-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:22:41.075-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:22:41.075-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T22:22:41.117-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.486 seconds
+[2026-02-11T22:24:55.730-0800] {processor.py:157} INFO - Started process (PID=8429) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:24:55.734-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T22:24:55.735-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:24:55.735-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:24:56.053-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:24:56.259-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:24:56.259-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:24:56.269-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:24:56.268-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T22:24:56.289-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.560 seconds
+[2026-02-11T22:26:35.390-0800] {processor.py:157} INFO - Started process (PID=8496) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:26:35.394-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T22:26:35.394-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:26:35.394-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:26:35.628-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:26:35.803-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:26:35.802-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:26:35.812-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:26:35.812-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T22:26:35.833-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.445 seconds
+[2026-02-11T22:28:08.221-0800] {processor.py:157} INFO - Started process (PID=8552) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:28:08.225-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T22:28:08.225-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:28:08.225-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:28:08.472-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:28:08.631-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:28:08.631-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:28:08.640-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:28:08.639-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T22:28:08.660-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.440 seconds
+[2026-02-11T22:29:38.707-0800] {processor.py:157} INFO - Started process (PID=8620) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:29:38.713-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-11T22:29:38.714-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:29:38.714-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:29:39.001-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-11T22:29:39.223-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:29:39.223-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-11T22:29:39.236-0800] {logging_mixin.py:151} INFO - [2026-02-11T22:29:39.236-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-11T22:29:39.263-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.558 seconds
+[2026-02-12T10:30:53.536-0800] {processor.py:157} INFO - Started process (PID=8735) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T10:30:53.540-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T10:30:53.541-0800] {logging_mixin.py:151} INFO - [2026-02-12T10:30:53.541-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T10:30:53.836-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T10:30:54.050-0800] {logging_mixin.py:151} INFO - [2026-02-12T10:30:54.050-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T10:30:54.061-0800] {logging_mixin.py:151} INFO - [2026-02-12T10:30:54.061-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T10:30:54.124-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.589 seconds
+[2026-02-12T12:03:18.104-0800] {processor.py:157} INFO - Started process (PID=8978) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:03:18.112-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:03:18.115-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:03:18.115-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:03:18.354-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:03:18.526-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:03:18.525-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:03:18.535-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:03:18.535-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:03:18.559-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.456 seconds
+[2026-02-12T12:05:04.509-0800] {processor.py:157} INFO - Started process (PID=9120) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:05:04.512-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:05:04.513-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:05:04.513-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:05:04.750-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:05:04.951-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:05:04.951-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:05:04.968-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:05:04.968-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:05:04.998-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.490 seconds
+[2026-02-12T12:06:35.232-0800] {processor.py:157} INFO - Started process (PID=9171) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:06:35.237-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:06:35.237-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:06:35.237-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:06:35.468-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:06:35.629-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:06:35.628-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:06:35.637-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:06:35.636-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:06:35.657-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.425 seconds
+[2026-02-12T12:07:52.669-0800] {processor.py:157} INFO - Started process (PID=9235) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:07:52.674-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:07:52.674-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:07:52.674-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:07:52.898-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:07:53.059-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:07:53.059-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:07:53.068-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:07:53.068-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:07:53.088-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.420 seconds
+[2026-02-12T12:09:15.017-0800] {processor.py:157} INFO - Started process (PID=9289) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:09:15.022-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:09:15.022-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:09:15.022-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:09:15.258-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:09:15.423-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:09:15.423-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:09:15.432-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:09:15.432-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:09:15.455-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.439 seconds
+[2026-02-12T12:10:38.336-0800] {processor.py:157} INFO - Started process (PID=9337) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:10:38.340-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:10:38.340-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:10:38.340-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:10:38.581-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:10:38.756-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:10:38.755-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:10:38.766-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:10:38.766-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:10:38.786-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.451 seconds
+[2026-02-12T12:12:19.791-0800] {processor.py:157} INFO - Started process (PID=9410) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:12:19.798-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:12:19.799-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:12:19.798-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:12:20.143-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:12:20.351-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:12:20.351-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:12:20.360-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:12:20.359-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:12:20.381-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.590 seconds
+[2026-02-12T12:14:16.442-0800] {processor.py:157} INFO - Started process (PID=9498) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:14:16.446-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:14:16.448-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:14:16.448-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:14:16.779-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:14:17.038-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:14:17.038-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:14:17.056-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:14:17.055-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:14:17.085-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.643 seconds
+[2026-02-12T12:52:06.136-0800] {processor.py:157} INFO - Started process (PID=9584) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:52:06.145-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:52:06.146-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:52:06.146-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:52:06.559-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:52:06.860-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:52:06.860-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:52:06.880-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:52:06.879-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:52:06.921-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.787 seconds
+[2026-02-12T12:54:34.765-0800] {processor.py:157} INFO - Started process (PID=9678) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:54:34.769-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:54:34.770-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:54:34.770-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:54:35.058-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:54:35.234-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:54:35.234-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:54:35.246-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:54:35.245-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:54:35.270-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.506 seconds
+[2026-02-12T12:56:09.889-0800] {processor.py:157} INFO - Started process (PID=9726) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:56:09.896-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T12:56:09.897-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:56:09.896-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:56:10.188-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T12:56:10.368-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:56:10.368-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T12:56:10.379-0800] {logging_mixin.py:151} INFO - [2026-02-12T12:56:10.379-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T12:56:10.403-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.515 seconds
+[2026-02-12T13:14:16.192-0800] {processor.py:157} INFO - Started process (PID=9854) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:14:16.196-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:14:16.197-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:14:16.197-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:14:16.427-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:14:16.591-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:14:16.591-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:14:16.601-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:14:16.600-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:14:16.622-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.431 seconds
+[2026-02-12T13:15:34.371-0800] {processor.py:157} INFO - Started process (PID=9897) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:15:34.375-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:15:34.375-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:15:34.375-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:15:34.608-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:15:34.772-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:15:34.772-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:15:34.780-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:15:34.780-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:15:34.799-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.430 seconds
+[2026-02-12T13:16:51.917-0800] {processor.py:157} INFO - Started process (PID=9939) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:16:51.921-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:16:51.922-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:16:51.922-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:16:52.151-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:16:52.315-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:16:52.314-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:16:52.323-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:16:52.323-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:16:52.344-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.428 seconds
+[2026-02-12T13:18:04.421-0800] {processor.py:157} INFO - Started process (PID=9981) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:18:04.424-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:18:04.425-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:18:04.425-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:18:04.585-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:18:04.746-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:18:04.746-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:18:04.754-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:18:04.754-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:18:04.775-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.355 seconds
+[2026-02-12T13:19:23.977-0800] {processor.py:157} INFO - Started process (PID=10038) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:19:23.981-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:19:23.982-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:19:23.982-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:19:24.210-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:19:24.368-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:19:24.368-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:19:24.376-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:19:24.376-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:19:24.396-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.420 seconds
+[2026-02-12T13:20:44.785-0800] {processor.py:157} INFO - Started process (PID=10086) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:20:44.788-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:20:44.789-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:20:44.789-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:20:44.955-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:20:45.120-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:20:45.119-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:20:45.128-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:20:45.128-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:20:45.149-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.365 seconds
+[2026-02-12T13:22:26.719-0800] {processor.py:157} INFO - Started process (PID=10151) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:22:26.725-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:22:26.727-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:22:26.726-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:22:26.728-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:22:26.728-0800] {dagbag.py:324} INFO - File /Users/sameer/airflow/dags/test_kaggle.py assumed to contain no DAGs. Skipping.
+[2026-02-12T13:22:26.729-0800] {processor.py:841} WARNING - No viable dags retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:22:26.879-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.161 seconds
+[2026-02-12T13:33:10.573-0800] {processor.py:157} INFO - Started process (PID=10620) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:33:10.577-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:33:10.577-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:10.577-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:33:10.737-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:33:11.548-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:11.548-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:kaggle_auth_dag' as access control is unset.
+[2026-02-12T13:33:11.549-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:11.548-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:33:11.556-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:33:11.556-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:33:11.577-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.005 seconds
+[2026-02-12T13:34:00.331-0800] {processor.py:157} INFO - Started process (PID=10665) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:34:00.336-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:34:00.337-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:34:00.337-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:34:00.568-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:34:00.727-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:34:00.727-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:34:00.736-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:34:00.736-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:34:00.756-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.426 seconds
+[2026-02-12T13:35:15.123-0800] {processor.py:157} INFO - Started process (PID=10709) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:35:15.127-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:35:15.128-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:35:15.128-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:35:15.357-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:35:15.518-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:35:15.518-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:35:15.526-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:35:15.526-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:35:15.547-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.424 seconds
+[2026-02-12T13:36:47.933-0800] {processor.py:157} INFO - Started process (PID=10780) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:36:47.937-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:36:47.938-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:36:47.938-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:36:48.142-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:36:48.351-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:36:48.350-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:36:48.361-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:36:48.361-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:36:48.385-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.453 seconds
+[2026-02-12T13:38:38.806-0800] {processor.py:157} INFO - Started process (PID=10859) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:38:38.812-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:38:38.812-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:38:38.812-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:38:39.109-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:38:39.305-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:38:39.305-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:38:39.316-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:38:39.316-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:38:39.346-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.542 seconds
+[2026-02-12T13:40:20.123-0800] {processor.py:157} INFO - Started process (PID=10926) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:40:20.128-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:40:20.128-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:40:20.128-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:40:20.434-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:40:20.626-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:40:20.626-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:40:20.636-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:40:20.636-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:40:20.660-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.538 seconds
+[2026-02-12T13:42:08.618-0800] {processor.py:157} INFO - Started process (PID=10977) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:42:08.622-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:42:08.623-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:42:08.622-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:42:08.912-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:42:09.201-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:42:09.200-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:42:09.234-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:42:09.234-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:42:09.300-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.683 seconds
+[2026-02-12T13:43:56.627-0800] {processor.py:157} INFO - Started process (PID=11055) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:43:56.631-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:43:56.632-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:43:56.632-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:43:57.001-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:43:57.229-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:43:57.228-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:43:57.238-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:43:57.238-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:43:57.279-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.653 seconds
+[2026-02-12T13:45:46.590-0800] {processor.py:157} INFO - Started process (PID=11134) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:45:46.595-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:45:46.595-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:45:46.595-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:45:47.012-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:45:47.242-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:45:47.241-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:45:47.257-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:45:47.257-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:45:47.297-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.707 seconds
+[2026-02-12T13:47:12.906-0800] {processor.py:157} INFO - Started process (PID=11180) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:47:12.913-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:47:12.914-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:47:12.914-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:47:13.236-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:47:13.448-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:47:13.448-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:47:13.460-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:47:13.460-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:47:13.493-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.593 seconds
+[2026-02-12T13:48:54.445-0800] {processor.py:157} INFO - Started process (PID=11251) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:48:54.450-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:48:54.450-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:48:54.450-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:48:54.699-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:48:54.857-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:48:54.857-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:48:54.865-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:48:54.865-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:48:54.886-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.442 seconds
+[2026-02-12T13:50:31.340-0800] {processor.py:157} INFO - Started process (PID=11299) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:50:31.345-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:50:31.345-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:50:31.345-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:50:31.594-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:50:31.793-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:50:31.792-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:50:31.804-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:50:31.804-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:50:31.830-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.490 seconds
+[2026-02-12T13:54:35.063-0800] {processor.py:157} INFO - Started process (PID=11545) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:54:35.068-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:54:35.069-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:54:35.069-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:54:35.347-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:54:35.610-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:54:35.610-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:54:35.623-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:54:35.623-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:54:35.652-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.590 seconds
+[2026-02-12T13:58:23.797-0800] {processor.py:157} INFO - Started process (PID=11661) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:58:23.804-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T13:58:23.805-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:58:23.805-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:58:24.573-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T13:58:25.218-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:58:25.218-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T13:58:25.244-0800] {logging_mixin.py:151} INFO - [2026-02-12T13:58:25.243-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T13:58:25.292-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.496 seconds
+[2026-02-12T14:48:40.155-0800] {processor.py:157} INFO - Started process (PID=12783) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:48:40.162-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T14:48:40.162-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:48:40.162-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:48:40.432-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:48:40.650-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:48:40.650-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T14:48:40.660-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:48:40.660-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T14:48:40.687-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.534 seconds
+[2026-02-12T14:53:39.186-0800] {processor.py:157} INFO - Started process (PID=12937) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:53:39.192-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T14:53:39.193-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:53:39.192-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:53:39.588-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:53:39.909-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:53:39.909-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T14:53:39.923-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:53:39.923-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T14:53:39.953-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 0.768 seconds
+[2026-02-12T14:54:49.909-0800] {processor.py:157} INFO - Started process (PID=12961) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:54:49.920-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T14:54:49.928-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:54:49.922-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:54:50.449-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T14:54:50.852-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:54:50.851-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T14:54:50.876-0800] {logging_mixin.py:151} INFO - [2026-02-12T14:54:50.876-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T14:54:50.927-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.019 seconds
+[2026-02-12T15:45:15.502-0800] {processor.py:157} INFO - Started process (PID=17619) to work on /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T15:45:15.510-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow/dags/test_kaggle.py for tasks to queue
+[2026-02-12T15:45:15.515-0800] {logging_mixin.py:151} INFO - [2026-02-12T15:45:15.515-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T15:45:16.073-0800] {processor.py:839} INFO - DAG(s) dict_keys(['kaggle_auth_dag']) retrieved from /Users/sameer/airflow/dags/test_kaggle.py
+[2026-02-12T15:45:16.670-0800] {logging_mixin.py:151} INFO - [2026-02-12T15:45:16.670-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-12T15:45:16.707-0800] {logging_mixin.py:151} INFO - [2026-02-12T15:45:16.707-0800] {dag.py:3696} INFO - Setting next_dagrun for kaggle_auth_dag to None, run_after=None
+[2026-02-12T15:45:16.769-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow/dags/test_kaggle.py took 1.270 seconds

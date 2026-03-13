@@ -1,0 +1,420 @@
+[2026-02-13T16:01:10.193-0800] {processor.py:157} INFO - Started process (PID=1217) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:01:10.199-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:01:10.200-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:01:10.200-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:01:10.276-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:01:10.435-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:01:10.435-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:01:10.455-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:01:10.454-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-13T23:58:00+00:00, run_after=2026-02-14T00:00:00+00:00
+[2026-02-13T16:01:10.471-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.279 seconds
+[2026-02-13T16:02:55.489-0800] {processor.py:157} INFO - Started process (PID=1267) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:02:55.493-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:02:55.494-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:02:55.494-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:02:55.548-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:02:55.713-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:02:55.713-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:02:55.732-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:02:55.732-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:00:00+00:00, run_after=2026-02-14T00:02:00+00:00
+[2026-02-13T16:02:55.751-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.263 seconds
+[2026-02-13T16:04:27.029-0800] {processor.py:157} INFO - Started process (PID=1337) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:04:27.034-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:04:27.034-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:04:27.034-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:04:27.088-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:04:27.243-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:04:27.243-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:04:27.261-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:04:27.261-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:02:00+00:00, run_after=2026-02-14T00:04:00+00:00
+[2026-02-13T16:04:27.282-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.254 seconds
+[2026-02-13T16:05:52.219-0800] {processor.py:157} INFO - Started process (PID=1379) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:05:52.223-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:05:52.223-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:05:52.223-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:05:52.275-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:05:52.432-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:05:52.432-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:05:52.451-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:05:52.451-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:02:00+00:00, run_after=2026-02-14T00:04:00+00:00
+[2026-02-13T16:05:52.469-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.251 seconds
+[2026-02-13T16:07:19.502-0800] {processor.py:157} INFO - Started process (PID=1424) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:07:19.507-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:07:19.507-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:07:19.507-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:07:19.560-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:07:19.717-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:07:19.717-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:07:19.736-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:07:19.736-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:04:00+00:00, run_after=2026-02-14T00:06:00+00:00
+[2026-02-13T16:07:19.755-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.253 seconds
+[2026-02-13T16:09:15.284-0800] {processor.py:157} INFO - Started process (PID=1509) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:09:15.288-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:09:15.289-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:09:15.289-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:09:15.365-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:09:15.667-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:09:15.666-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:09:15.766-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:09:15.765-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:06:00+00:00, run_after=2026-02-14T00:08:00+00:00
+[2026-02-13T16:09:15.838-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.556 seconds
+[2026-02-13T16:11:24.227-0800] {processor.py:157} INFO - Started process (PID=1560) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:11:24.233-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:11:24.234-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:11:24.233-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:11:24.310-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:11:24.552-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:11:24.551-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:11:24.577-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:11:24.577-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:08:00+00:00, run_after=2026-02-14T00:10:00+00:00
+[2026-02-13T16:11:24.605-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.381 seconds
+[2026-02-13T16:13:39.533-0800] {processor.py:157} INFO - Started process (PID=1618) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:13:39.540-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:13:39.541-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:13:39.541-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:13:39.685-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:13:40.136-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:13:40.136-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:13:40.172-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:13:40.172-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:10:00+00:00, run_after=2026-02-14T00:12:00+00:00
+[2026-02-13T16:13:40.205-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.673 seconds
+[2026-02-13T16:15:25.902-0800] {processor.py:157} INFO - Started process (PID=1683) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:15:25.906-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:15:25.906-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:15:25.906-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:15:25.960-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:15:26.118-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:15:26.117-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:15:26.136-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:15:26.136-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:12:00+00:00, run_after=2026-02-14T00:14:00+00:00
+[2026-02-13T16:15:26.155-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.254 seconds
+[2026-02-13T16:17:22.507-0800] {processor.py:157} INFO - Started process (PID=1732) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:17:22.512-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:17:22.512-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:17:22.512-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:17:22.611-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:17:22.853-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:17:22.852-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:17:22.879-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:17:22.879-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:14:00+00:00, run_after=2026-02-14T00:16:00+00:00
+[2026-02-13T16:17:22.920-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.415 seconds
+[2026-02-13T16:19:41.296-0800] {processor.py:157} INFO - Started process (PID=1797) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:19:41.307-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:19:41.308-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:19:41.307-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:19:41.535-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:19:42.090-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:19:42.089-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:19:42.150-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:19:42.150-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:16:00+00:00, run_after=2026-02-14T00:18:00+00:00
+[2026-02-13T16:19:42.191-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.897 seconds
+[2026-02-13T16:21:54.172-0800] {processor.py:157} INFO - Started process (PID=1849) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:21:54.177-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:21:54.180-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:21:54.179-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:21:54.271-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:21:54.528-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:21:54.525-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:21:54.550-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:21:54.550-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:18:00+00:00, run_after=2026-02-14T00:20:00+00:00
+[2026-02-13T16:21:54.582-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.411 seconds
+[2026-02-13T16:24:09.606-0800] {processor.py:157} INFO - Started process (PID=1913) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:24:09.611-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:24:09.617-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:24:09.613-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:24:09.813-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:24:10.764-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:24:10.763-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:24:10.865-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:24:10.863-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:22:00+00:00, run_after=2026-02-14T00:24:00+00:00
+[2026-02-13T16:24:10.892-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 1.288 seconds
+[2026-02-13T16:25:51.876-0800] {processor.py:157} INFO - Started process (PID=1961) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:25:51.879-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:25:51.880-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:25:51.880-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:25:51.936-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:25:52.093-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:25:52.093-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:25:52.112-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:25:52.112-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:22:00+00:00, run_after=2026-02-14T00:24:00+00:00
+[2026-02-13T16:25:52.129-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.254 seconds
+[2026-02-13T16:27:21.902-0800] {processor.py:157} INFO - Started process (PID=2015) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:27:21.905-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:27:21.906-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:27:21.906-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:27:21.958-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:27:22.112-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:27:22.112-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:27:22.130-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:27:22.130-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:24:00+00:00, run_after=2026-02-14T00:26:00+00:00
+[2026-02-13T16:27:22.148-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.247 seconds
+[2026-02-13T16:28:41.003-0800] {processor.py:157} INFO - Started process (PID=2063) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:28:41.007-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:28:41.007-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:28:41.007-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:28:41.059-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:28:41.216-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:28:41.216-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:28:41.235-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:28:41.235-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:26:00+00:00, run_after=2026-02-14T00:28:00+00:00
+[2026-02-13T16:28:41.253-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.251 seconds
+[2026-02-13T16:31:08.677-0800] {processor.py:157} INFO - Started process (PID=2126) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:31:08.681-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:31:08.682-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:31:08.682-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:31:08.733-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:31:08.888-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:31:08.888-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:31:08.907-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:31:08.906-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:28:00+00:00, run_after=2026-02-14T00:30:00+00:00
+[2026-02-13T16:31:08.924-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.248 seconds
+[2026-02-13T16:33:18.551-0800] {processor.py:157} INFO - Started process (PID=2193) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:33:18.555-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:33:18.556-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:33:18.555-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:33:18.620-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:33:18.811-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:33:18.810-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:33:18.837-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:33:18.836-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:30:00+00:00, run_after=2026-02-14T00:32:00+00:00
+[2026-02-13T16:33:18.860-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.311 seconds
+[2026-02-13T16:35:41.297-0800] {processor.py:157} INFO - Started process (PID=2251) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:35:41.304-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:35:41.307-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:35:41.306-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:35:41.398-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:35:41.666-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:35:41.665-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:35:41.696-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:35:41.696-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:32:00+00:00, run_after=2026-02-14T00:34:00+00:00
+[2026-02-13T16:35:41.728-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.432 seconds
+[2026-02-13T16:38:08.037-0800] {processor.py:157} INFO - Started process (PID=2311) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:38:08.042-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:38:08.042-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:38:08.042-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:38:08.094-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:38:08.247-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:38:08.247-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:38:08.266-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:38:08.266-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:36:00+00:00, run_after=2026-02-14T00:38:00+00:00
+[2026-02-13T16:38:08.284-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.247 seconds
+[2026-02-13T16:39:53.701-0800] {processor.py:157} INFO - Started process (PID=2377) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:39:53.707-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:39:53.707-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:39:53.707-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:39:53.765-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:39:53.967-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:39:53.967-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:39:53.996-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:39:53.995-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:36:00+00:00, run_after=2026-02-14T00:38:00+00:00
+[2026-02-13T16:39:54.026-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.326 seconds
+[2026-02-13T16:41:51.711-0800] {processor.py:157} INFO - Started process (PID=2438) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:41:51.714-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:41:51.715-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:41:51.715-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:41:51.779-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:41:51.979-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:41:51.979-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:41:52.011-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:41:52.011-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:38:00+00:00, run_after=2026-02-14T00:40:00+00:00
+[2026-02-13T16:41:52.037-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.329 seconds
+[2026-02-13T16:43:56.294-0800] {processor.py:157} INFO - Started process (PID=2490) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:43:56.299-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:43:56.299-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:43:56.299-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:43:56.354-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:43:56.535-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:43:56.535-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:43:56.554-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:43:56.554-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:40:00+00:00, run_after=2026-02-14T00:42:00+00:00
+[2026-02-13T16:43:56.572-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.278 seconds
+[2026-02-13T16:45:59.547-0800] {processor.py:157} INFO - Started process (PID=2543) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:45:59.551-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:45:59.551-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:45:59.551-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:45:59.617-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:45:59.824-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:45:59.824-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:45:59.848-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:45:59.848-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:42:00+00:00, run_after=2026-02-14T00:44:00+00:00
+[2026-02-13T16:45:59.871-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.325 seconds
+[2026-02-13T16:48:38.600-0800] {processor.py:157} INFO - Started process (PID=2601) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:48:38.611-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:48:38.612-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:48:38.612-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:48:38.882-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:48:39.534-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:48:39.534-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:48:39.598-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:48:39.598-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:46:00+00:00, run_after=2026-02-14T00:48:00+00:00
+[2026-02-13T16:48:39.658-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 1.060 seconds
+[2026-02-13T16:51:03.510-0800] {processor.py:157} INFO - Started process (PID=2701) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:51:03.515-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:51:03.515-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:51:03.515-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:51:03.600-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:51:03.904-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:51:03.904-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:51:03.931-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:51:03.931-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:48:00+00:00, run_after=2026-02-14T00:50:00+00:00
+[2026-02-13T16:51:03.956-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.448 seconds
+[2026-02-13T16:53:22.357-0800] {processor.py:157} INFO - Started process (PID=2766) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:53:22.361-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:53:22.362-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:53:22.361-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:53:22.415-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:53:22.575-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:53:22.574-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:53:22.593-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:53:22.593-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:50:00+00:00, run_after=2026-02-14T00:52:00+00:00
+[2026-02-13T16:53:22.611-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.255 seconds
+[2026-02-13T16:55:28.043-0800] {processor.py:157} INFO - Started process (PID=2849) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:55:28.054-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:55:28.054-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:55:28.054-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:55:28.228-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:55:28.527-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:55:28.527-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:55:28.557-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:55:28.557-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:52:00+00:00, run_after=2026-02-14T00:54:00+00:00
+[2026-02-13T16:55:28.594-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.553 seconds
+[2026-02-13T16:57:48.678-0800] {processor.py:157} INFO - Started process (PID=2899) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:57:48.685-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:57:48.686-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:57:48.686-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:57:48.769-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:57:49.507-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:57:49.506-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:57:49.561-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:57:49.560-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:54:00+00:00, run_after=2026-02-14T00:56:00+00:00
+[2026-02-13T16:57:49.611-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.934 seconds
+[2026-02-13T16:59:47.764-0800] {processor.py:157} INFO - Started process (PID=2956) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:59:47.770-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T16:59:47.770-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:59:47.770-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:59:47.829-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T16:59:47.992-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:59:47.991-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T16:59:48.014-0800] {logging_mixin.py:151} INFO - [2026-02-13T16:59:48.014-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T00:56:00+00:00, run_after=2026-02-14T00:58:00+00:00
+[2026-02-13T16:59:48.037-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.274 seconds
+[2026-02-13T17:02:18.967-0800] {processor.py:157} INFO - Started process (PID=3024) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:02:18.972-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:02:18.972-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:02:18.972-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:02:19.029-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:02:19.188-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:02:19.188-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:02:19.208-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:02:19.207-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:00:00+00:00, run_after=2026-02-14T01:02:00+00:00
+[2026-02-13T17:02:19.230-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.264 seconds
+[2026-02-13T17:04:21.575-0800] {processor.py:157} INFO - Started process (PID=3131) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:04:21.579-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:04:21.580-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:04:21.580-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:04:21.633-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:04:21.797-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:04:21.797-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:04:21.817-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:04:21.817-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:02:00+00:00, run_after=2026-02-14T01:04:00+00:00
+[2026-02-13T17:04:21.835-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.261 seconds
+[2026-02-13T17:06:08.291-0800] {processor.py:157} INFO - Started process (PID=3193) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:06:08.295-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:06:08.297-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:06:08.296-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:06:08.360-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:06:08.543-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:06:08.543-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:06:08.564-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:06:08.564-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:04:00+00:00, run_after=2026-02-14T01:06:00+00:00
+[2026-02-13T17:06:08.602-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.312 seconds
+[2026-02-13T17:08:02.786-0800] {processor.py:157} INFO - Started process (PID=3274) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:08:02.792-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:08:02.795-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:08:02.794-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:08:02.860-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:08:03.169-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:08:03.169-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:08:03.223-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:08:03.221-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:06:00+00:00, run_after=2026-02-14T01:08:00+00:00
+[2026-02-13T17:08:03.267-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.482 seconds
+[2026-02-13T17:09:36.530-0800] {processor.py:157} INFO - Started process (PID=3344) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:09:36.533-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:09:36.534-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:09:36.533-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:09:36.585-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:09:36.739-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:09:36.739-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:09:36.757-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:09:36.757-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:06:00+00:00, run_after=2026-02-14T01:08:00+00:00
+[2026-02-13T17:09:36.778-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.249 seconds
+[2026-02-13T17:10:58.472-0800] {processor.py:157} INFO - Started process (PID=3389) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:10:58.475-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:10:58.475-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:10:58.475-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:10:58.527-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:10:58.686-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:10:58.685-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:10:58.705-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:10:58.705-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:08:00+00:00, run_after=2026-02-14T01:10:00+00:00
+[2026-02-13T17:10:58.723-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.252 seconds
+[2026-02-13T17:12:31.224-0800] {processor.py:157} INFO - Started process (PID=3452) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:12:31.227-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:12:31.228-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:12:31.227-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:12:31.280-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:12:31.440-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:12:31.439-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:12:31.459-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:12:31.459-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:10:00+00:00, run_after=2026-02-14T01:12:00+00:00
+[2026-02-13T17:12:31.476-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.253 seconds
+[2026-02-13T17:14:14.160-0800] {processor.py:157} INFO - Started process (PID=3516) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:14:14.164-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:14:14.165-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:14:14.164-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:14:14.217-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:14:14.371-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:14:14.371-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:14:14.390-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:14:14.390-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:12:00+00:00, run_after=2026-02-14T01:14:00+00:00
+[2026-02-13T17:14:14.408-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.249 seconds
+[2026-02-13T17:15:56.804-0800] {processor.py:157} INFO - Started process (PID=3575) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:15:56.809-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:15:56.810-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:15:56.809-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:15:56.864-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:15:57.024-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:15:57.024-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:15:57.044-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:15:57.044-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:12:00+00:00, run_after=2026-02-14T01:14:00+00:00
+[2026-02-13T17:15:57.062-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.259 seconds
+[2026-02-13T17:17:44.182-0800] {processor.py:157} INFO - Started process (PID=3639) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:17:44.187-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:17:44.187-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:17:44.187-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:17:44.275-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:17:44.489-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:17:44.489-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:17:44.532-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:17:44.531-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:14:00+00:00, run_after=2026-02-14T01:16:00+00:00
+[2026-02-13T17:17:44.553-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.374 seconds
+[2026-02-13T17:19:19.841-0800] {processor.py:157} INFO - Started process (PID=3722) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:19:19.845-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:19:19.847-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:19:19.846-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:19:19.918-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:19:20.082-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:19:20.082-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:19:20.100-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:19:20.100-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:16:00+00:00, run_after=2026-02-14T01:18:00+00:00
+[2026-02-13T17:19:20.122-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.282 seconds
+[2026-02-13T17:21:07.858-0800] {processor.py:157} INFO - Started process (PID=3812) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:21:07.863-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:21:07.863-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:21:07.863-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:21:07.925-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:21:08.127-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:21:08.127-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:21:08.149-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:21:08.149-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:18:00+00:00, run_after=2026-02-14T01:20:00+00:00
+[2026-02-13T17:21:08.170-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.313 seconds
+[2026-02-13T17:23:00.757-0800] {processor.py:157} INFO - Started process (PID=3891) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:23:00.763-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:23:00.763-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:23:00.763-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:23:00.824-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:23:00.991-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:23:00.991-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:23:01.012-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:23:01.012-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:20:00+00:00, run_after=2026-02-14T01:22:00+00:00
+[2026-02-13T17:23:01.032-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.276 seconds
+[2026-02-13T17:24:48.124-0800] {processor.py:157} INFO - Started process (PID=3954) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:24:48.128-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:24:48.129-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:24:48.129-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:24:48.183-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:24:48.341-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:24:48.341-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:24:48.359-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:24:48.359-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:22:00+00:00, run_after=2026-02-14T01:24:00+00:00
+[2026-02-13T17:24:48.380-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.257 seconds
+[2026-02-13T17:26:25.324-0800] {processor.py:157} INFO - Started process (PID=4002) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:26:25.328-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:26:25.329-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:26:25.329-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:26:25.385-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:26:25.564-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:26:25.564-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:26:25.584-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:26:25.584-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:24:00+00:00, run_after=2026-02-14T01:26:00+00:00
+[2026-02-13T17:26:25.602-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.279 seconds
+[2026-02-13T17:28:07.738-0800] {processor.py:157} INFO - Started process (PID=4057) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:28:07.745-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:28:07.748-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:28:07.748-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:28:07.855-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:28:08.037-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:28:08.036-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:28:08.055-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:28:08.055-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:26:00+00:00, run_after=2026-02-14T01:28:00+00:00
+[2026-02-13T17:28:08.074-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.338 seconds
+[2026-02-13T17:29:59.163-0800] {processor.py:157} INFO - Started process (PID=4119) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:29:59.176-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:29:59.177-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:59.177-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:29:59.427-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:29:59.777-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:59.777-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:29:59.804-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:29:59.804-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:26:00+00:00, run_after=2026-02-14T01:28:00+00:00
+[2026-02-13T17:29:59.835-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.673 seconds
+[2026-02-13T17:31:51.002-0800] {processor.py:157} INFO - Started process (PID=4207) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:31:51.007-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:31:51.008-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:51.008-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:31:51.081-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:31:51.313-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:51.309-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:31:51.341-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:31:51.341-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:28:00+00:00, run_after=2026-02-14T01:30:00+00:00
+[2026-02-13T17:31:51.373-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.372 seconds
+[2026-02-13T17:33:30.720-0800] {processor.py:157} INFO - Started process (PID=4268) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:33:30.725-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:33:30.726-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:33:30.726-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:33:30.784-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:33:30.947-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:33:30.947-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:33:30.966-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:33:30.966-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:30:00+00:00, run_after=2026-02-14T01:32:00+00:00
+[2026-02-13T17:33:30.984-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.265 seconds
+[2026-02-13T17:35:20.347-0800] {processor.py:157} INFO - Started process (PID=4389) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:35:20.353-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:35:20.354-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:35:20.353-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:35:20.425-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:35:20.623-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:35:20.623-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:35:20.649-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:35:20.649-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:32:00+00:00, run_after=2026-02-14T01:34:00+00:00
+[2026-02-13T17:35:20.673-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.327 seconds
+[2026-02-13T17:37:14.087-0800] {processor.py:157} INFO - Started process (PID=4475) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:37:14.092-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:37:14.092-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:37:14.092-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:37:14.158-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:37:14.357-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:37:14.357-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:37:14.381-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:37:14.380-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:34:00+00:00, run_after=2026-02-14T01:36:00+00:00
+[2026-02-13T17:37:14.405-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.319 seconds
+[2026-02-13T17:39:07.976-0800] {processor.py:157} INFO - Started process (PID=4566) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:39:07.980-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:39:07.981-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:39:07.980-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:39:08.058-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:39:08.412-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:39:08.411-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:39:08.436-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:39:08.436-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:36:00+00:00, run_after=2026-02-14T01:38:00+00:00
+[2026-02-13T17:39:08.464-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.489 seconds
+[2026-02-13T17:41:02.557-0800] {processor.py:157} INFO - Started process (PID=4633) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:41:02.562-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:41:02.562-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:41:02.562-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:41:02.632-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:41:02.884-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:41:02.883-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:41:02.914-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:41:02.914-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:38:00+00:00, run_after=2026-02-14T01:40:00+00:00
+[2026-02-13T17:41:02.941-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.385 seconds
+[2026-02-13T17:42:55.389-0800] {processor.py:157} INFO - Started process (PID=4711) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:42:55.392-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:42:55.392-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:55.392-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:42:55.444-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:42:55.599-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:55.599-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:42:55.628-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:42:55.628-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:40:00+00:00, run_after=2026-02-14T01:42:00+00:00
+[2026-02-13T17:42:55.721-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.333 seconds
+[2026-02-13T17:44:53.148-0800] {processor.py:157} INFO - Started process (PID=4810) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:44:53.152-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:44:53.153-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:44:53.153-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:44:53.222-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:44:53.416-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:44:53.415-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:44:53.438-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:44:53.438-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:42:00+00:00, run_after=2026-02-14T01:44:00+00:00
+[2026-02-13T17:44:53.460-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.314 seconds
+[2026-02-13T17:46:47.229-0800] {processor.py:157} INFO - Started process (PID=4879) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:46:47.233-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:46:47.234-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:46:47.234-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:46:47.315-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:46:47.503-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:46:47.503-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:46:47.525-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:46:47.525-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:44:00+00:00, run_after=2026-02-14T01:46:00+00:00
+[2026-02-13T17:46:47.547-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.319 seconds
+[2026-02-13T17:48:46.527-0800] {processor.py:157} INFO - Started process (PID=4942) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:48:46.531-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:48:46.532-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:48:46.532-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:48:46.591-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:48:46.873-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:48:46.873-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:48:46.895-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:48:46.895-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:46:00+00:00, run_after=2026-02-14T01:48:00+00:00
+[2026-02-13T17:48:46.917-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.391 seconds
+[2026-02-13T17:50:42.267-0800] {processor.py:157} INFO - Started process (PID=5025) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:50:42.271-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:50:42.272-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:50:42.272-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:50:42.328-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:50:42.500-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:50:42.500-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:50:42.520-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:50:42.520-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:48:00+00:00, run_after=2026-02-14T01:50:00+00:00
+[2026-02-13T17:50:42.540-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.274 seconds
+[2026-02-13T17:53:56.136-0800] {processor.py:157} INFO - Started process (PID=5150) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:53:56.141-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:53:56.141-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:56.141-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:53:56.194-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:53:56.353-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:56.353-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:53:56.372-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:53:56.372-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:50:00+00:00, run_after=2026-02-14T01:52:00+00:00
+[2026-02-13T17:53:56.390-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.255 seconds
+[2026-02-13T17:59:40.099-0800] {processor.py:157} INFO - Started process (PID=5333) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:59:40.103-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py for tasks to queue
+[2026-02-13T17:59:40.104-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:59:40.104-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:59:40.158-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_sla_dag']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py
+[2026-02-13T17:59:40.331-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:59:40.330-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-13T17:59:40.350-0800] {logging_mixin.py:151} INFO - [2026-02-13T17:59:40.350-0800] {dag.py:3696} INFO - Setting next_dagrun for example_sla_dag to 2026-02-14T01:56:00+00:00, run_after=2026-02-14T01:58:00+00:00
+[2026-02-13T17:59:40.368-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_sla_dag.py took 0.270 seconds

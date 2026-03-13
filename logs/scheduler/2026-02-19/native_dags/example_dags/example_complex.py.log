@@ -1,0 +1,7 @@
+[2026-02-19T14:54:02.916-0800] {processor.py:186} INFO - Started process (PID=6222) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_complex.py
+[2026-02-19T14:54:02.917-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-02-19T14:54:02.918-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:02.918-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_complex.py
+[2026-02-19T14:54:02.993-0800] {processor.py:925} INFO - DAG(s) 'example_complex' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_complex.py
+[2026-02-19T14:54:03.190-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:03.189-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-19T14:54:03.200-0800] {logging_mixin.py:190} INFO - [2026-02-19T14:54:03.200-0800] {dag.py:4180} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-02-19T14:54:03.225-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_complex.py took 0.312 seconds

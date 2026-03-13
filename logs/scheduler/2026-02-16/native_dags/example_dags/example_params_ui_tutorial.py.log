@@ -1,0 +1,813 @@
+[2026-02-15T19:09:23.087-0800] {processor.py:157} INFO - Started process (PID=2804) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:09:23.094-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:09:23.095-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:23.095-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:09:23.241-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:09:24.331-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:24.331-0800] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:example_params_ui_tutorial' as access control is unset.
+[2026-02-15T19:09:24.332-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:24.331-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:09:24.348-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:09:24.348-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:09:24.375-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 1.289 seconds
+[2026-02-15T19:11:31.146-0800] {processor.py:157} INFO - Started process (PID=2883) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:11:31.150-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:11:31.151-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:11:31.151-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:11:31.266-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:11:31.405-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:11:31.405-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:11:31.413-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:11:31.413-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:11:31.432-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.287 seconds
+[2026-02-15T19:14:33.139-0800] {processor.py:157} INFO - Started process (PID=3012) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:14:33.143-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:14:33.144-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:14:33.143-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:14:33.297-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:14:33.521-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:14:33.520-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:14:33.530-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:14:33.530-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:14:33.558-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.421 seconds
+[2026-02-15T19:16:26.976-0800] {processor.py:157} INFO - Started process (PID=3089) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:16:26.980-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:16:26.981-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:26.981-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:16:27.097-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:16:27.238-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:27.238-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:16:27.246-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:16:27.246-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:16:27.264-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.289 seconds
+[2026-02-15T19:19:18.836-0800] {processor.py:157} INFO - Started process (PID=3188) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:19:18.841-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:19:18.841-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:18.841-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:19:18.957-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:19:19.106-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:19.106-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:19:19.114-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:19:19.114-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:19:19.133-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.298 seconds
+[2026-02-15T19:23:18.892-0800] {processor.py:157} INFO - Started process (PID=3389) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:23:18.896-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:23:18.897-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:18.897-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:23:19.009-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:23:19.151-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:19.150-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:23:19.158-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:23:19.158-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:23:19.176-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.285 seconds
+[2026-02-15T19:26:43.167-0800] {processor.py:157} INFO - Started process (PID=3507) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:26:43.172-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:26:43.172-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:43.172-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:26:43.328-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:26:43.534-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:43.534-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:26:43.544-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:26:43.544-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:26:43.571-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.405 seconds
+[2026-02-15T19:29:02.707-0800] {processor.py:157} INFO - Started process (PID=3593) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:29:02.715-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:29:02.716-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:29:02.715-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:29:02.897-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:29:03.082-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:29:03.082-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:29:03.091-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:29:03.091-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:29:03.114-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.408 seconds
+[2026-02-15T19:31:31.869-0800] {processor.py:157} INFO - Started process (PID=3675) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:31:31.874-0800] {processor.py:829} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:31:31.875-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:31.875-0800] {dagbag.py:539} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:31:32.013-0800] {processor.py:839} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:31:32.172-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:32.172-0800] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-02-15T19:31:32.180-0800] {logging_mixin.py:151} INFO - [2026-02-15T19:31:32.180-0800] {dag.py:3696} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:31:32.202-0800] {processor.py:179} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.333 seconds
+[2026-02-15T19:56:10.603-0800] {processor.py:186} INFO - Started process (PID=5722) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:56:10.605-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:56:10.607-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:10.606-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:56:10.671-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:56:11.136-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:11.136-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:56:11.152-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:56:11.151-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:56:11.174-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.575 seconds
+[2026-02-15T19:59:58.311-0800] {processor.py:186} INFO - Started process (PID=5931) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:59:58.314-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T19:59:58.316-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:58.315-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:59:58.357-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T19:59:58.693-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:58.693-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T19:59:58.711-0800] {logging_mixin.py:190} INFO - [2026-02-15T19:59:58.711-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T19:59:58.744-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.436 seconds
+[2026-02-15T20:04:45.642-0800] {processor.py:186} INFO - Started process (PID=6217) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T20:04:45.645-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T20:04:45.646-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:45.646-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T20:04:45.685-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T20:04:45.900-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:45.899-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:04:45.911-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:04:45.910-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T20:04:45.933-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.295 seconds
+[2026-02-15T20:47:31.068-0800] {processor.py:186} INFO - Started process (PID=6361) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T20:47:31.070-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T20:47:31.071-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:31.071-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T20:47:31.106-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T20:47:31.282-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:31.282-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T20:47:31.292-0800] {logging_mixin.py:190} INFO - [2026-02-15T20:47:31.292-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T20:47:31.312-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.247 seconds
+[2026-02-15T21:08:50.885-0800] {processor.py:186} INFO - Started process (PID=6562) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:08:50.887-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:08:50.888-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:50.888-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:08:50.926-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:08:51.124-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:51.123-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:08:51.136-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:08:51.136-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:08:51.161-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.279 seconds
+[2026-02-15T21:11:52.856-0800] {processor.py:186} INFO - Started process (PID=6698) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:11:52.858-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:11:52.860-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:52.859-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:11:52.896-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:11:53.087-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:53.087-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:11:53.097-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:11:53.097-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:11:53.118-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.264 seconds
+[2026-02-15T21:15:17.961-0800] {processor.py:186} INFO - Started process (PID=6853) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:15:17.964-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:15:17.966-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:17.966-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:15:18.051-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:15:18.456-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:18.456-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:15:18.472-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:15:18.471-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:15:18.502-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.549 seconds
+[2026-02-15T21:18:17.503-0800] {processor.py:186} INFO - Started process (PID=6998) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:18:17.505-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:18:17.507-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:17.506-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:18:17.543-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:18:17.725-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:17.725-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:18:17.735-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:18:17.735-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:18:17.755-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.255 seconds
+[2026-02-15T21:21:15.542-0800] {processor.py:186} INFO - Started process (PID=7164) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:21:15.544-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:21:15.546-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:15.546-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:21:15.584-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:21:15.769-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:15.768-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:21:15.779-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:21:15.779-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:21:15.800-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.261 seconds
+[2026-02-15T21:25:57.449-0800] {processor.py:186} INFO - Started process (PID=7336) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:25:57.451-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:25:57.452-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:57.452-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:25:57.495-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:25:57.718-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:57.717-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:25:57.730-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:25:57.730-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:25:57.750-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.305 seconds
+[2026-02-15T21:29:20.996-0800] {processor.py:186} INFO - Started process (PID=7482) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:29:20.999-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:29:21.000-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:21.000-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:29:21.038-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:29:21.259-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:21.259-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:29:21.269-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:29:21.269-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:29:21.289-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.297 seconds
+[2026-02-15T21:32:43.872-0800] {processor.py:186} INFO - Started process (PID=7657) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:32:43.873-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:32:43.874-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:43.874-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:32:43.911-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:32:44.147-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:44.147-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:32:44.161-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:32:44.160-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:32:44.180-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.312 seconds
+[2026-02-15T21:36:18.036-0800] {processor.py:186} INFO - Started process (PID=7910) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:36:18.037-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:36:18.038-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:18.038-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:36:18.097-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:36:18.413-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:18.413-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:36:18.427-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:36:18.427-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:36:18.450-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.417 seconds
+[2026-02-15T21:39:56.904-0800] {processor.py:186} INFO - Started process (PID=8152) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:39:56.907-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:39:56.908-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:56.908-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:39:56.967-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:39:57.263-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:57.263-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:39:57.280-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:39:57.279-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:39:57.312-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.412 seconds
+[2026-02-15T21:43:24.871-0800] {processor.py:186} INFO - Started process (PID=8406) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:43:24.872-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:43:24.874-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:24.873-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:43:24.911-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:43:25.210-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:25.209-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:43:25.228-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:43:25.227-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:43:25.272-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.405 seconds
+[2026-02-15T21:46:31.807-0800] {processor.py:186} INFO - Started process (PID=8615) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:46:31.809-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:46:31.810-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:31.810-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:46:31.850-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:46:32.172-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:32.172-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:46:32.190-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:46:32.190-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:46:32.222-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.418 seconds
+[2026-02-15T21:49:45.849-0800] {processor.py:186} INFO - Started process (PID=8817) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:49:45.851-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:49:45.852-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:45.852-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:49:45.900-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:49:46.143-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:46.143-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:49:46.164-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:49:46.164-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:49:46.194-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.350 seconds
+[2026-02-15T21:52:39.238-0800] {processor.py:186} INFO - Started process (PID=8976) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:52:39.240-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:52:39.241-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:39.241-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:52:39.283-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:52:39.580-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:39.579-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:52:39.597-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:52:39.596-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:52:39.622-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.387 seconds
+[2026-02-15T21:55:24.133-0800] {processor.py:186} INFO - Started process (PID=9147) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:55:24.135-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:55:24.137-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:24.136-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:55:24.175-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:55:24.367-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:24.367-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:55:24.376-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:55:24.376-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:55:24.395-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.264 seconds
+[2026-02-15T21:58:40.355-0800] {processor.py:186} INFO - Started process (PID=9430) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:58:40.357-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T21:58:40.358-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:40.358-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:58:40.393-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T21:58:40.582-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:40.582-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T21:58:40.592-0800] {logging_mixin.py:190} INFO - [2026-02-15T21:58:40.592-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T21:58:40.612-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.261 seconds
+[2026-02-15T22:01:48.732-0800] {processor.py:186} INFO - Started process (PID=9682) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:01:48.734-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:01:48.735-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:48.735-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:01:48.771-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:01:48.974-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:48.974-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:01:48.984-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:01:48.984-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:01:49.003-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.274 seconds
+[2026-02-15T22:04:55.072-0800] {processor.py:186} INFO - Started process (PID=9826) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:04:55.074-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:04:55.076-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:55.075-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:04:55.120-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:04:55.430-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:55.429-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:04:55.453-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:04:55.453-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:04:55.488-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.420 seconds
+[2026-02-15T22:08:01.517-0800] {processor.py:186} INFO - Started process (PID=10003) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:08:01.520-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:08:01.522-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:08:01.522-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:08:01.581-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:08:01.900-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:08:01.900-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:08:01.910-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:08:01.909-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:08:01.930-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.415 seconds
+[2026-02-15T22:11:07.775-0800] {processor.py:186} INFO - Started process (PID=10179) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:11:07.777-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:11:07.778-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:11:07.778-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:11:07.816-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:11:08.017-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:11:08.016-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:11:08.032-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:11:08.031-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:11:08.057-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.286 seconds
+[2026-02-15T22:14:05.968-0800] {processor.py:186} INFO - Started process (PID=10393) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:14:05.971-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:14:05.973-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:05.972-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:14:06.009-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:14:06.220-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:06.220-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:14:06.233-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:14:06.232-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:14:06.265-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.300 seconds
+[2026-02-15T22:16:59.735-0800] {processor.py:186} INFO - Started process (PID=10575) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:16:59.737-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:16:59.738-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:59.738-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:16:59.774-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:16:59.971-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:59.971-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:16:59.983-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:16:59.982-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:17:00.008-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.276 seconds
+[2026-02-15T22:20:34.741-0800] {processor.py:186} INFO - Started process (PID=10733) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:20:34.743-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:20:34.745-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:34.745-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:20:34.781-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:20:34.965-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:34.965-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:20:34.977-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:20:34.976-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:20:34.995-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.258 seconds
+[2026-02-15T22:23:17.014-0800] {processor.py:186} INFO - Started process (PID=10856) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:23:17.017-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:23:17.019-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:17.019-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:23:17.084-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:23:17.273-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:17.272-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:23:17.283-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:23:17.283-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:23:17.303-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.296 seconds
+[2026-02-15T22:26:24.457-0800] {processor.py:186} INFO - Started process (PID=11028) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:26:24.460-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:26:24.461-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:24.461-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:26:24.504-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:26:24.776-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:24.775-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:26:24.790-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:26:24.790-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:26:24.821-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.368 seconds
+[2026-02-15T22:29:35.595-0800] {processor.py:186} INFO - Started process (PID=11195) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:29:35.596-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:29:35.597-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:35.597-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:29:35.635-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:29:35.825-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:35.825-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:29:35.836-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:29:35.836-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:29:35.856-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.265 seconds
+[2026-02-15T22:33:10.737-0800] {processor.py:186} INFO - Started process (PID=11413) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:33:10.739-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:33:10.741-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:33:10.741-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:33:10.781-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:33:11.004-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:33:11.004-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:33:11.016-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:33:11.016-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:33:11.038-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.304 seconds
+[2026-02-15T22:36:25.184-0800] {processor.py:186} INFO - Started process (PID=11585) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:36:25.186-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:36:25.187-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:25.187-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:36:25.221-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:36:25.409-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:25.408-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:36:25.420-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:36:25.419-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:36:25.443-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.262 seconds
+[2026-02-15T22:39:49.266-0800] {processor.py:186} INFO - Started process (PID=11818) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:39:49.268-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:39:49.269-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:49.269-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:39:49.313-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:39:49.597-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:49.597-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:39:49.614-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:39:49.614-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:39:49.644-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.381 seconds
+[2026-02-15T22:42:56.886-0800] {processor.py:186} INFO - Started process (PID=11982) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:42:56.888-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:42:56.889-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:56.889-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:42:56.925-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:42:57.117-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:57.117-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:42:57.128-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:42:57.127-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:42:57.150-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.267 seconds
+[2026-02-15T22:45:57.058-0800] {processor.py:186} INFO - Started process (PID=12124) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:45:57.060-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-15T22:45:57.061-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:57.061-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:45:57.097-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-15T22:45:57.332-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:57.332-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-15T22:45:57.343-0800] {logging_mixin.py:190} INFO - [2026-02-15T22:45:57.342-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-15T22:45:57.362-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.308 seconds
+[2026-02-16T09:51:25.165-0800] {processor.py:186} INFO - Started process (PID=1915) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:51:25.166-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T09:51:25.168-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:25.167-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:51:25.217-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:51:25.541-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:25.540-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:51:25.552-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:51:25.552-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T09:51:25.574-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.413 seconds
+[2026-02-16T09:55:19.930-0800] {processor.py:186} INFO - Started process (PID=2318) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:55:19.932-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T09:55:19.934-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:19.933-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:55:19.981-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:55:20.188-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:20.188-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:55:20.200-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:55:20.200-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T09:55:20.222-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.295 seconds
+[2026-02-16T09:58:27.707-0800] {processor.py:186} INFO - Started process (PID=2479) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:58:27.709-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T09:58:27.711-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:27.710-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:58:27.746-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T09:58:27.937-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:27.937-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T09:58:27.948-0800] {logging_mixin.py:190} INFO - [2026-02-16T09:58:27.948-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T09:58:27.968-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.265 seconds
+[2026-02-16T10:01:35.223-0800] {processor.py:186} INFO - Started process (PID=2656) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:01:35.225-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:01:35.226-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:35.226-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:01:35.262-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:01:35.448-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:35.448-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:01:35.458-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:01:35.458-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:01:35.478-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.258 seconds
+[2026-02-16T10:04:38.154-0800] {processor.py:186} INFO - Started process (PID=2879) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:04:38.157-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:04:38.158-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:38.158-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:04:38.192-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:04:38.373-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:38.373-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:04:38.383-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:04:38.383-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:04:38.404-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.252 seconds
+[2026-02-16T10:07:25.247-0800] {processor.py:186} INFO - Started process (PID=3039) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:07:25.249-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:07:25.250-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:25.250-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:07:25.288-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:07:25.486-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:25.485-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:07:25.497-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:07:25.497-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:07:25.518-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.275 seconds
+[2026-02-16T10:10:36.030-0800] {processor.py:186} INFO - Started process (PID=3268) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:10:36.032-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:10:36.033-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:36.033-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:10:36.068-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:10:36.251-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:36.251-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:10:36.262-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:10:36.261-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:10:36.282-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.256 seconds
+[2026-02-16T10:14:15.619-0800] {processor.py:186} INFO - Started process (PID=3660) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:14:15.622-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:14:15.625-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:15.623-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:14:15.670-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:14:15.890-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:15.890-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:14:15.906-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:14:15.906-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:14:15.933-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.317 seconds
+[2026-02-16T10:37:42.636-0800] {processor.py:186} INFO - Started process (PID=3955) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:37:42.639-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:37:42.640-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:42.640-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:37:42.677-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:37:42.888-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:42.888-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:37:42.900-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:37:42.900-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:37:42.922-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.288 seconds
+[2026-02-16T10:41:11.853-0800] {processor.py:186} INFO - Started process (PID=4115) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:41:11.856-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:41:11.858-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:11.858-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:41:11.906-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:41:12.175-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:12.174-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:41:12.192-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:41:12.192-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:41:12.215-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.371 seconds
+[2026-02-16T10:43:58.706-0800] {processor.py:186} INFO - Started process (PID=4255) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:43:58.709-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:43:58.710-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:58.710-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:43:58.771-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:43:59.109-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:59.109-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:43:59.119-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:43:59.119-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:43:59.139-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.443 seconds
+[2026-02-16T10:47:24.465-0800] {processor.py:186} INFO - Started process (PID=4416) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:47:24.469-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:47:24.470-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:24.469-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:47:24.511-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:47:24.729-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:24.729-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:47:24.739-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:47:24.739-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:47:24.759-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.297 seconds
+[2026-02-16T10:50:37.559-0800] {processor.py:186} INFO - Started process (PID=4580) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:50:37.560-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:50:37.561-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:37.561-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:50:37.600-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:50:37.805-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:37.805-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:50:37.818-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:50:37.818-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:50:37.841-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.285 seconds
+[2026-02-16T10:53:43.735-0800] {processor.py:186} INFO - Started process (PID=4748) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:53:43.738-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:53:43.739-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:43.739-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:53:43.795-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:53:44.051-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:44.051-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:53:44.066-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:53:44.066-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:53:44.092-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.361 seconds
+[2026-02-16T10:56:59.352-0800] {processor.py:186} INFO - Started process (PID=4906) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:56:59.354-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T10:56:59.355-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:59.355-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:56:59.391-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T10:56:59.591-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:59.590-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T10:56:59.605-0800] {logging_mixin.py:190} INFO - [2026-02-16T10:56:59.604-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T10:56:59.643-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.295 seconds
+[2026-02-16T11:00:12.135-0800] {processor.py:186} INFO - Started process (PID=5083) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:00:12.136-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:00:12.138-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:12.137-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:00:12.173-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:00:12.357-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:12.356-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:00:12.366-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:00:12.366-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:00:12.385-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.253 seconds
+[2026-02-16T11:03:46.218-0800] {processor.py:186} INFO - Started process (PID=5368) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:03:46.219-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:03:46.220-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:46.220-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:03:46.256-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:03:46.472-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:46.472-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:03:46.493-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:03:46.493-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:03:46.527-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.312 seconds
+[2026-02-16T11:06:48.849-0800] {processor.py:186} INFO - Started process (PID=5517) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:06:48.851-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:06:48.855-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:48.855-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:06:48.946-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:06:49.243-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:49.243-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:06:49.269-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:06:49.269-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:06:49.309-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.467 seconds
+[2026-02-16T11:10:03.656-0800] {processor.py:186} INFO - Started process (PID=5656) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:10:03.659-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:10:03.661-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:10:03.660-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:10:03.721-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:10:03.952-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:10:03.951-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:10:03.966-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:10:03.966-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:10:03.995-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.343 seconds
+[2026-02-16T11:13:48.181-0800] {processor.py:186} INFO - Started process (PID=5868) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:13:48.183-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:13:48.185-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:48.184-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:13:48.222-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:13:48.418-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:48.418-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:13:48.428-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:13:48.428-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:13:48.451-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.275 seconds
+[2026-02-16T11:17:38.719-0800] {processor.py:186} INFO - Started process (PID=6030) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:17:38.722-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:17:38.723-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:38.723-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:17:38.760-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:17:38.974-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:38.974-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:17:38.989-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:17:38.988-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:17:39.020-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.304 seconds
+[2026-02-16T11:21:05.867-0800] {processor.py:186} INFO - Started process (PID=7751) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:21:05.870-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:21:05.871-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:21:05.871-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:21:05.909-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:21:06.263-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:21:06.263-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:21:06.292-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:21:06.291-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:21:06.331-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.467 seconds
+[2026-02-16T11:26:49.494-0800] {processor.py:186} INFO - Started process (PID=10432) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:26:49.495-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:26:49.496-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:49.496-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:26:49.535-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:26:49.735-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:49.734-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:26:49.747-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:26:49.746-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:26:49.769-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.280 seconds
+[2026-02-16T11:34:22.553-0800] {processor.py:186} INFO - Started process (PID=13379) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:34:22.554-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:34:22.555-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:22.555-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:34:22.591-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:34:23.027-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:23.026-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:34:23.090-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:34:23.089-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:34:23.121-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.572 seconds
+[2026-02-16T11:38:13.442-0800] {processor.py:186} INFO - Started process (PID=13631) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:38:13.446-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:38:13.450-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:13.450-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:38:13.542-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:38:13.955-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:13.953-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:38:13.982-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:38:13.982-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:38:14.033-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.595 seconds
+[2026-02-16T11:41:29.480-0800] {processor.py:186} INFO - Started process (PID=13778) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:41:29.484-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:41:29.486-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:29.485-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:41:29.544-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:41:29.856-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:29.856-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:41:29.877-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:41:29.877-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:41:29.912-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.435 seconds
+[2026-02-16T11:44:47.054-0800] {processor.py:186} INFO - Started process (PID=14007) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:44:47.055-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:44:47.056-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:47.056-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:44:47.093-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:44:47.328-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:47.327-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:44:47.344-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:44:47.343-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:44:47.377-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.325 seconds
+[2026-02-16T11:47:59.789-0800] {processor.py:186} INFO - Started process (PID=14226) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:47:59.792-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:47:59.794-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:47:59.793-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:47:59.832-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:48:00.046-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:48:00.045-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:48:00.056-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:48:00.055-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:48:00.078-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.291 seconds
+[2026-02-16T11:51:18.958-0800] {processor.py:186} INFO - Started process (PID=14442) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:51:18.960-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:51:18.961-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:18.961-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:51:18.996-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:51:19.174-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:19.174-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:51:19.184-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:51:19.184-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:51:19.205-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.250 seconds
+[2026-02-16T11:54:30.486-0800] {processor.py:186} INFO - Started process (PID=14587) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:54:30.488-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:54:30.490-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:30.489-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:54:30.542-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:54:30.946-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:30.946-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:54:30.956-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:54:30.956-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:54:30.978-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.495 seconds
+[2026-02-16T11:57:54.852-0800] {processor.py:186} INFO - Started process (PID=14774) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:57:54.855-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T11:57:54.856-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:54.856-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:57:54.895-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T11:57:55.089-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:55.089-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T11:57:55.100-0800] {logging_mixin.py:190} INFO - [2026-02-16T11:57:55.100-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T11:57:55.121-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.272 seconds
+[2026-02-16T12:01:17.303-0800] {processor.py:186} INFO - Started process (PID=15034) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:01:17.308-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:01:17.310-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:17.309-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:01:17.423-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:01:17.889-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:17.889-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:01:17.906-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:01:17.906-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:01:17.942-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.647 seconds
+[2026-02-16T12:04:36.143-0800] {processor.py:186} INFO - Started process (PID=15203) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:04:36.145-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:04:36.146-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:36.146-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:04:36.180-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:04:36.377-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:36.376-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:04:36.387-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:04:36.387-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:04:36.407-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.267 seconds
+[2026-02-16T12:08:08.933-0800] {processor.py:186} INFO - Started process (PID=15396) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:08:08.939-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:08:08.942-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:08.941-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:08:09.028-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:08:09.321-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:09.321-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:08:09.342-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:08:09.341-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:08:09.372-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.443 seconds
+[2026-02-16T12:11:33.365-0800] {processor.py:186} INFO - Started process (PID=15605) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:11:33.367-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:11:33.369-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:33.368-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:11:33.432-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:11:33.659-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:33.659-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:11:33.672-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:11:33.672-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:11:33.697-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.335 seconds
+[2026-02-16T12:14:49.279-0800] {processor.py:186} INFO - Started process (PID=15821) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:14:49.283-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:14:49.285-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:49.284-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:14:49.361-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:14:49.715-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:49.714-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:14:49.737-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:14:49.736-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:14:49.767-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.496 seconds
+[2026-02-16T12:18:08.143-0800] {processor.py:186} INFO - Started process (PID=16022) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:18:08.145-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:18:08.146-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:08.146-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:18:08.182-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:18:08.375-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:08.375-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:18:08.387-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:18:08.386-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:18:08.408-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.268 seconds
+[2026-02-16T12:21:27.525-0800] {processor.py:186} INFO - Started process (PID=16262) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:21:27.528-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:21:27.529-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:27.529-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:21:27.570-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:21:27.790-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:27.789-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:21:27.800-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:21:27.800-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:21:27.825-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.303 seconds
+[2026-02-16T12:24:47.768-0800] {processor.py:186} INFO - Started process (PID=16447) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:24:47.771-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:24:47.772-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:47.772-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:24:47.807-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:24:47.993-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:47.993-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:24:48.003-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:24:48.003-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:24:48.024-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.258 seconds
+[2026-02-16T12:49:04.127-0800] {processor.py:186} INFO - Started process (PID=16661) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:49:04.130-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T12:49:04.133-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:49:04.132-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:49:04.209-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T12:49:04.760-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:49:04.760-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T12:49:04.777-0800] {logging_mixin.py:190} INFO - [2026-02-16T12:49:04.776-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T12:49:04.833-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.713 seconds
+[2026-02-16T13:09:53.825-0800] {processor.py:186} INFO - Started process (PID=16904) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:09:53.827-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:09:53.829-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:53.829-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:09:53.865-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:09:54.045-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:54.045-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:09:54.056-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:09:54.056-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:09:54.083-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.262 seconds
+[2026-02-16T13:12:59.750-0800] {processor.py:186} INFO - Started process (PID=17051) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:12:59.752-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:12:59.754-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:59.753-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:12:59.787-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:12:59.984-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:59.984-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:12:59.995-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:12:59.994-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:13:00.016-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.269 seconds
+[2026-02-16T13:16:04.393-0800] {processor.py:186} INFO - Started process (PID=17228) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:16:04.395-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:16:04.397-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:16:04.397-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:16:04.435-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:16:04.634-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:16:04.634-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:16:04.645-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:16:04.645-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:16:04.665-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.275 seconds
+[2026-02-16T13:19:15.594-0800] {processor.py:186} INFO - Started process (PID=22483) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:19:15.595-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:19:15.597-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:15.597-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:19:15.658-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:19:15.962-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:15.961-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:19:15.983-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:19:15.982-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:19:16.023-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.435 seconds
+[2026-02-16T13:23:02.652-0800] {processor.py:186} INFO - Started process (PID=30582) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:23:02.655-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:23:02.657-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:23:02.656-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:23:02.732-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:23:03.145-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:23:03.145-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:23:03.179-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:23:03.178-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:23:03.220-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.574 seconds
+[2026-02-16T13:27:44.029-0800] {processor.py:186} INFO - Started process (PID=31185) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:27:44.032-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:27:44.033-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:44.033-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:27:44.071-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:27:44.301-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:44.300-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:27:44.335-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:27:44.334-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:27:44.363-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.337 seconds
+[2026-02-16T13:38:48.569-0800] {processor.py:186} INFO - Started process (PID=33542) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:38:48.574-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:38:48.576-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:48.576-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:38:48.673-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:38:49.207-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:49.207-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:38:49.233-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:38:49.232-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:38:49.344-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.734 seconds
+[2026-02-16T13:46:27.689-0800] {processor.py:186} INFO - Started process (PID=34125) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:46:27.691-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:46:27.693-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:27.692-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:46:27.771-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:46:28.138-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:28.137-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:46:28.149-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:46:28.149-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:46:28.181-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.498 seconds
+[2026-02-16T13:51:08.358-0800] {processor.py:186} INFO - Started process (PID=39179) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:51:08.360-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:51:08.361-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:51:08.361-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:51:08.432-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:51:08.762-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:51:08.761-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:51:08.782-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:51:08.781-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:51:08.816-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.463 seconds
+[2026-02-16T13:57:57.280-0800] {processor.py:186} INFO - Started process (PID=52509) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:57:57.284-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T13:57:57.315-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:57.314-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:57:57.412-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T13:57:58.562-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:58.561-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T13:57:58.604-0800] {logging_mixin.py:190} INFO - [2026-02-16T13:57:58.603-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T13:57:58.709-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 1.434 seconds
+[2026-02-16T14:43:48.324-0800] {processor.py:186} INFO - Started process (PID=55000) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:43:48.327-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T14:43:48.330-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:48.329-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:43:48.460-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:43:49.770-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:49.770-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:43:50.035-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:43:50.035-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T14:43:50.186-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 1.870 seconds
+[2026-02-16T14:48:33.890-0800] {processor.py:186} INFO - Started process (PID=58404) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:48:33.897-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T14:48:33.899-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:33.899-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:48:33.960-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:48:34.273-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:34.273-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:48:34.287-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:48:34.286-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T14:48:34.317-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.438 seconds
+[2026-02-16T14:52:35.068-0800] {processor.py:186} INFO - Started process (PID=58657) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:52:35.071-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T14:52:35.074-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:35.073-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:52:35.133-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:52:35.397-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:35.397-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:52:35.412-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:52:35.412-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T14:52:35.439-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.376 seconds
+[2026-02-16T14:56:49.286-0800] {processor.py:186} INFO - Started process (PID=59008) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:56:49.287-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T14:56:49.290-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:49.290-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:56:49.354-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T14:56:49.812-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:49.811-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T14:56:49.832-0800] {logging_mixin.py:190} INFO - [2026-02-16T14:56:49.830-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T14:56:49.864-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.582 seconds
+[2026-02-16T15:00:53.895-0800] {processor.py:186} INFO - Started process (PID=59328) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:00:53.897-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:00:53.899-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:53.899-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:00:53.973-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:00:54.606-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:54.606-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:00:54.626-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:00:54.625-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:00:54.663-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.772 seconds
+[2026-02-16T15:05:04.596-0800] {processor.py:186} INFO - Started process (PID=59635) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:05:04.602-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:05:04.607-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:05:04.607-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:05:04.718-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:05:05.315-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:05:05.313-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:05:05.353-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:05:05.352-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:05:05.568-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.983 seconds
+[2026-02-16T15:08:58.857-0800] {processor.py:186} INFO - Started process (PID=59915) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:08:58.859-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:08:58.860-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:58.860-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:08:58.901-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:08:59.114-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:59.114-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:08:59.126-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:08:59.126-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:08:59.150-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.297 seconds
+[2026-02-16T15:12:53.964-0800] {processor.py:186} INFO - Started process (PID=60289) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:12:53.965-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:12:53.967-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:53.966-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:12:54.062-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:12:54.463-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:54.463-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:12:54.479-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:12:54.478-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:12:54.517-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.557 seconds
+[2026-02-16T15:17:05.619-0800] {processor.py:186} INFO - Started process (PID=60685) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:17:05.621-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:17:05.622-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:17:05.622-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:17:05.663-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:17:05.958-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:17:05.957-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:17:05.970-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:17:05.970-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:17:05.998-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.382 seconds
+[2026-02-16T15:22:05.035-0800] {processor.py:186} INFO - Started process (PID=60979) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:22:05.036-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:22:05.037-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:22:05.037-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:22:05.074-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:22:05.337-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:22:05.337-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:22:05.348-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:22:05.347-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:22:05.373-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.344 seconds
+[2026-02-16T15:25:24.747-0800] {processor.py:186} INFO - Started process (PID=61132) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:25:24.748-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:25:24.750-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:24.750-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:25:24.801-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:25:25.050-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:25.049-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:25:25.067-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:25:25.067-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:25:25.095-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.354 seconds
+[2026-02-16T15:28:17.296-0800] {processor.py:186} INFO - Started process (PID=61272) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:28:17.298-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:28:17.299-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:17.299-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:28:17.337-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:28:17.523-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:17.523-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:28:17.533-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:28:17.533-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:28:17.554-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.261 seconds
+[2026-02-16T15:31:08.574-0800] {processor.py:186} INFO - Started process (PID=61398) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:31:08.576-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:31:08.577-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:08.577-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:31:08.621-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:31:08.824-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:08.824-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:31:08.836-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:31:08.836-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:31:08.860-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.294 seconds
+[2026-02-16T15:34:14.670-0800] {processor.py:186} INFO - Started process (PID=61532) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:34:14.673-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:34:14.674-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:14.674-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:34:14.710-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:34:14.898-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:14.898-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:34:14.908-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:34:14.908-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:34:14.930-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.262 seconds
+[2026-02-16T15:37:04.300-0800] {processor.py:186} INFO - Started process (PID=61661) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:37:04.302-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:37:04.303-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:37:04.303-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:37:04.338-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:37:04.524-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:37:04.524-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:37:04.535-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:37:04.534-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:37:04.555-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.259 seconds
+[2026-02-16T15:39:52.748-0800] {processor.py:186} INFO - Started process (PID=61794) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:39:52.750-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:39:52.751-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:52.751-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:39:52.786-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:39:52.985-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:52.985-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:39:52.999-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:39:52.998-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:39:53.027-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.282 seconds
+[2026-02-16T15:42:45.362-0800] {processor.py:186} INFO - Started process (PID=61936) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:42:45.363-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:42:45.365-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:45.364-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:42:45.402-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:42:45.689-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:45.688-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:42:45.700-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:42:45.700-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:42:45.730-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.371 seconds
+[2026-02-16T15:46:00.419-0800] {processor.py:186} INFO - Started process (PID=62094) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:46:00.421-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:46:00.422-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:46:00.422-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:46:00.457-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:46:00.653-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:46:00.653-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:46:00.663-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:46:00.663-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:46:00.686-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.271 seconds
+[2026-02-16T15:48:41.340-0800] {processor.py:186} INFO - Started process (PID=62243) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:48:41.343-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:48:41.344-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:41.344-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:48:41.379-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:48:41.569-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:41.569-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:48:41.579-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:48:41.579-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:48:41.600-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.262 seconds
+[2026-02-16T15:52:14.028-0800] {processor.py:186} INFO - Started process (PID=62448) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:52:14.030-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:52:14.032-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:14.031-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:52:14.071-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:52:14.298-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:14.298-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:52:14.309-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:52:14.308-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:52:14.331-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.306 seconds
+[2026-02-16T15:56:01.531-0800] {processor.py:186} INFO - Started process (PID=62601) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:56:01.546-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:56:01.548-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:56:01.547-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:56:01.759-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:56:02.120-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:56:02.120-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:56:02.135-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:56:02.135-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:56:02.172-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.648 seconds
+[2026-02-16T15:59:52.700-0800] {processor.py:186} INFO - Started process (PID=62741) to work on /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:59:52.701-0800] {processor.py:914} INFO - Processing file /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2026-02-16T15:59:52.702-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:52.702-0800] {dagbag.py:588} INFO - Filling up the DagBag from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:59:52.750-0800] {processor.py:925} INFO - DAG(s) 'example_params_ui_tutorial' retrieved from /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2026-02-16T15:59:53.026-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:53.026-0800] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-02-16T15:59:53.040-0800] {logging_mixin.py:190} INFO - [2026-02-16T15:59:53.040-0800] {dag.py:4180} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2026-02-16T15:59:53.074-0800] {processor.py:208} INFO - Processing /Users/sameer/airflow-env/lib/python3.11/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.378 seconds
